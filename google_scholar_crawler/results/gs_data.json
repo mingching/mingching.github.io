@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0b91239346954f20e5c4cf",
+    "id": "6b0ce6a9d5a7e86fd3bbbb28",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/SD8FLKvYhBxE6b8vL9IQWErVJZjTWPyLlfpHHkZ7pHQ/6b0b91239346954f20e5c4cf.json",
-    "markdown_endpoint": "https://serpapi.com/searches/SD8FLKvYhBxE6b8vL9IQWErVJZjTWPyLlfpHHkZ7pHQ/6b0b91239346954f20e5c4cf.md",
-    "created_at": "2026-11-29 02:42:43 UTC",
-    "processed_at": "2026-11-29 02:42:43 UTC",
+    "json_endpoint": "https://serpapi.com/searches/MF1Zsuetn4Kz2YupuS_Za_OfuYk4mILWY9l7jJ84lz8/6b0ce6a9d5a7e86fd3bbbb28.json",
+    "markdown_endpoint": "https://serpapi.com/searches/MF1Zsuetn4Kz2YupuS_Za_OfuYk4mILWY9l7jJ84lz8/6b0ce6a9d5a7e86fd3bbbb28.md",
+    "created_at": "2026-11-30 02:59:53 UTC",
+    "processed_at": "2026-11-30 02:59:53 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/SD8FLKvYhBxE6b8vL9IQWErVJZjTWPyLlfpHHkZ7pHQ/6b0b91239346954f20e5c4cf.html",
-    "total_time_taken": 1.09
+    "raw_html_file": "https://serpapi.com/searches/MF1Zsuetn4Kz2YupuS_Za_OfuYk4mILWY9l7jJ84lz8/6b0ce6a9d5a7e86fd3bbbb28.html",
+    "total_time_taken": 1.82
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1919,
+        "value": 1924,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -62,7 +62,7 @@
       "authors": "M Kristan, J Matas, A Leonardis, M Felsberg, L Cehovin, G Fernandez, ...",
       "publication": "Proceedings of the IEEE international conference on computer vision …, 2015",
       "cited_by": {
-        "value": 1758,
+        "value": 1756,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5030672482439802527",
         "serpapi_link": "https://serpapi.com/search.json?cites=5030672482439802527&engine=google_scholar&hl=en",
         "cites_id": "5030672482439802527"
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1077,
+        "value": 1079,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -90,7 +90,7 @@
       "authors": "L Ke, MC Chang, H Qi, S Lyu",
       "publication": "European Conference on Computer Vision, 731-746, 2018",
       "cited_by": {
-        "value": 426,
+        "value": 425,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1806551976928360372",
         "serpapi_link": "https://serpapi.com/search.json?cites=1806551976928360372&engine=google_scholar&hl=en",
         "cites_id": "1806551976928360372"
@@ -154,6 +154,20 @@
       "year": "2014"
     },
     {
+      "title": "Parallel residual bi-fusion feature pyramid network for accurate single-shot object detection",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&citation_for_view=a3-Gl8YAAAAJ:AvfA0Oy_GE0C",
+      "citation_id": "a3-Gl8YAAAAJ:AvfA0Oy_GE0C",
+      "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
+      "publication": "IEEE transactions on Image Processing 30, 9099-9111, 2021",
+      "cited_by": {
+        "value": 171,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6300912631097634278",
+        "serpapi_link": "https://serpapi.com/search.json?cites=6300912631097634278&engine=google_scholar&hl=en",
+        "cites_id": "6300912631097634278"
+      },
+      "year": "2021"
+    },
+    {
       "title": "UA-DETRAC 2017: Report of AVSS2017 & IWT4S challenge on advanced traffic monitoring",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&citation_for_view=a3-Gl8YAAAAJ:BrmTIyaxlBUC",
       "citation_id": "a3-Gl8YAAAAJ:BrmTIyaxlBUC",
@@ -168,27 +182,13 @@
       "year": "2017"
     },
     {
-      "title": "Parallel residual bi-fusion feature pyramid network for accurate single-shot object detection",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&citation_for_view=a3-Gl8YAAAAJ:AvfA0Oy_GE0C",
-      "citation_id": "a3-Gl8YAAAAJ:AvfA0Oy_GE0C",
-      "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
-      "publication": "IEEE transactions on Image Processing 30, 9099-9111, 2021",
-      "cited_by": {
-        "value": 170,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6300912631097634278",
-        "serpapi_link": "https://serpapi.com/search.json?cites=6300912631097634278&engine=google_scholar&hl=en",
-        "cites_id": "6300912631097634278"
-      },
-      "year": "2021"
-    },
-    {
       "title": "Gan-generated faces detection: A survey and new perspectives",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&citation_for_view=a3-Gl8YAAAAJ:kuK5TVdYjLIC",
       "citation_id": "a3-Gl8YAAAAJ:kuK5TVdYjLIC",
       "authors": "X Wang, H Guo, S Hu, MC Chang, S Lyu",
       "publication": "ECAI 2023: 26th European Conference on Artificial Intelligence, September 30 …, 2023",
       "cited_by": {
-        "value": 166,
+        "value": 167,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=361822992601821542",
         "serpapi_link": "https://serpapi.com/search.json?cites=361822992601821542&engine=google_scholar&hl=en",
         "cites_id": "361822992601821542"
@@ -216,7 +216,7 @@
       "authors": "H Guo, S Hu, X Wang, MC Chang, S Lyu",
       "publication": "ICASSP 2022-2022 IEEE international conference on acoustics, speech and …, 2022",
       "cited_by": {
-        "value": 158,
+        "value": 159,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=807434030695780708",
         "serpapi_link": "https://serpapi.com/search.json?cites=807434030695780708&engine=google_scholar&hl=en",
         "cites_id": "807434030695780708"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10314,
-          "since_2021": 7258
+          "all": 10323,
+          "since_2021": 7267
         }
       },
       {
@@ -374,11 +374,11 @@
       },
       {
         "year": 2018,
-        "citations": 459
+        "citations": 458
       },
       {
         "year": 2019,
-        "citations": 698
+        "citations": 699
       },
       {
         "year": 2020,
@@ -398,15 +398,15 @@
       },
       {
         "year": 2024,
-        "citations": 1303
+        "citations": 1304
       },
       {
         "year": 2025,
-        "citations": 1492
+        "citations": 1496
       },
       {
         "year": 2026,
-        "citations": 1363
+        "citations": 1366
       }
     ]
   },
@@ -462,15 +462,6 @@
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=v0Qt7BAAAAAJ&citpid=10"
     },
     {
-      "name": "Ping-Yang Chen",
-      "link": "https://scholar.google.com/citations?user=cGHFHm0AAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=cGHFHm0AAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "cGHFHm0AAAAJ",
-      "affiliations": "National Yang Ming Chiao Tung University",
-      "email": "Verified email at nctu.edu.tw",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=cGHFHm0AAAAJ&citpid=1"
-    },
-    {
       "name": "Xin Wang",
       "link": "https://scholar.google.com/citations?user=jUWx8fcAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=jUWx8fcAAAAJ&engine=google_scholar_author&hl=en",
@@ -478,6 +469,15 @@
       "affiliations": "Assistant Professor, College of Integrated Health Sc | AI Plus Institute, University at Albany SUNY",
       "email": "Verified email at albany.edu",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=jUWx8fcAAAAJ&citpid=4"
+    },
+    {
+      "name": "Ping-Yang Chen",
+      "link": "https://scholar.google.com/citations?user=cGHFHm0AAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=cGHFHm0AAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "cGHFHm0AAAAJ",
+      "affiliations": "National Yang Ming Chiao Tung University",
+      "email": "Verified email at nctu.edu.tw",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=cGHFHm0AAAAJ&citpid=1"
     },
     {
       "name": "Chih-Fan Hsu",
