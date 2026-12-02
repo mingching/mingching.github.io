@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0e9e68074be2837145e7f6",
+    "id": "6b104fb59b215188fc76e23f",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/fn_IvnUfFffTUhKiCR6kNpbpr93mtL2-Oli0xJ2GVUs/6b0e9e68074be2837145e7f6.json",
-    "markdown_endpoint": "https://serpapi.com/searches/fn_IvnUfFffTUhKiCR6kNpbpr93mtL2-Oli0xJ2GVUs/6b0e9e68074be2837145e7f6.md",
-    "created_at": "2026-12-01 10:16:08 UTC",
-    "processed_at": "2026-12-01 10:16:08 UTC",
+    "json_endpoint": "https://serpapi.com/searches/MNiZ48jPp3-Vo5wuZpfgHUApBI5AuM1NZPK3uV27UZg/6b104fb59b215188fc76e23f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/MNiZ48jPp3-Vo5wuZpfgHUApBI5AuM1NZPK3uV27UZg/6b104fb59b215188fc76e23f.md",
+    "created_at": "2026-12-02 17:04:53 UTC",
+    "processed_at": "2026-12-02 17:04:53 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/fn_IvnUfFffTUhKiCR6kNpbpr93mtL2-Oli0xJ2GVUs/6b0e9e68074be2837145e7f6.html",
-    "total_time_taken": 1.66
+    "raw_html_file": "https://serpapi.com/searches/MNiZ48jPp3-Vo5wuZpfgHUApBI5AuM1NZPK3uV27UZg/6b104fb59b215188fc76e23f.html",
+    "total_time_taken": 1.86
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1924,
+        "value": 1926,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -90,7 +90,7 @@
       "authors": "L Ke, MC Chang, H Qi, S Lyu",
       "publication": "European Conference on Computer Vision, 731-746, 2018",
       "cited_by": {
-        "value": 425,
+        "value": 426,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1806551976928360372",
         "serpapi_link": "https://serpapi.com/search.json?cites=1806551976928360372&engine=google_scholar&hl=en",
         "cites_id": "1806551976928360372"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10330,
-          "since_2021": 7272
+          "all": 10342,
+          "since_2021": 7282
         }
       },
       {
@@ -350,7 +350,7 @@
       },
       {
         "year": 2012,
-        "citations": 35
+        "citations": 36
       },
       {
         "year": 2013,
@@ -382,7 +382,7 @@
       },
       {
         "year": 2020,
-        "citations": 808
+        "citations": 809
       },
       {
         "year": 2021,
@@ -394,7 +394,7 @@
       },
       {
         "year": 2023,
-        "citations": 1130
+        "citations": 1132
       },
       {
         "year": 2024,
@@ -402,11 +402,11 @@
       },
       {
         "year": 2025,
-        "citations": 1496
+        "citations": 1494
       },
       {
         "year": 2026,
-        "citations": 1371
+        "citations": 1383
       }
     ]
   },
@@ -466,7 +466,7 @@
       "link": "https://scholar.google.com/citations?user=jUWx8fcAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=jUWx8fcAAAAJ&engine=google_scholar_author&hl=en",
       "author_id": "jUWx8fcAAAAJ",
-      "affiliations": "Assistant Professor, College of Integrated Health Sc | AI Plus Institute, University at Albany SUNY",
+      "affiliations": "Assistant Professor, College of Integrated Health Science | AI Plus Inst, University at Albany SUNY",
       "email": "Verified email at albany.edu",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=jUWx8fcAAAAJ&citpid=4"
     },
