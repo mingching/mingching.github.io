@@ -3,4 +3,9 @@ __pycache__/
 *.log
 *.out
 *.pdf
+!Ming-Ching-Chang-CV.pdf
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
 *.synctex.gz
