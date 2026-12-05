@@ -1,6 +1,18 @@
-# Links below are verified from the associated final-paper PDF.
+# Resource links from the papers and their authors' project pages.
 
 code_papers:
+  - title: "Decoupled Two-Stage Fusion with Scale-Aware Geometric Refinement for Cross-City Object Detection"
+    resource_url: https://github.com/chelsea16-spec/aicity2026-track6-two-stage-fusion
+    resource_label: "GitHub code"
+
+  - title: "Role-Separated Hierarchical Fusion for Multi-Scale YOLO–Transformer Fisheye Object Detection"
+    resource_url: https://github.com/bill900214/role-separated-hierarchical-wbf
+    resource_label: "GitHub code"
+
+  - title: "ReDiPrune: Relevance-Diversity Pre-Projection Token Pruning for Efficient Multimodal LLMs"
+    resource_url: https://github.com/UA-CVML/ReDiPrune
+    resource_label: "GitHub code"
+
   - title: "FlashSinkhorn: IO-Aware Entropic Optimal Transport on GPU"
     venue: "ICML 2026"
     paper: /assets/papers/FlashSinkhorn_paper.pdf
@@ -26,6 +38,10 @@ code_papers:
     resource_label: "Maintained GitHub implementation"
 
 dataset_papers:
+  - title: "FETV: Traffic Violation Report Generation from Fisheye Camera Systems"
+    resource_url: https://drive.google.com/drive/folders/1VMbtNo6zzWzjxVztzy842cn7xQ0rv25G
+    resource_label: "FETV dataset"
+
   - title: "RatSeizure: A Benchmark and Saliency-Context Transformer for Rat Seizure Localization"
     venue: "MICCAI 2026"
     paper: /assets/papers/MICCAI26_RatSeizure_cameraready.pdf
