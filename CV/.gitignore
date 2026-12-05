@@ -1,11 +1,16 @@
-__pycache__/
-*.aux
-*.log
-*.out
-*.pdf
-!Ming-Ching-Chang-CV.pdf
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
+# Track the CV sources and maintenance scripts. Build outputs stay local.
+*
+!.gitignore
+!README.md
+!/*.tex
+!/*.bib
+!/*.bst
+!/*.cls
+!/*.sty
+!/*.bat
+!/windows/
+!/windows/*.bat
+# Common generated TeX fragments and backups.
+*-blx.bib
+*.synctex*
+*.bak.*

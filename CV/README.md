@@ -1,6 +1,6 @@
 # Ming-Ching Chang’s LaTeX CV
 
-[Open the compiled PDF](Ming-Ching-Chang-CV.pdf). The Word CV supplied on December 5, 2026 was the reference for this edition. The project uses standard LaTeX lists and BibTeX, and builds independently of Word or Python.
+The editable Windows project is in `D:\___RESEARCH\RESUME__MING\__CV_Ming\cv_chang`. Open `cv_chang.tex` there, or edit the same sources in [the GitHub CV folder](https://github.com/mingching/mingching.github.io/tree/main/CV). This edition follows the December 2026 Word CV and uses standard LaTeX lists and BibTeX.
 
 ## Edit the CV
 
@@ -10,7 +10,7 @@
 | [publications.tex](publications.tex) | The seven publication lists. Each line places one BibTeX key in the CV. Its position determines the order. |
 | [cv_before_publications.tex](cv_before_publications.tex) | Education, appointments, grants, awards, and student advising. |
 | [cv_after_publications.tex](cv_after_publications.tex) | Patents and disclosures, talks, service, teaching, and other activities. |
-| [main.tex](main.tex) | Contact details, margins, typography, list spacing, and footers. |
+| [cv_chang.tex](cv_chang.tex) | Contact details, margins, typography, list spacing, and footers. |
 | [cv.bst](cv.bst) | The shared BibTeX citation style. |
 
 To add a paper, copy a similar entry in chang.bib, give it a unique key, and place its key in publications.tex under the appropriate heading. For example, the WACV paper appears in the Additional list as:
@@ -21,20 +21,14 @@ LaTeX renumbers the section. BibTeX abbreviates given names and the CV underline
 
 The website bibliography is [../data/chang.bib](../data/chang.bib). The CV has its own curated bibliography because it retains the Word CV’s categories, authorship annotations, and preprint entries. For publications that appear in both places, reuse the same key when possible.
 
-## Build and preview
+## Build and sync on Windows
 
-From this folder, run either command with the corresponding TeX tool installed:
+1. In the parent folder, double-click **git_pull_cv_chang.bat** to get the latest committed sources.
+2. Edit the files inside **cv_chang**. Double-click **build_cv_chang.bat** there to generate **cv_chang.pdf** beside the sources. The build runs BibTeX automatically using Tectonic or latexmk. The PDF and compiler outputs are local.
+3. In the parent folder, double-click **git_commit_push_all_cv_chang.bat**, review the staged CV files, and enter a commit message. The helper also pushes a previously committed change.
 
-    latexmk -pdf main.tex
+**git_discard_local_pull_cv_chang.bat** previews changes and asks you to type DISCARD before restoring the GitHub version. It discards uncommitted CV edits and untracked source files. Ignored PDFs and build outputs stay on disk. In the dedicated checkout it preserves any unpushed commits on a local recovery branch before resetting main.
 
-    tectonic main.tex
+The local project folder is a Windows directory junction to the CV directory inside the adjacent **.cv-website** sparse checkout. Both paths refer to the same files. Word documents, the parent bibliography, and other files beside the checkout are outside its scope. The three parent launchers have source copies in [windows](windows). To reinstall them, copy those three files into the parent folder.
 
-Both commands run BibTeX and produce main.pdf. Review it and copy it to Ming-Ching-Chang-CV.pdf to update the tracked preview. From PowerShell in this folder:
-
-    Copy-Item main.pdf Ming-Ching-Chang-CV.pdf
-    git status
-    git add -- chang.bib publications.tex Ming-Ching-Chang-CV.pdf
-    git commit -m "Update CV publications"
-    git push
-
-Stage any other source files you edited as well. On GitHub, open a source file and choose the pencil icon to edit it. A browser edit updates the source immediately after you commit. Rebuild and commit the PDF to refresh the preview.
+On another platform, compile in this folder with **tectonic cv_chang.tex** or **latexmk -pdf cv_chang.tex**.
