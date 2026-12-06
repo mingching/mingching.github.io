@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1380d2a4e3cf39928256fb",
+    "id": "6b14cd6802e7f3eba0ff9e93",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/IA-bXrChvJs6i5BHLSd23rij8NvHXOe7CkQdaOZcIvk/6b1380d2a4e3cf39928256fb.json",
-    "markdown_endpoint": "https://serpapi.com/searches/IA-bXrChvJs6i5BHLSd23rij8NvHXOe7CkQdaOZcIvk/6b1380d2a4e3cf39928256fb.md",
-    "created_at": "2026-12-05 03:11:14 UTC",
-    "processed_at": "2026-12-05 03:11:14 UTC",
+    "json_endpoint": "https://serpapi.com/searches/5uwvF9zk6jQQAGTOJkqhq09Hsymcpg8jyfVUsIS-5NY/6b14cd6802e7f3eba0ff9e93.json",
+    "markdown_endpoint": "https://serpapi.com/searches/5uwvF9zk6jQQAGTOJkqhq09Hsymcpg8jyfVUsIS-5NY/6b14cd6802e7f3eba0ff9e93.md",
+    "created_at": "2026-12-06 02:50:16 UTC",
+    "processed_at": "2026-12-06 02:50:16 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/IA-bXrChvJs6i5BHLSd23rij8NvHXOe7CkQdaOZcIvk/6b1380d2a4e3cf39928256fb.html",
-    "total_time_taken": 0.83
+    "raw_html_file": "https://serpapi.com/searches/5uwvF9zk6jQQAGTOJkqhq09Hsymcpg8jyfVUsIS-5NY/6b14cd6802e7f3eba0ff9e93.html",
+    "total_time_taken": 0.94
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1935,
+        "value": 1941,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1080,
+        "value": 1084,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -118,7 +118,7 @@
       "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
       "publication": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
       "cited_by": {
-        "value": 210,
+        "value": 211,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1676622857584811586",
         "serpapi_link": "https://serpapi.com/search.json?cites=1676622857584811586&engine=google_scholar&hl=en",
         "cites_id": "1676622857584811586"
@@ -146,7 +146,7 @@
       "authors": "W Huang, X Li, Y Chen, X Li, MC Chang, MJ Oborski, DI Malyarenko, ...",
       "publication": "Translational oncology 7 (1), 153-166, 2014",
       "cited_by": {
-        "value": 194,
+        "value": 195,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16543770493271082768",
         "serpapi_link": "https://serpapi.com/search.json?cites=16543770493271082768&engine=google_scholar&hl=en",
         "cites_id": "16543770493271082768"
@@ -210,6 +210,20 @@
       "year": "2012"
     },
     {
+      "title": "Robust adversarial perturbation on deep proposal-based models",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&citation_for_view=a3-Gl8YAAAAJ:ipzZ9siozwsC",
+      "citation_id": "a3-Gl8YAAAAJ:ipzZ9siozwsC",
+      "authors": "Y Li, D Tian, MC Chang, X Bian, S Lyu",
+      "publication": "arXiv preprint arXiv:1809.05962, 2018",
+      "cited_by": {
+        "value": 160,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12556617050203552423",
+        "serpapi_link": "https://serpapi.com/search.json?cites=12556617050203552423&engine=google_scholar&hl=en",
+        "cites_id": "12556617050203552423"
+      },
+      "year": "2018"
+    },
+    {
       "title": "Eyes tell all: Irregular pupil shapes reveal gan-generated faces",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&citation_for_view=a3-Gl8YAAAAJ:4MWp96NkSFoC",
       "citation_id": "a3-Gl8YAAAAJ:4MWp96NkSFoC",
@@ -222,20 +236,6 @@
         "cites_id": "807434030695780708"
       },
       "year": "2022"
-    },
-    {
-      "title": "Robust adversarial perturbation on deep proposal-based models",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&citation_for_view=a3-Gl8YAAAAJ:ipzZ9siozwsC",
-      "citation_id": "a3-Gl8YAAAAJ:ipzZ9siozwsC",
-      "authors": "Y Li, D Tian, MC Chang, X Bian, S Lyu",
-      "publication": "arXiv preprint arXiv:1809.05962, 2018",
-      "cited_by": {
-        "value": 157,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12556617050203552423",
-        "serpapi_link": "https://serpapi.com/search.json?cites=12556617050203552423&engine=google_scholar&hl=en",
-        "cites_id": "12556617050203552423"
-      },
-      "year": "2018"
     },
     {
       "title": "Adaptive RNN tree for large-scale human action recognition",
@@ -272,7 +272,7 @@
       "authors": "S Wang, DC Anastasiu, Z Tang, MC Chang, Y Yao, L Zheng, MS Rahman, ...",
       "publication": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2024",
       "cited_by": {
-        "value": 101,
+        "value": 108,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11141166804242901158",
         "serpapi_link": "https://serpapi.com/search.json?cites=11141166804242901158&engine=google_scholar&hl=en",
         "cites_id": "11141166804242901158"
@@ -314,7 +314,7 @@
       "authors": "M Gochoo, ME Otgonbold, E Ganbold, JW Hsieh, MC Chang, PY Chen, ...",
       "publication": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2023",
       "cited_by": {
-        "value": 96,
+        "value": 95,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1355219847762051733",
         "serpapi_link": "https://serpapi.com/search.json?cites=1355219847762051733&engine=google_scholar&hl=en",
         "cites_id": "1355219847762051733"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10362,
-          "since_2021": 7302
+          "all": 10374,
+          "since_2021": 7313
         }
       },
       {
@@ -338,8 +338,8 @@
       },
       {
         "i10_index": {
-          "all": 100,
-          "since_2021": 84
+          "all": 99,
+          "since_2021": 83
         }
       }
     ],
@@ -402,11 +402,11 @@
       },
       {
         "year": 2025,
-        "citations": 1498
+        "citations": 1495
       },
       {
         "year": 2026,
-        "citations": 1399
+        "citations": 1413
       }
     ]
   },
