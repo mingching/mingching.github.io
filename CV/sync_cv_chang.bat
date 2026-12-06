@@ -63,9 +63,12 @@ rem Only reset the dedicated sparse checkout; first preserve the local commit ti
 set "TOP="
 for /f "delims=" %%G in ('git rev-parse --show-toplevel') do set "TOP=%%G"
 for %%G in ("%TOP%") do if /i not "%%~nxG"==".cv-website" goto :wrong
-set "SPARSE="
-for /f "delims=" %%G in ('git sparse-checkout list') do set "SPARSE=%%G"
-if not "%SPARSE%"=="/CV/" goto :wrong
+set "CVPATTERN="
+for /f "delims=" %%G in ('git sparse-checkout list') do (
+    if "%%G"=="/CV/" set "CVPATTERN=yes"
+    if not "%%G"=="/CV/" if not "%%G"=="/CV_Ming-Ching_Chang.pdf" goto :wrong
+)
+if not defined CVPATTERN goto :wrong
 for /f "delims=" %%G in ('git rev-parse --short HEAD') do set "TIP=%%G"
 git update-ref "refs/heads/cv-before-discard-%TIP%" HEAD || goto :failed
 echo Previous local commits saved on cv-before-discard-%TIP%.

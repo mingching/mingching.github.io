@@ -25,7 +25,8 @@ The website bibliography is [../data/chang.bib](../data/chang.bib). The CV has i
 
 1. In the parent folder, double-click **git_pull_cv_chang.bat** to get the latest committed sources.
 2. Edit the files inside **cv_chang**. Double-click **build_cv_chang.bat** there to generate **cv_chang.pdf** beside the sources. The build runs BibTeX automatically using Tectonic or latexmk. The PDF and compiler outputs are local.
-3. In the parent folder, double-click **git_commit_push_all_cv_chang.bat**, review the staged CV files, and enter a commit message. The helper also pushes a previously committed change.
+3. To publish, double-click **publish_cv_chang.bat** inside **cv_chang**. It pulls the latest revision, rebuilds the PDF, copies it to the website root, commits the CV sources and public PDF together, and pushes to GitHub. Once GitHub Pages deploys, the sidebar opens the [public CV](https://mingching.github.io/CV_Ming-Ching_Chang.pdf). The PDF inside **CV/** stays ignored.
+4. To commit source edits on their own, use **git_commit_push_all_cv_chang.bat** in the parent folder.
 
 **git_discard_local_pull_cv_chang.bat** previews changes and asks you to type DISCARD before restoring the GitHub version. It discards uncommitted CV edits and untracked source files. Ignored PDFs and build outputs stay on disk. In the dedicated checkout it preserves any unpushed commits on a local recovery branch before resetting main.
 
