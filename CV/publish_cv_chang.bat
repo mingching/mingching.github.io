@@ -18,7 +18,7 @@ git pull --ff-only origin main || goto :fail
 set "SPARSE="
 for /f "delims=" %%R in ('git config --bool core.sparseCheckout') do set "SPARSE=%%R"
 if /i "%SPARSE%"=="true" (
-    git -C "%TOP%" sparse-checkout add --no-cone "/%ASSET%" || goto :fail
+    git -C "%TOP%" sparse-checkout add "/%ASSET%" || goto :fail
 )
 call "%~dp0build_cv_chang.bat"
 if errorlevel 1 goto :fail
