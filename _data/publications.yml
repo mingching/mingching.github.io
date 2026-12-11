@@ -9,6 +9,16 @@
     paper: https://arxiv.org/pdf/2603.24680
     code: https://github.com/UA-CVML/ReDiPrune
 
+- title: "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns"
+  badge: "arXiv preprint · Dec. 2026"
+  category: "Generative AI & Multimodal Learning"
+  authors: "Chia-Ming Lee, **Ming-Ching Chang**, Xin Li, Yu-Lun Liu, and Chih-Chung Hsu"
+  keywords: [Image editing, Diffusion models]
+  links:
+    paper: https://arxiv.org/pdf/2612.16323
+    arxiv: https://arxiv.org/abs/2612.16323
+    code: https://github.com/ming053l/ForceEdit
+
 - title: "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back"
   badge: "arXiv preprint · Dec. 2026"
   category: "Multimodal Video Understanding"

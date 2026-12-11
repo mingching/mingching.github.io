@@ -1,6 +1,30 @@
 # Resource links from the papers and their authors' project pages.
 
 code_papers:
+  - title: "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns"
+    resource_url: https://github.com/ming053l/ForceEdit
+    resource_label: "GitHub code"
+
+  - title: "IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion"
+    resource_url: https://github.com/ming053l/IrisMix
+    resource_label: "GitHub code"
+
+  - title: "FlashReFocus: Interactive Image Refocusing in Seconds"
+    resource_url: https://github.com/ming053l/FlashReFocus
+    resource_label: "GitHub code"
+
+  - title: "Spectral World Renderer: Unified 3D Hyperspectral Unmixing"
+    resource_url: https://github.com/ming053l/Spectral-World-Renderer
+    resource_label: "GitHub code"
+
+  - title: "Commit Locally, Exit Globally: Coordinating Adaptive Sampling and Early Exit in Diffusion Language Models"
+    resource_url: https://github.com/ming053l/C4-dLLM
+    resource_label: "GitHub code"
+
+  - title: "DuoAD: Leveraging [CLS] Dual Characteristics for Training-Free Few-Shot Anomaly Detection"
+    resource_url: https://github.com/inventec-ai-center/DuoAD
+    resource_label: "GitHub code"
+
   - title: "Decoupled Two-Stage Fusion with Scale-Aware Geometric Refinement for Cross-City Object Detection"
     resource_url: https://github.com/chelsea16-spec/aicity2026-track6-two-stage-fusion
     resource_label: "GitHub code"
@@ -38,6 +62,18 @@ code_papers:
     resource_label: "Maintained GitHub implementation"
 
 dataset_papers:
+  - title: "IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion"
+    resource_url: https://huggingface.co/datasets/ming0531/LayerBeauty
+    resource_label: "LayerBeauty dataset"
+
+  - title: "FlashReFocus: Interactive Image Refocusing in Seconds"
+    resource_url: https://huggingface.co/datasets/ming0531/3CReal
+    resource_label: "3CReal dataset"
+
+  - title: "Spectral World Renderer: Unified 3D Hyperspectral Unmixing"
+    resource_url: https://huggingface.co/datasets/ming0531/SWR-Bench
+    resource_label: "SWR-Bench dataset"
+
   - title: "FETV: Traffic Violation Report Generation from Fisheye Camera Systems"
     resource_url: https://drive.google.com/drive/folders/1VMbtNo6zzWzjxVztzy842cn7xQ0rv25G
     resource_label: "FETV dataset"
