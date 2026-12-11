@@ -163,7 +163,8 @@ def main():
         }
         if fields.get("archive_year"):
             publication["archive_year"] = fields["archive_year"]
-            publication["date_display"] += f" (accepted {fields['archive_year']})"
+            reason = fields.get("archive_reason", "accepted")
+            publication["date_display"] += f" ({reason} {fields['archive_year']})"
         if fields.get("additional_record"):
             publication["additional_record"] = fields["additional_record"]
         if fields.get("pubstate") == "inpress" and not sort_year and kind != "patent":
@@ -203,6 +204,13 @@ def main():
         if item["year"].isdigit()
     )
     annual = parse_annual(metadata["annual_totals"])
+    archive_counts = Counter(
+        item.get("archive_year", item["year"]) for item in paper_records
+        if not item.get("additional_record") and not item.get("awaiting_year")
+    )
+    for item in annual:
+        if item["year"] >= 2022 and archive_counts[str(item["year"])] != item["count"]:
+            raise ValueError(f"Annual list and chart disagree for {item['year']}")
     expected_papers = int(metadata["paper_total"])
     expected_patents = int(metadata["patent_total"])
     awaiting_year = sum(bool(item.get("awaiting_year")) for item in paper_records)

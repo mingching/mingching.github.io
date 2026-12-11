@@ -49,12 +49,30 @@
       </ol>
     </div>
   </details>
+  {% if item.year == 2024 %}
+    {% assign later = site.data.bib_publications.publications | where: "additional_record", "Later publication" | where: "year", "2024" %}
+    {% if later.size > 0 %}
+      <details class="pub-topic" id="later-publications-2024" open>
+        <summary class="pub-topic__toggle">
+          <span>December 2024 · Published after the UAlbany list</span>
+          <span class="pub-topic__count">{{ later.size }} papers</span>
+        </summary>
+        <div class="pub-topic__scroll">
+          <ol class="scholar-pub-list scholar-pub-list--year">
+            {% for publication in later %}
+              {% include publication-row.html publication=publication %}
+            {% endfor %}
+          </ol>
+        </div>
+      </details>
+    {% endif %}
+  {% endif %}
 {% endfor %}
-{% assign additional = site.data.bib_publications.publications | where_exp: "item", "item.additional_record != nil" %}
+{% assign additional = site.data.bib_publications.publications | where_exp: "item", "item.additional_record != nil" | where_exp: "item", "item.additional_record != 'Later publication'" %}
 {% if additional.size > 0 %}
   <details class="pub-topic" id="additional-records">
     <summary class="pub-topic__toggle">
-      <span>Additional Preprints, Abstracts and Committee Messages</span>
+      <span>Additional Preprints, Book Chapters, Abstracts and Committee Messages</span>
       <span class="pub-topic__count">{{ additional.size }} records</span>
     </summary>
     <div class="pub-topic__scroll">
