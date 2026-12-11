@@ -20,7 +20,7 @@ for /f "delims=" %%R in ('git config --bool core.sparseCheckout') do set "SPARSE
 if /i "%SPARSE%"=="true" (
     git -C "%TOP%" sparse-checkout add "/%ASSET%" || goto :fail
 )
-call "%~dp0build_cv_chang.bat"
+call "%~dp0build_cv_chang.bat" --no-pause
 if errorlevel 1 goto :fail
 copy /b /y "%~dp0cv_chang.pdf" "%TOP%\%ASSET%" >nul || goto :fail
 git -C "%TOP%" add -A -- CV "%ASSET%" || goto :fail
@@ -40,3 +40,4 @@ echo CV publication stopped. Review the messages above.
 popd
 pause
 exit /b 1
+@pause

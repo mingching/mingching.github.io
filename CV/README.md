@@ -28,6 +28,8 @@ The website bibliography is [../data/chang.bib](../data/chang.bib). The CV has i
 3. To publish, double-click **publish_cv_chang.bat** inside **cv_chang**. It pulls the latest revision, rebuilds the PDF, copies it to the website root, commits the CV sources and public PDF together, and pushes to GitHub. Once GitHub Pages deploys, the sidebar opens the [public CV](https://mingching.github.io/CV_Ming-Ching_Chang.pdf). The PDF inside **CV/** stays ignored.
 4. To commit source edits on their own, use **git_commit_push_all_cv_chang.bat** in the parent folder.
 
+From scripts, use `build_cv_chang.bat --no-pause` to return the build status immediately.
+
 **git_discard_local_pull_cv_chang.bat** previews changes and asks you to type DISCARD before restoring the GitHub version. It discards uncommitted CV edits and untracked source files. Ignored PDFs and build outputs stay on disk. In the dedicated checkout it preserves any unpushed commits on a local recovery branch before resetting main.
 
 The local project folder is a Windows directory junction to the CV directory inside the adjacent **.cv-website** sparse checkout. Both paths refer to the same files. Word documents, the parent bibliography, and other files beside the checkout are outside its scope. The three parent launchers have source copies in [windows](windows). To reinstall them, copy those three files into the parent folder.
