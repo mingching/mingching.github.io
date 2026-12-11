@@ -125,15 +125,15 @@ try {
     if ($sheet.Range("C$last").Value2 -ne $total -or (LabelCell 2 'Thesis').Offset(1,1).Value2 -ne $total) {
         throw 'The category and year totals do not match the CV.'
     }
-    $sheet.Range('B2').Select()
+    $sheet.Range('B2').Select() | Out-Null
     $excel.ActiveWindow.ScrollRow = 1
     $book.Save()
     $saved = $true
-    Write-Output "$total publications; $arxiv arXiv entries."
+
 } finally {
     if ($book) { $book.Close($false) }
     if ($excel) { $excel.Quit() }
     if (!$saved) { Remove-Item -LiteralPath $tempFile -ErrorAction SilentlyContinue }
 }
 Move-Item -LiteralPath $tempFile -Destination $Output -Force
-Write-Output $Output
+& "$PSScriptRoot\bat_print.bat" pass COUNTS "$total publications, $arxiv arXiv entries."
