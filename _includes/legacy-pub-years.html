@@ -52,19 +52,19 @@
   {% if item.year == 2024 %}
     {% assign later = site.data.bib_publications.publications | where: "additional_record", "Later publication" | where: "year", "2024" %}
     {% if later.size > 0 %}
-      <details class="pub-topic" id="later-publications-2024" open>
-        <summary class="pub-topic__toggle">
-          <span>December 2024 · Published after the UAlbany list</span>
-          <span class="pub-topic__count">{{ later.size }} papers</span>
-        </summary>
-        <div class="pub-topic__scroll">
-          <ol class="scholar-pub-list scholar-pub-list--year">
-            {% for publication in later %}
-              {% include publication-row.html publication=publication %}
-            {% endfor %}
-          </ol>
-        </div>
-      </details>
+  <details class="pub-topic" id="later-publications-2024" open>
+    <summary class="pub-topic__toggle">
+      <span>December 2024 · Published after the UAlbany list</span>
+      <span class="pub-topic__count">{{ later.size }} papers</span>
+    </summary>
+    <div class="pub-topic__scroll">
+      <ol class="scholar-pub-list scholar-pub-list--year">
+        {% for publication in later %}
+          {% include publication-row.html publication=publication %}
+        {% endfor %}
+      </ol>
+    </div>
+  </details>
     {% endif %}
   {% endif %}
 {% endfor %}
