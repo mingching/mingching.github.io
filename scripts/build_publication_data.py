@@ -161,6 +161,11 @@ def main():
             "category": fields.get("category", "Unclassified"),
             "scholar_url": fields.get("scholar_url", fields.get("url", "")),
         }
+        if fields.get("archive_year"):
+            publication["archive_year"] = fields["archive_year"]
+            publication["date_display"] += f" (accepted {fields['archive_year']})"
+        if fields.get("additional_record"):
+            publication["additional_record"] = fields["additional_record"]
         if fields.get("pubstate") == "inpress" and not sort_year and kind != "patent":
             publication["awaiting_year"] = True
             publication["date_display"] = "to appear"

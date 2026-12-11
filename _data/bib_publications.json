@@ -1368,6 +1368,22 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sNmaIFBj_lkC"
     },
     {
+      "key": "MS:NAS:TAI2022",
+      "entry_type": "article",
+      "title": "Mean-Shift Based Differentiable Architecture Search",
+      "authors": "Jun-Wei Hsieh and Cheng-Han Chou and Ming-Ching Chang and Ping-Yang Chen and Santanu Santra and Chih-Sheng Huang",
+      "venue": "IEEE Transactions on Artificial Intelligence 5 (3), 1235-1246",
+      "year": "2024",
+      "month": "mar",
+      "date_display": "Mar. 2024 (accepted 2022)",
+      "sort_year": 2024,
+      "sort_month": 3,
+      "sort_day": 0,
+      "category": "Computer Vision & Machine Learning",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XvxMoLDsR5gC",
+      "archive_year": "2022"
+    },
+    {
       "key": "Uu-mamba:Uncertainty:arXiv2024",
       "entry_type": "inproceedings",
       "title": "UU-Mamba: Uncertainty-Aware U-Mamba for Cardiovascular Segmentation",
@@ -1672,6 +1688,22 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kuK5TVdYjLIC"
     },
     {
+      "key": "Fisheye:DETRAC:CVGIP2023",
+      "entry_type": "inproceedings",
+      "title": "Fisheye-DETRAC: A New Fisheye Video Benchmark for Multi-Object Detection and Tracking",
+      "authors": "Ping-Yang Chen and Jun-Wei Hsieh and Ming-Ching Chang and Chung-I Huang and Wei-Yu Chen and Munkhjargal Gochoo and Fang-Pan Lin",
+      "venue": "IPPR Conference on Computer Vision, Graphics, and Image Processing (CVGIP), Kinmen, Taiwan",
+      "year": "2023",
+      "month": "aug",
+      "date_display": "Aug. 2023",
+      "sort_year": 2023,
+      "sort_month": 8,
+      "sort_day": 0,
+      "category": "Video Analytics, Tracking & Transportation",
+      "scholar_url": "",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-08_CVGIP_Fisheye_DETRAC.pdf"
+    },
+    {
       "key": "Fisheye8k:benchmark:CVPR2023",
       "entry_type": "inproceedings",
       "title": "Fisheye8K: A Benchmark and Dataset for Fisheye Camera Object Detection",
@@ -1837,21 +1869,6 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:8d8msizDQcsC"
     },
     {
-      "key": "MS:NAS:TAI2022",
-      "entry_type": "article",
-      "title": "Mean-Shift Based Differentiable Architecture Search",
-      "authors": "Jun-Wei Hsieh and Cheng-Han Chou and Ming-Ching Chang and Ping-Yang Chen and Santanu Santra and Chih-Sheng Huang",
-      "venue": "IEEE Transactions on Artificial Intelligence 5 (3), 1235-1246",
-      "year": "2023",
-      "month": "",
-      "date_display": "2023",
-      "sort_year": 2023,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XvxMoLDsR5gC"
-    },
-    {
       "key": "Fedrated:learning:Paper2023",
       "entry_type": "patent",
       "title": "Federated learning system and method using data digest",
@@ -1962,6 +1979,22 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XoXfffV-tXoC"
     },
     {
+      "key": "AICity:Org:CVPRW2022",
+      "entry_type": "inproceedings",
+      "title": "The 6th AI City Challenge",
+      "authors": "Milind Naphade and Shuo Wang and David C. Anastasiu and Zheng Tang and Ming-Ching Chang and Yue Yao and Liang Zheng and Mohammed Shaiqur Rahman and Archana Venkatachalapathy and Anuj Sharma and Qi Feng and Vitaly Ablavsky and Stan Sclaroff and Pranamesh Chakraborty and Alice Li and Shangru Li and Rama Chellappa",
+      "venue": "AI City Challenge Workshop at CVPR, New Orleans, LA, USA",
+      "year": "2022",
+      "month": "jun",
+      "date_display": "Jun. 2022",
+      "sort_year": 2022,
+      "sort_month": 6,
+      "sort_day": 0,
+      "category": "Video Analytics, Tracking & Transportation",
+      "scholar_url": "https://arxiv.org/abs/2204.10380",
+      "paper_url": "https://arxiv.org/pdf/2204.10380"
+    },
+    {
       "key": "Improving:class:Paper2022",
       "entry_type": "inproceedings",
       "title": "Improving Class Activation Map for Weakly Supervised Object Localization",
@@ -2019,7 +2052,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:PVjk1bu6vJQC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:PVjk1bu6vJQC",
+      "additional_record": "Committee message"
     },
     {
       "key": "Vocbench:neural:Paper2022",
@@ -2109,7 +2143,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:_axFR9aDTf0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:_axFR9aDTf0C",
+      "additional_record": "Preprint"
     },
     {
       "key": "Robust:attentive:Paper2022",
@@ -2244,7 +2279,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:foquWX3nUaYC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:foquWX3nUaYC",
+      "additional_record": "Preprint"
     },
     {
       "key": "machine:learning:Paper2022",
@@ -2259,7 +2295,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:TIZ-Mc8IlK0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:TIZ-Mc8IlK0C",
+      "additional_record": "Conference abstract"
     },
     {
       "key": "FlagDetSeg:Multi:Paper2021",
