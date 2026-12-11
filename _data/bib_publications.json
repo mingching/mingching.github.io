@@ -48,6 +48,22 @@
       "scholar_url": "https://accv2026.org/conference-program/#:~:text=Reflect%20for%20Free"
     },
     {
+      "key": "VLA:WriteBack:arXiv2026",
+      "entry_type": "misc",
+      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+      "authors": "Yu-Fan Lin and Chih-Chung Hsu and Xin Li and Ming-Ching Chang",
+      "venue": "arXiv preprint 2612.14234",
+      "year": "2026",
+      "month": "dec",
+      "date_display": "Dec. 9, 2026",
+      "sort_year": 2026,
+      "sort_month": 12,
+      "sort_day": 9,
+      "category": "Generative AI & Multimodal Learning",
+      "scholar_url": "https://arxiv.org/abs/2612.14234",
+      "paper_url": "https://arxiv.org/pdf/2612.14234"
+    },
+    {
       "key": "FovealMamba:RingScan:NeurIPS2026",
       "entry_type": "inproceedings",
       "title": "Foveal-Mamba: Inside-Out Ring Scanning with Recurrent Offset Prediction for Visual State Space Models",

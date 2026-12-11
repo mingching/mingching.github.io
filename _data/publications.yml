@@ -9,6 +9,17 @@
     paper: https://arxiv.org/pdf/2603.24680
     code: https://github.com/UA-CVML/ReDiPrune
 
+- title: "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back"
+  badge: "arXiv preprint · Dec. 2026"
+  category: "Multimodal Video Understanding"
+  authors: "Yu-Fan Lin, Chih-Chung Hsu, Xin Li, and **Ming-Ching Chang**"
+  keywords: [Robotics, Vision-language-action models, Instruction following]
+  links:
+    paper: https://arxiv.org/pdf/2612.14234
+    arxiv: https://arxiv.org/abs/2612.14234
+    project: https://vanlinlin.github.io/instruction-writeback/
+    huggingface: https://huggingface.co/papers/2612.14234
+
 - title: "Foveal-Mamba: Inside-Out Ring Scanning with Recurrent Offset Prediction for Visual State Space Models"
   badge: "NeurIPS 2026"
   category: "Vision, Image Analysis & Forensics"

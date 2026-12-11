@@ -38,6 +38,9 @@
         {% if item.links.project %}
         <a class="btn-pill btn-pill--project" href="{{ item.links.project }}" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i> Project Page</a>
         {% endif %}
+        {% if item.links.huggingface %}
+        <a class="btn-pill" href="{{ item.links.huggingface }}" target="_blank" rel="noopener">Hugging Face</a>
+        {% endif %}
         {% if item.links.code %}
         <a class="btn-pill btn-pill--code" href="{{ item.links.code }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
         {% endif %}
