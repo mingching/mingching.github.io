@@ -1,43 +1,26 @@
 @echo off
-setlocal EnableExtensions DisableDelayedExpansion
-pushd "%~dp0" || exit /b 1
-set "TOP="
-set "PREFIX="
-set "REMOTE="
-set "BRANCH="
-for /f "delims=" %%R in ('git rev-parse --show-toplevel') do set "TOP=%%R"
-for /f "delims=" %%R in ('git rev-parse --show-prefix') do set "PREFIX=%%R"
-for /f "delims=" %%R in ('git config --get remote.origin.url') do set "REMOTE=%%R"
-for /f "delims=" %%R in ('git branch --show-current') do set "BRANCH=%%R"
-if not defined TOP goto :wrong
-if not "%PREFIX%"=="CV/" goto :wrong
-if not "%BRANCH%"=="main" goto :wrong
-if /i not "%REMOTE%"=="https://github.com/mingching/mingching.github.io.git" goto :wrong
-set "ASSET=CV_Ming-Ching_Chang.pdf"
-git pull --ff-only origin main || goto :fail
-set "SPARSE="
-for /f "delims=" %%R in ('git config --bool core.sparseCheckout') do set "SPARSE=%%R"
-if /i "%SPARSE%"=="true" (
-    git -C "%TOP%" sparse-checkout add "/%ASSET%" || goto :fail
-)
-call "%~dp0build_cv_chang.bat" --no-pause
-if errorlevel 1 goto :fail
-copy /b /y "%~dp0cv_chang.pdf" "%TOP%\%ASSET%" >nul || goto :fail
-git -C "%TOP%" add -A -- CV "%ASSET%" || goto :fail
-git -C "%TOP%" diff --cached --quiet -- CV "%ASSET%"
-if errorlevel 2 goto :fail
+setlocal
+cd /d "%~dp0" || exit /b 1
+call bat_print.bat run PUBLISH "Publishing the PDF from your last build"
+
+rem Find the website folder even when this script is opened through the cv_chang shortcut.
+for /f "delims=" %%G in ('git rev-parse --show-toplevel') do cd /d "%%G"
+copy /y "CV\cv_chang.pdf" "CV_Ming-Ching_Chang.pdf" || goto :failed
+
+rem Commit only the CV sources and the public PDF. Push even if already committed.
+git add -- CV CV_Ming-Ching_Chang.pdf || goto :failed
+git diff --cached --quiet -- CV CV_Ming-Ching_Chang.pdf
+if errorlevel 2 goto :failed
 if errorlevel 1 (
-    git -C "%TOP%" commit --only -m "Publish rebuilt curriculum vitae" -- CV "%ASSET%" || goto :fail
+    git commit --only -m "Update curriculum vitae" -- CV CV_Ming-Ching_Chang.pdf || goto :failed
 )
-git push origin main || goto :fail
-echo Published to GitHub. After Pages deploys, open https://mingching.github.io/CV_Ming-Ching_Chang.pdf
-popd
+git push origin main || goto :failed
+
+call "%~dp0bat_print.bat" pass PUBLISH "Pushed to GitHub. GitHub Pages will deploy the PDF."
+if /i not "%~1"=="--no-pause" pause
 exit /b 0
-:wrong
-echo Run this from the CV folder on the main branch of mingching/mingching.github.io.
-:fail
-echo CV publication stopped. Review the messages above.
-popd
-pause
+
+:failed
+call "%~dp0bat_print.bat" fail PUBLISH "See the copy or Git message above."
+if /i not "%~1"=="--no-pause" pause
 exit /b 1
-@pause

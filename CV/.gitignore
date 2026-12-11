@@ -14,3 +14,4 @@
 *-blx.bib
 *.synctex*
 *.bak.*
+!/publication_counts.ps1
