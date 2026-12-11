@@ -8,6 +8,22 @@
   <p id="publication-search-status" class="publication-search__status" aria-live="polite"></p>
 </div>
 
+{% assign in_press = site.data.bib_publications.publications | where: "awaiting_year", true %}
+{% if in_press.size > 0 %}
+  <details class="pub-topic pub-topic--year" id="scholar-in-press" open>
+    <summary class="pub-topic__toggle">
+      <span>To Appear</span>
+      <span class="pub-topic__count">{{ in_press.size }} paper{% if in_press.size != 1 %}s{% endif %}</span>
+    </summary>
+    <div class="pub-topic__scroll">
+      <ol class="scholar-pub-list scholar-pub-list--year">
+        {% for publication in in_press %}
+          {% include publication-row.html publication=publication %}
+        {% endfor %}
+      </ol>
+    </div>
+  </details>
+{% endif %}
 {% for item in site.data.publication_year_counts %}
   {% assign year_string = item.year | append: '' %}
   {% assign year_paper_count = 0 %}
@@ -25,15 +41,7 @@
       <ol class="scholar-pub-list scholar-pub-list--year">
         {% for publication in site.data.bib_publications.publications %}
           {% if publication.year == year_string and publication.entry_type != 'patent' %}
-            <li class="all-publication-item">
-              {% if publication.scholar_url %}
-                <a href="{{ publication.scholar_url }}" target="_blank" rel="noopener">{{ publication.title }}</a>
-              {% else %}
-                <strong>{{ publication.title }}</strong>
-              {% endif %}
-              {% if publication.paper_url %}<a class="pub-paper-link" href="{{ publication.paper_url | relative_url }}" download>PDF</a>{% endif %}
-              <span class="scholar-pub-meta">{{ publication.authors }}. {{ publication.venue }}{% if publication.date_display %}, {{ publication.date_display }}{% endif %}.</span>
-            </li>
+            {% include publication-row.html publication=publication %}
           {% endif %}
         {% endfor %}
       </ol>

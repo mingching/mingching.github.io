@@ -161,6 +161,9 @@ def main():
             "category": fields.get("category", "Unclassified"),
             "scholar_url": fields.get("scholar_url", fields.get("url", "")),
         }
+        if fields.get("pubstate") == "inpress" and not sort_year and kind != "patent":
+            publication["awaiting_year"] = True
+            publication["date_display"] = "to appear"
         if kind == "patent" or publication["category"] == "Patents & Technology Transfer":
             # A patent family can include both a granted right in one jurisdiction
             # and an application in another.  The canonical BibTeX may explicitly
@@ -185,7 +188,7 @@ def main():
     if metadata is None:
         raise ValueError("Missing @misc{changWebsitePublicationStatistics,...} metadata entry")
 
-    publications.sort(key=lambda item: (item["sort_year"], item["sort_month"], item["sort_day"], item["title"].lower()), reverse=True)
+    publications.sort(key=lambda item: (item.get("awaiting_year", False), item["sort_year"], item["sort_month"], item["sort_day"], item["title"].lower()), reverse=True)
     paper_records = [item for item in publications if item["category"] != "Patents & Technology Transfer" and item["entry_type"] != "patent"]
     patent_records = [item for item in publications if item["category"] == "Patents & Technology Transfer" or item["entry_type"] == "patent"]
     journal_records = [item for item in paper_records if item["entry_type"] == "article"]
@@ -197,8 +200,9 @@ def main():
     annual = parse_annual(metadata["annual_totals"])
     expected_papers = int(metadata["paper_total"])
     expected_patents = int(metadata["patent_total"])
-    if sum(item["count"] for item in annual) != expected_papers:
-        raise ValueError("paper_total must equal the sum of annual_totals")
+    awaiting_year = sum(bool(item.get("awaiting_year")) for item in paper_records)
+    if sum(item["count"] for item in annual) + awaiting_year != expected_papers:
+        raise ValueError("paper_total must equal annual_totals plus accepted papers awaiting a year")
     if len(patent_records) != expected_patents:
         raise ValueError(f"Expected {expected_patents} patents, found {len(patent_records)}")
 

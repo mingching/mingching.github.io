@@ -1,0 +1,9 @@
+<li class="{{ include.row_class | default: 'all-publication-item' }}">
+  {% if include.publication.scholar_url %}
+    <a href="{{ include.publication.scholar_url }}" target="_blank" rel="noopener">{{ include.publication.title }}</a>
+  {% else %}
+    <strong>{{ include.publication.title }}</strong>
+  {% endif %}
+  {% if include.publication.paper_url %}<a class="pub-paper-link" href="{{ include.publication.paper_url | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+  <span class="scholar-pub-meta">{{ include.publication.authors }}. {{ include.publication.venue }}{% if include.publication.date_display %}, {{ include.publication.date_display }}{% endif %}.</span>
+</li>
