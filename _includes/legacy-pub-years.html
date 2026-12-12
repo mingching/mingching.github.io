@@ -45,18 +45,18 @@
 {% for section in sections %}
   {% assign additional = site.data.bib_publications.publications | where: "additional_record", section %}
   {% if additional.size > 0 %}
-    <details class="pub-topic" id="{% if section == 'Preprint' %}preprints{% else %}additional-records{% endif %}">
-      <summary class="pub-topic__toggle">
-        <span>{% if section == 'Preprint' %}Tech Reports and Preprints{% else %}Other Records Outside the CV{% endif %}</span>
-        <span class="pub-topic__count">{{ additional.size }} records</span>
-      </summary>
-      <div class="pub-topic__scroll">
-        <ol class="scholar-pub-list scholar-pub-list--year">
-          {% for publication in additional %}
-            {% include publication-row.html publication=publication %}
-          {% endfor %}
-        </ol>
-      </div>
-    </details>
+<details class="pub-topic" id="{% if section == 'Preprint' %}preprints{% else %}additional-records{% endif %}">
+  <summary class="pub-topic__toggle">
+    <span>{% if section == 'Preprint' %}Tech Reports and Preprints{% else %}Other Records Outside the CV{% endif %}</span>
+    <span class="pub-topic__count">{{ additional.size }} records</span>
+  </summary>
+  <div class="pub-topic__scroll">
+    <ol class="scholar-pub-list scholar-pub-list--year">
+      {% for publication in additional %}
+        {% include publication-row.html publication=publication %}
+      {% endfor %}
+    </ol>
+  </div>
+</details>
   {% endif %}
 {% endfor %}
