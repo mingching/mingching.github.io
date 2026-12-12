@@ -1,5 +1,5 @@
 <li class="{{ include.row_class | default: 'all-publication-item' }}">
-  {% if include.publication.scholar_url %}
+  {% if include.publication.scholar_url != empty and include.publication.scholar_url %}
     <a href="{{ include.publication.scholar_url }}" target="_blank" rel="noopener">{{ include.publication.title }}</a>
   {% else %}
     <strong>{{ include.publication.title }}</strong>

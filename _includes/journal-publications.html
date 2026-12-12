@@ -1,4 +1,4 @@
-{% assign journal_publications = site.data.bib_publications.publications | where: "entry_type", "article" %}
+{% assign journal_publications = site.data.bib_publications.publications | where: "entry_type", "article" | where_exp: "paper", "paper.additional_record == nil" %}
 {% assign journal_count = journal_publications | size %}
 <details class="pub-topic" open>
   <summary class="pub-topic__toggle">

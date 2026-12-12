@@ -43,7 +43,7 @@ code_papers:
     resource_url: https://github.com/ot-triton-lab/flash-sinkhorn
     resource_label: "GitHub code"
 
-  - title: "LSSGen: Leveraging Latent Space Scaling in Flow and Diffusion for Efficient Text-to-Image Generation"
+  - title: "LSSGen: Leveraging Latent Space Scaling in Flow and Diffusion for Efficient Text to Image Generation"
     venue: "ICCV Workshop 2025"
     paper: /assets/papers/_ICCV_2025__text2image_schedule.pdf
     resource_url: https://github.com/inventec-ai-center/LSSGen

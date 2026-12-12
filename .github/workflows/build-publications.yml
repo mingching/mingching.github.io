@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - "CV/chang.bib"
+      - "CV/publications.tex"
       - "data/chang.bib"
       - "scripts/build_publication_data.py"
   workflow_dispatch:
@@ -25,4 +27,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Build website publication data from chang.bib"
-          file_pattern: "_data/bib_publications.json _data/publication_year_counts.yml _data/publication_stats.yml"
+          file_pattern: "_data/bib_publications.json _data/publication_year_counts.yml _data/journal_publication_year_counts.yml _data/publication_stats.yml"

@@ -1,9 +1,9 @@
-<p class="archive__item-excerpt" style="margin-bottom: 1rem;">
-  The complete publication record is generated from the canonical <code>chang.bib</code> database. Search by title, author, venue, or year; for example, <em>Siwei</em>, <em>Jun-Wei</em>, <em>inspect</em>, or <em>AVSS</em>.
+<p class="archive__item-excerpt">
+  {{ site.data.publication_stats.paper_publications }} CV entries, including books, short papers, abstracts, theses and accepted work awaiting a publication year. Preprints and other records are listed separately below.
 </p>
 
 <div class="publication-search" role="search">
-  <label for="publication-search-input">Search all paper publications</label>
+  <label for="publication-search-input">Search all publications and preprints</label>
   <input id="publication-search-input" type="search" placeholder="Title, author, venue, or year" autocomplete="off">
   <p id="publication-search-status" class="publication-search__status" aria-live="polite"></p>
 </div>
@@ -26,61 +26,37 @@
 {% endif %}
 {% for item in site.data.publication_year_counts %}
   {% assign year_string = item.year | append: '' %}
-  {% assign year_paper_count = 0 %}
-  {% for publication in site.data.bib_publications.publications %}
-    {% assign archive_year = publication.archive_year | default: publication.year %}
-    {% if archive_year == year_string and publication.entry_type != 'patent' and publication.additional_record == nil %}
-      {% assign year_paper_count = year_paper_count | plus: 1 %}
-    {% endif %}
-  {% endfor %}
+  {% assign papers = site.data.bib_publications.publications | where: "year", year_string | where_exp: "paper", "paper.entry_type != 'patent'" | where_exp: "paper", "paper.additional_record == nil" %}
   <details class="pub-topic pub-topic--year" id="scholar-year-{{ item.year }}" open>
     <summary class="pub-topic__toggle">
       <span>{{ item.year }}</span>
-      <span class="pub-topic__count">{{ year_paper_count }} paper{% if year_paper_count != 1 %}s{% endif %}</span>
+      <span class="pub-topic__count">{{ papers.size }} {% if papers.size == 1 %}entry{% else %}entries{% endif %}</span>
     </summary>
     <div class="pub-topic__scroll">
       <ol class="scholar-pub-list scholar-pub-list--year">
-        {% for publication in site.data.bib_publications.publications %}
-          {% assign archive_year = publication.archive_year | default: publication.year %}
-          {% if archive_year == year_string and publication.entry_type != 'patent' and publication.additional_record == nil %}
-            {% include publication-row.html publication=publication %}
-          {% endif %}
-        {% endfor %}
-      </ol>
-    </div>
-  </details>
-  {% if item.year == 2024 %}
-    {% assign later = site.data.bib_publications.publications | where: "additional_record", "Later publication" | where: "year", "2024" %}
-    {% if later.size > 0 %}
-  <details class="pub-topic" id="later-publications-2024" open>
-    <summary class="pub-topic__toggle">
-      <span>December 2024 · Published after the UAlbany list</span>
-      <span class="pub-topic__count">{{ later.size }} papers</span>
-    </summary>
-    <div class="pub-topic__scroll">
-      <ol class="scholar-pub-list scholar-pub-list--year">
-        {% for publication in later %}
+        {% for publication in papers %}
           {% include publication-row.html publication=publication %}
         {% endfor %}
       </ol>
     </div>
   </details>
-    {% endif %}
+{% endfor %}
+{% assign sections = "Preprint,Other" | split: "," %}
+{% for section in sections %}
+  {% assign additional = site.data.bib_publications.publications | where: "additional_record", section %}
+  {% if additional.size > 0 %}
+    <details class="pub-topic" id="{% if section == 'Preprint' %}preprints{% else %}additional-records{% endif %}">
+      <summary class="pub-topic__toggle">
+        <span>{% if section == 'Preprint' %}Tech Reports and Preprints{% else %}Other Records Outside the CV{% endif %}</span>
+        <span class="pub-topic__count">{{ additional.size }} records</span>
+      </summary>
+      <div class="pub-topic__scroll">
+        <ol class="scholar-pub-list scholar-pub-list--year">
+          {% for publication in additional %}
+            {% include publication-row.html publication=publication %}
+          {% endfor %}
+        </ol>
+      </div>
+    </details>
   {% endif %}
 {% endfor %}
-{% assign additional = site.data.bib_publications.publications | where_exp: "item", "item.additional_record != nil" | where_exp: "item", "item.additional_record != 'Later publication'" %}
-{% if additional.size > 0 %}
-  <details class="pub-topic" id="additional-records">
-    <summary class="pub-topic__toggle">
-      <span>Additional Preprints, Book Chapters, Abstracts and Committee Messages</span>
-      <span class="pub-topic__count">{{ additional.size }} records</span>
-    </summary>
-    <div class="pub-topic__scroll">
-      <ol class="scholar-pub-list scholar-pub-list--year">
-        {% for publication in additional %}
-          {% include publication-row.html publication=publication %}
-        {% endfor %}
-      </ol>
-    </div>
-  </details>
-{% endif %}

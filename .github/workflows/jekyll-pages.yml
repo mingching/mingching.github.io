@@ -28,6 +28,9 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5 # 更新到 v5
 
+      - name: Generate publication lists and totals from the CV
+        run: python3 scripts/build_publication_data.py
+
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:

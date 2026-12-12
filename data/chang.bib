@@ -1,16 +1,5 @@
-% Ming-Ching Chang publication database
-% Canonical source for the website. Edit this file, then run:
-%   python scripts/build_publication_data.py
-% Existing legacy keys are retained; newer entries use concise Topic:Task:VenueYear keys.
-
-@misc{changWebsitePublicationStatistics,
-  entry_role = {site_metadata},
-  paper_total = {227},
-  patent_total = {27},
-  annual_totals = {2027:1;2026:41;2025:27;2024:18;2023:15;2022:22;2021:15;2020:13;2019:9;2018:13;2017:7;2016:4;2015:10;2014:5;2013:2;2012:3;2011:6;2010:5;2009:2;2008:2;2007:1;2004:1;2001:1;1998:2;1997:1},
-  note = {The total includes accepted papers awaiting a publication year. Annual counts through 2024 follow the author-maintained record.},
-}
-
+% Website metadata and patents. The publication list and citations come from CV/publications.tex and CV/chang.bib.
+% cv_key links an older website record to its CV citation key.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%% Manuscripts %%%%%%%%
@@ -168,6 +157,7 @@
   note = {To appear},
   category = {Computer Vision & Machine Learning},
   website_record = {yes},
+  cv_key = {FedDig:Digests:TIST},
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -364,6 +354,7 @@
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:lgwcVrK6X84C},
   paper_url = {/assets/papers/FlashSinkhorn_paper.pdf},
   website_record = {yes},
+  cv_key = {FlashSinkhornIO:ICML2026},
 }
 
 @inproceedings{Optimization:Diverse:CVPR2026,
@@ -615,6 +606,7 @@
   category = {Medical AI & Healthcare},
   paper_url = {/assets/papers/LLaMbaSeg_CARE2025.pdf},
   website_record = {yes},
+  cv_key = {LatentGuided:MICCAI2025},
 }
 
 @inproceedings{ExposureMetadata:Forensics:ISM2025,
@@ -673,12 +665,13 @@
 
 @inproceedings{Continual:learning:arXiv2025,
   title = {Continual Learning with Synthetic Boundary Experience Blending},
-  author = {CF Hsu and Ming-Ching Chang and WC Chen},
+  author = {Chih-Fan Hsu and Ming-Ching Chang and Wei-Chiao Chen},
   year = {2025},
   venue = {arXiv e-prints, arXiv: 2507.23534, 2025},
   category = {Computer Vision & Machine Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:0CzhzZyukY4C},
   website_record = {yes},
+  supplemental = {yes},
 }
 
 @inproceedings{E4:Energy:AAAI2025,
@@ -713,11 +706,12 @@
   category = {Industrial AI & Scientific Computing},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:buQ7SEKw-1sC},
   website_record = {yes},
+  supplemental = {yes},
 }
 
 @article{Integrating:manual:Paper2025,
   title = {Integrating Manual Preprocessing with Automated Feature Extraction for Improved Rodent Seizure Classification},
-  author = {An Yu and M Singh and Abhineet Kumar Pandey and E Dybas and A Agarwal and Y Kao and G Zhao and TJ Kao and ...},
+  author = {An Yu and Mannut Singh and Abhineet Kumar Pandey and Elizabeth Dybas and Aditya Agarwal and Yifan Kao and Guangliang Zhao and Tzu-Jen Kao and Xin Li and Damian S. Shin and Ming-Ching Chang},
 
   year = {2025},
   month = {apr},
@@ -729,7 +723,7 @@
 
 @inproceedings{IntelliCardiac:Intelligent:Paper2025,
   title = {IntelliCardiac: An Intelligent Platform for Cardiac Image Segmentation and Classification},
-  author = {Ting Yu Tsai and An Yu and MS Maadugundu and IJ Mohima and UH Barsha and MHF Chen and ...},
+  author = {Ting Yu Tsai and An Yu and Meghana Spurthi Maadugundu and Ishrat Jahan Mohima and Umme Habiba Barsha and Mei-Hwa F. Chen and Balakrishnan Prabhakaran and Ming-Ching Chang},
 
   year = {2025},
   month = {aug},
@@ -742,7 +736,7 @@
 
 @inproceedings{Latent:Orthogonal:Paper2025,
   title = {Latent Orthogonal Perturbation: A Data Poisoning Approach to Prevent Unauthorized LoRA Fine-Tuning},
-  author = {HB Tan and CY Fu and Ming-Ching Chang and WC Chen},
+  author = {Hong Bin Tan and Ching Yun Fu and Ming-Ching Chang and Wei-Chiao Chen},
   year = {2025},
   month = {aug},
   date = {2025-08-11},
@@ -825,12 +819,13 @@
 
 @inproceedings{Sharpness:Aware:arXiv2025,
   title = {Sharpness-Aware Geometric Defense for Robust Out-of-Distribution Detection},
-  author = {JL Li and Ming-Ching Chang and WC Chen},
+  author = {Jeng-Lin Li and Ming-Ching Chang and Wei-Chiao Chen},
   year = {2025},
   venue = {arXiv preprint arXiv:2508.17174, 2025},
   category = {Computer Vision & Machine Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:P7Ujq4OLJYoC},
   website_record = {yes},
+  supplemental = {yes},
 }
 
 @article{GAN:Spotting:ACM2025,
@@ -847,7 +842,7 @@
 
 @inproceedings{Training:free:AAAI2025,
   title = {Training-Free Image Manipulation Localization Using Diffusion Models},
-  author = {Zhenfei Zhang and Ming-Ching Chang and X Li},
+  author = {Zhenfei Zhang and Ming-Ching Chang and Xin Li},
   year = {2025},
   month = {apr},
   date = {2025-04-11},
@@ -855,6 +850,7 @@
   category = {Trustworthy AI & Media Forensics},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vDZJ-YLwNdEC},
   website_record = {yes},
+  cv_key = {TrainingFree:AAAI2025},
 }
 
 @article{Unsupervised:domain:IJGIS2025,
@@ -922,6 +918,7 @@
   category = {Video Analytics, Tracking & Transportation},
   paper_url = {https://www.albany.edu/faculty/mchang2/files/2023-08_CVGIP_Fisheye_DETRAC.pdf},
   website_record = {yes},
+  cv_key = {FisheyeDETRAC:IPPR2023},
 }
 
 @inproceedings{AICity:Org:CVPRW2022,
@@ -934,6 +931,7 @@
   url = {https://arxiv.org/abs/2204.10380},
   paper_url = {https://arxiv.org/pdf/2204.10380},
   website_record = {yes},
+  cv_key = {6thAI:CVPR2022},
 }
 
 @inproceedings{IEEE:2023:Paper,
@@ -1014,13 +1012,14 @@
 
 @inproceedings{live:video:Paper2015,
   title = {A Live Video Analytic System for Affect Analysis in Public Space},
-  author = {J Chen and Ming-Ching Chang and Peter Tu},
+  author = {Jixu Chen and Ming-Ching Chang and Peter Tu},
   year = {2015},
   month = {may},
   venue = {2015 11th IEEE International Conference and Workshops on Automatic Face and …, 2015},
   category = {Video Analytics, Tracking & Transportation},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:70eg2SAEIzsC},
   website_record = {yes},
+  supplemental = {yes},
 }
 
 @inproceedings{machine:learning:Paper2022,
@@ -1032,11 +1031,12 @@
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:TIZ-Mc8IlK0C},
   website_record = {yes},
   additional_record = {Conference abstract},
+  supplemental = {yes},
 }
 
 @article{machine:learning:Paper2022:2,
   title = {A Machine Learning Inversion Scheme for Determining Interaction from Scattering},
-  author = {Ming-Ching Chang and CH Tung and SY Chang and JM Carrillo and Y Wang and BG Sumpter and ...},
+  author = {Ming-Ching Chang and Chi-Huan Tung and Shou-Yi Chang and Jan Michael Carrillo and Yangyang Wang and Bobby G. Sumpter and Guan-Rong Huang and Changwoo Do and Wei-Ren Chen},
   year = {2022},
   month = {feb},
   date = {2022-02-28},
@@ -1044,6 +1044,7 @@
   category = {Industrial AI & Scientific Computing},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:b1wdh0AR-JQC},
   website_record = {yes},
+  cv_key = {MachineLearning:Communicat2022},
 }
 
 @inproceedings{IMD:Benchmark:AAAI2024,
@@ -1141,6 +1142,7 @@
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XD-gHx7UXLsC},
   website_record = {yes},
   booktitle = {CVPR Workshop on AI City Challenge},
+  cv_key = {AICity:IEEE2020},
 }
 
 @inproceedings{efficient:ckks:Paper2023,
@@ -1206,6 +1208,7 @@
   category = {Video Analytics, Tracking & Transportation},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:9Nmd_mFXekcC},
   website_record = {yes},
+  supplemental = {yes},
 }
 
 @inproceedings{Chen:Chang:Tian:Yu:Tu:Social:ICIP2015,
@@ -1237,6 +1240,7 @@
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:foquWX3nUaYC},
   website_record = {yes},
   additional_record = {Preprint},
+  supplemental = {yes},
 }
 
 @inproceedings{Chang:etal:Cloud:ICIP2017,
@@ -1275,12 +1279,13 @@
 
 @inproceedings{Cross:cultural:Paper2015,
   title = {Cross-Cultural Training Analysis via Social Science and Computer Vision Methods},
-  author = {Peter Tu and J Chen and Ming-Ching Chang and Ting Yu and TP Tian and G Rubin and J Hockett and ...},
+  author = {Peter Tu and A. Logan-Terry and J. Chen and G. Rubin and Ming-Ching Chang and J. Hockett and Ting Yu and T.-P. Tian},
   year = {2015},
   venue = {Procedia Manufacturing 3, 4068-4075, 2015},
   category = {Industrial AI & Scientific Computing},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HoB7MX3m0LUC},
   website_record = {yes},
+  cv_key = {CrossCulture:AHFE2015},
 }
 
 @inproceedings{Cross:scale:Paper,
@@ -1349,12 +1354,13 @@
 
 @article{DetPoseNet:Improving:TIP2022,
   title = {DetPoseNet: Improving Multi-Person Pose Estimation via Coarse-Pose Filtering},
-  author = {Lipeng Ke and Ming-Ching Chang and H Qi and S Lyu},
+  author = {Lipeng Ke and Ming-Ching Chang and Honggang Qi and Siwei Lyu},
   year = {2022},
   venue = {IEEE Transactions on Image Processing 31, 2782-2795, 2022},
   category = {Video Analytics, Tracking & Transportation},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:VaXvl8Fpj5cC},
   website_record = {yes},
+  cv_key = {DetPoseNetImprove:TIP2022},
 }
 
 @inproceedings{DETRAC:new:arXiv2015,
@@ -1414,13 +1420,14 @@
 
 @article{PLSA:Efficient:Paper2019,
   title = {Efficient Algorithms for Graph Regularized PLSA for Probabilistic Topic Modeling},
-  author = {Xin Wang and Ming-Ching Chang and L Wang and S Lyu},
+  author = {Xin Wang and Ming-Ching Chang and Siwei Lyu},
   year = {2019},
   month = {feb},
   venue = {Pattern Recognition 86, 236-247, 2019},
   category = {Generative AI & Multimodal Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WqliGbK-hY8C},
   website_record = {yes},
+  cv_key = {EfficientAlgorithms:Pattern2019},
 }
 
 @inproceedings{FHEW:Efficient:ACM2024,
@@ -1469,6 +1476,7 @@
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:URolC5Kub84C},
   website_record = {yes},
   booktitle = {International Conference on Intelligent Robots and Systems (IROS)},
+  cv_key = {ExplainableEfficient:IROS2020},
 }
 
 @inproceedings{BgPatches:BMVC2019,
@@ -1546,9 +1554,9 @@
 
 @inproceedings{chang:etal:mva98,
   title = {Fast Search Algorithms for \{IC\} Printed Mark Quality Inspection},
-  author = {Ming-Ching Chang},
+  author = {Ming-Ching Chang and Hsien-Yei Chen and Chiou-Shann Fuh},
   year = {1998},
-  venue = {National Taiwan University Taipei, Taiwan, 1998},
+  venue = {IAPR Workshop on Machine Vision Applications (MVA), Chiba, Japan, pp. 183–188},
   category = {Computer Vision & Machine Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eQOLeE2rZwMC},
   website_record = {yes},
@@ -1640,6 +1648,7 @@
   scholar_url = {https://doi.org/10.46586/tches.v2025.i1.314-339},
   additional_record = {Later publication},
   website_record = {yes},
+  cv_key = {GPUAcceleration:TCHES2024},
 }
 
 @inproceedings{VOS:AVSS2019,
@@ -1656,13 +1665,14 @@
 
 @inproceedings{Group:context:WACV2012,
   title = {Group Context Learning for Event Recognition},
-  author = {Y Zhang and Weina Ge and Ming-Ching Chang and Xiaoming Liu},
+  author = {Yimeng Zhang and Weina Ge and Ming-Ching Chang and Xiaoming Liu},
   year = {2012},
   month = {jan},
   venue = {2012 IEEE Workshop on the Applications of Computer Vision (WACV), 249-255, 2012},
   category = {Generative AI & Multimodal Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:W7OEmFMy1HYC},
   website_record = {yes},
+  cv_key = {GroupLevel:WACV2012},
 }
 
 @inproceedings{Chang:Krahnstoever:Lim:Yu:AMMCSS2010,
@@ -1721,6 +1731,7 @@
   category = {Medical AI & Healthcare},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:FPJr55Dyh1AC},
   website_record = {yes},
+  cv_key = {ImprovedT1:ISMRM2013},
 }
 
 @inproceedings{Improving:class:Paper2022,
@@ -1818,6 +1829,7 @@
   category = {Industrial AI & Scientific Computing},
   scholar_url = {https://doi.org/10.1107/S1600576724004515},
   website_record = {yes},
+  cv_key = {InferringStructure:Journal2024},
 }
 
 @inproceedings{Inferring:Structure:Paper,
@@ -1842,12 +1854,13 @@
 
 @inproceedings{LDW:Learnable:arXiv2021,
   title = {Learnable Discrete Wavelet Pooling (LDW-Pooling) for Convolutional Networks},
-  author = {BS Wang and JW Hsieh and Ming-Ching Chang and PY Chen and Lipeng Ke and S Lyu},
+  author = {Bor-Shiun Wang and Jun-Wei Hsieh and Ping-Yang Chen and Ming-Ching Chang and Lipeng Ke and Siwei Lyu},
   year = {2021},
   venue = {arXiv preprint arXiv:2109.06638, 2021},
   category = {Computer Vision & Machine Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:p__nRnzSRKYC},
   website_record = {yes},
+  cv_key = {LDWPooling:BMVC2021},
 }
 
 @inproceedings{Learning:multi:Paper2024,
@@ -1982,13 +1995,14 @@
 
 @inproceedings{Modeling:transition:Paper2015,
   title = {Modeling Transition Patterns Between Events for Temporal Human Action Segmentation and Classification},
-  author = {Yelin Kim and J Chen and Ming-Ching Chang and Xin Wang and Emily Mower Provost and S Lyu},
+  author = {Yelin Kim and Jixu Chen and Ming-Ching Chang and Xin Wang and Emily M. Provost and Siwei Lyu},
   year = {2015},
   month = {may},
   venue = {2015 11th IEEE International Conference and Workshops on Automatic Face and …, 2015},
   category = {Trustworthy AI & Media Forensics},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:isC4tDSrTZIC},
   website_record = {yes},
+  cv_key = {JointEvent:FG2015},
 }
 
 @inproceedings{MOTE-NAS:Multi:Paper2024,
@@ -2054,12 +2068,13 @@
 
 @inproceedings{MULTI:PASS:Paper2020,
   title = {MULTI-PASS YOLOV3 FOR SCOOTER LICENSE PLATE DETECTION AND RECOGNITION (Best Paper Candidate)},
-  author = {Ming-Ching Chang and JW Hsieh and CM Tsai and ZY Lin},
+  author = {Ming-Ching Chang and Jun-Wei Hsieh and Chun-Ming Tsai and Zong-Yi Lin},
   year = {2020},
   venue = {The 33rd IPPR Conference On Computer Vision, Graphics, And Image Processing …, 2020},
   category = {Computer Vision & Machine Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:e_rmSamDkqQC},
   website_record = {yes},
+  cv_key = {MultiPass:IPPR2020},
 }
 
 @inproceedings{Multi:Scale:Paper,
@@ -2103,12 +2118,14 @@
 
 @inproceedings{Occupancy:sensing:Paper2019,
   title = {Occupancy Sensing and Activity Recognition with Cameras and Wireless Sensors},
-  author = {Yang Zhao and Peter Tu and Ming-Ching Chang} and year = {2019},
+  author = {Yang Zhao and Peter Tu and Ming-Ching Chang},
+  year = {2019},
 
   venue = {Proceedings of the 2nd Workshop on Data Acquisition to Analysis, 1-6, 2019},
   category = {Video Analytics, Tracking & Transportation},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:_Re3VWB3Y0AC},
   website_record = {yes},
+  cv_key = {OccupancySensing:Workshop2019},
 }
 
 @inproceedings{multimodal:semantic:Paper2022,
@@ -2217,13 +2234,14 @@
 
 @article{DCE:Quantitative:Paper2015,
   title = {Quantitative Pharmacokinetic Analysis of Prostate Cancer DCE-MRI at 3 T: Comparison of Two Arterial Input Functions on Cancer Detection with Digitized Whole Mount …},
-  author = {Fiona M. Fennessy and Andriy Fedorov and T Penzkofer and KW Kim and MS Hirsch and MG Vangel and ...},
+  author = {Fiona M. Fennessy and Andriy Fedorov and Tobias Penzkofer and Kyung Won Kim and Michelle S. Hirsch and Mark G. Vangel and Paul Masry and Trevor A. Flood and Ming-Ching Chang and Clare M. Tempany and Robert V. Mulkern and Sandeep N. Gupta},
 
   year = {2015},
   venue = {Magnetic resonance imaging 33 (7), 886-894, 2015},
   category = {Medical AI & Healthcare},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eflP2zaiRacC},
   website_record = {yes},
+  cv_key = {QuantitativePharmacokinetic:Magnetic2015},
 }
 
 @inproceedings{Railcar:ICIP2020,
@@ -2273,12 +2291,13 @@
 
 @inproceedings{Robust:adversarial:arXiv2018,
   title = {Robust Adversarial Perturbation on Deep Proposal-Based Models},
-  author = {Y Li and D Tian and Ming-Ching Chang and Xiao Bian and S Lyu},
+  author = {Yuezun Li and Daniel Tian and Ming-Ching Chang and Xiao Bian and Siwei Lyu},
   year = {2018},
   venue = {arXiv preprint arXiv:1809.05962, 2018},
   category = {Computer Vision & Machine Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ipzZ9siozwsC},
   website_record = {yes},
+  cv_key = {UniversalAdversarial:BMVC2018},
 }
 
 @article{Robust:attentive:Paper2022,
@@ -2467,6 +2486,7 @@ Data Reconstruction and Analysis using \{PCA\}},
   scholar_url = {https://store.computer.org/csdl/proceedings-article/mipr/2024/514200a061/215yrbrKWLm},
   month = {aug},
   website_record = {yes},
+  cv_key = {Diffusion:Model:Paper},
 }
 
 @inproceedings{Text:image:Paper2022,
@@ -2488,6 +2508,7 @@ Data Reconstruction and Analysis using \{PCA\}},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:r_AWSJRzSzQC},
   month = {aug},
   website_record = {yes},
+  cv_key = {TextSleuthNew:MIPR2024},
 }
 
 @inproceedings{2018:nvidia:CVPR2018,
@@ -2498,6 +2519,7 @@ Data Reconstruction and Analysis using \{PCA\}},
   category = {Video Analytics, Tracking & Transportation},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WA5NYHcadZ8C},
   website_record = {yes},
+  cv_key = {NVIDIAAI:IEEE2018},
 }
 
 @inproceedings{AICity:Org:CVPRW2019,
@@ -2578,7 +2600,7 @@ Data Reconstruction and Analysis using \{PCA\}},
 
 @inproceedings{VOT:thermal:Paper2015,
   title = {The Thermal Infrared Visual Object Tracking VOT-TIR2015 Challenge Results},
-  author = {M Felsberg and A Berg and G Hager and J Ahlberg and M Kristan and J Matas and A Leonardis and ...},
+  author = {Participating team: Yuezun Li and Dawei Du and Longyin Wen and Lipeng Ke and Ming-Ching Chang and Honggang Qi and Siwei Lyu},
 
   year = {2015},
   venue = {Proceedings of the ieee international conference on computer vision …, 2015},
@@ -2589,7 +2611,7 @@ Data Reconstruction and Analysis using \{PCA\}},
 
 @inproceedings{visual:object:Paper2015,
   title = {The Visual Object Tracking VOT2015 Challenge Results},
-  author = {( as participating team)},
+  author = {Participating team: Yuezun Li and Dawei Du and Longyin Wen and Lipeng Ke and Ming-Ching Chang and Honggang Qi and Siwei Lyu},
   year = {2015},
   venue = {Proceedings of the IEEE international conference on computer vision …, 2015},
   category = {Video Analytics, Tracking & Transportation},
@@ -2599,12 +2621,13 @@ Data Reconstruction and Analysis using \{PCA\}},
 
 @inproceedings{Towards:multimodal:Paper2022,
   title = {Towards Multimodal Semantic Consistency Analysis of Long Form Articles},
-  author = {Y Chen and Ming-Ching Chang},
+  author = {Yuwei Chen and Ming-Ching Chang},
   year = {2022},
   venue = {2022 IEEE 5th International Conference on Multimedia Information Processing …, 2022},
   category = {Computer Vision & Machine Learning},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:edDO8Oi4QzsC},
   website_record = {yes},
+  cv_key = {TowardMultimodal:MIPR2022},
 }
 
 @inproceedings{Karthik:Chang:Krahnstoever:WACV2011,
@@ -2693,6 +2716,7 @@ Data Reconstruction and Analysis using \{PCA\}},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:IUKN3-7HHlwC},
   additional_record = {Book chapter},
   website_record = {yes},
+  supplemental = {yes},
 }
 
 @inproceedings{Uu-mamba:uncertainty:Paper2024,
@@ -2772,6 +2796,7 @@ Data Reconstruction and Analysis using \{PCA\}},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:PVjk1bu6vJQC},
   website_record = {yes},
   additional_record = {Committee message},
+  supplemental = {yes},
 }
 
 @inproceedings{Who:did:arXiv2018,
@@ -3125,4 +3150,94 @@ Data Reconstruction and Analysis using \{PCA\}},
   category = {Patents & Technology Transfer},
   scholar_url = {https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:4TOpqqG69KYC},
   website_record = {yes},
+}
+
+% Author and topic details for CV entries with no matching legacy title.
+
+@book{ObjectWindowsProgramming:7001994,
+  title = {ObjectWindows Programming: Principle and Practice},
+  author = {Ming-Ching Chang},
+  category = {Computer Vision & Machine Learning},
+}
+
+@inproceedings{EffectiveLightWeight:IPPR2021,
+  title = {Effective LightWeight Feature Fusion Feature Pyramid Network for Extremely Small Object Detection},
+  author = {Ping-Yang Chen and Ming-Ching Chang and Jun-Wei Hsieh and Yong-Sheng Chen and Bor-Shiun Wang and Cheng-Han Chou and Bo-Chuan Lin},
+  category = {Computer Vision & Machine Learning},
+}
+
+@inproceedings{EdgeCloud:NCWIA2021,
+  title = {Edge Cloud Collaborative Computing for Drone-Based Vehicle Flow Estimation in 5th Generation Wireless Systems},
+  author = {Ping-Yang Chen and Jun-Wei Hsieh and Yong-Sheng Chen and Ming-Ching Chang and Zhen-Wei Chen},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@inproceedings{5thAI:CVPR2021,
+  title = {The 5th AI City Challenge},
+  author = {Milind Naphade and Shuo Wang and David C. Anastasiu and Zheng Tang and Ming-Ching Chang and Xiaodong Yang and Yue Yao and Liang Zheng and Pranamesh Chakraborty and Anuj Sharma and Qi Feng and Vitaly Ablavsky and Stan Sclaroff},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@inproceedings{4thAI:IEEE2020,
+  title = {The 4th AI City Challenge},
+  author = {Milind Naphade and Shuo Wang and David C. Anastasiu and Zheng Tang and Ming-Ching Chang and Xiaodong Yang and Liang Zheng and Anuj Sharma and Rama Chellappa and Pranamesh Chakraborty},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@inproceedings{UADETRAC:AVSS2018,
+  title = {UA-DETRAC 2018: Report of AVSS2018 \& IWT4S Challenge on Advanced Traffic Monitoring},
+  author = {Siwei Lyu and Ming-Ching Chang and Dawei Du and Wenbo Li and Yi Wei and Marco Del Coco and Pierluigi Carcagni and et al.},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@inproceedings{MultiScale:ICIP2018,
+  title = {Multi-scale Supervised Network for Human Pose Estimation},
+  author = {Lipeng Ke and Ming-Ching Chang and Honggang Qi and Siwei Lyu},
+  category = {Computer Vision & Machine Learning},
+}
+
+@inproceedings{3DVideo:GNYMVM2014,
+  title = {3D Video Visualization for Event Summarization},
+  author = {Yueming Yang and Ming-Ching Chang and Siwei Lyu and Peter Tu},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@inproceedings{SocialInteraction:GNYMVM2014,
+  title = {Social Interaction Analysis at a Distance},
+  author = {Peter Tu and Tai-Peng Tian and Ming-Ching Chang and Jixu Chen and Ting Yu},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@inproceedings{SocialInteraction:NSFFBIDARP2014,
+  title = {Social Interaction Analysis},
+  author = {Ming-Ching Chang and Jixu Chen and Tai-Peng Tian and Peter Tu and Ting Yu},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@inproceedings{GroupLevel:GNYMVM2012,
+  title = {Group-level Scenario Recognition},
+  author = {Ming-Ching Chang and Yimeng Zhang and Weina Ge and Xiaoming Liu},
+  category = {Video Analytics, Tracking & Transportation},
+}
+
+@misc{RobustAttentive:arXiv2021,
+  author = {Hui Guo and Shu Hu and Xin Wang and Ming-Ching Chang and Siwei Lyu},
+}
+
+@misc{LearningDiscrete:arXiv2021,
+  author = {Bor-Shiun Wang and Jun-Wei Hsieh and Ming-Ching Chang and Ping-Yang Chen and Lipeng Ke and Siwei Lyu},
+}
+
+@misc{IctuOculi:arXiv2018,
+  author = {Yuezun Li and Ming-Ching Chang and Siwei Lyu},
+}
+
+@misc{Open-eye:open:Paper2022:Preprint,
+  eprint = {2205.06680},
+  author = {Hui Guo and Shu Hu and Xin Wang and Ming-Ching Chang and Siwei Lyu},
+}
+
+@misc{chang:etal:mva98:Conference,
+  category = {Computer Vision & Machine Learning},
+  author = {Ming-Ching Chang},
 }

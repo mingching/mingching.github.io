@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Build Jekyll publication data from the canonical BibTeX database.
-
-Run this after editing data/chang.bib.  It writes the data files used by the
-site and refuses to silently accept a malformed database.
-"""
+"""Build the website from CV citations, enriched with website links and full names."""
 from __future__ import annotations
 
 import argparse
@@ -53,13 +49,14 @@ def parse(block: str):
     kind, key = match.groups()
     body = block[match.end() : -1]
     fields = {}
-    field_re = re.compile(r"(?m)^\s*([A-Za-z][\w-]*)\s*=\s*[\{\"]")
+    # Accept plain BibTeX years and month macros as well as braced/quoted values.
+    field_re = re.compile(r'(?m)^\s*([A-Za-z][\w-]*)\s*=\s*([{"]?)')
     hits = list(field_re.finditer(body))
     for index, hit in enumerate(hits):
         name = hit.group(1).lower()
         tail = hits[index + 1].start() if index + 1 < len(hits) else len(body)
         value = body[hit.end() : tail].strip().rstrip(",").strip()
-        if value.endswith("}") or value.endswith('"'):
+        if hit.group(2) and value.endswith("}" if hit.group(2) == "{" else '"'):
             value = value[:-1]
         fields[name] = value.strip().replace("\\{", "{").replace("\\}", "}")
     return kind.lower(), key.strip(), fields
@@ -71,16 +68,9 @@ def yaml_quote(value: str) -> str:
 
 def display_text(value: str) -> str:
     """Remove BibTeX-only brace protection from text rendered on the website."""
-    value = (value or "").replace("\\{", "{").replace("\\}", "}")
+    value = (value or "").replace(r"\textquoteright{}", "’").replace(r"\&", "&").replace("--", "–")
+    value = value.replace("\\{", "{").replace("\\}", "}")
     return value.replace("{", "").replace("}", "").strip()
-
-
-def parse_annual(value: str):
-    result = []
-    for pair in value.split(";"):
-        year, count = pair.strip().split(":", 1)
-        result.append({"year": int(year), "count": int(count)})
-    return sorted(result, key=lambda item: item["year"], reverse=True)
 
 
 def publication_date(fields: dict[str, str]):
@@ -119,30 +109,113 @@ def display_venue(venue: str, year: int, month: int) -> str:
     return re.sub(r"\s{2,}", " ", venue).strip(" ,")
 
 
+def read_records(path):
+    records = {}
+    for block in bib_entries(path.read_text(encoding="utf-8-sig")):
+        kind, key, fields = parse(block)
+        if key in records:
+            raise ValueError(f"Duplicate key in {path}: {key}")
+        records[key] = (kind, fields)
+    return records
+
+
+def cv_citations(path):
+    """Mirror the sections used by CV/publication_counts.ps1."""
+    text = re.sub(r"(?<!\\)%[^\n]*", "", path.read_text(encoding="utf-8-sig"))
+    sections = re.split(r"\\section\*?\{([^}]+)\}", text)
+    seen = set()
+    for heading, body in zip(sections[1::2], sections[2::2]):
+        for key in re.findall(r"\\cvpaper\s*\{\s*([^}\s]+)\s*\}", body):
+            if key in seen:
+                raise ValueError(f"Repeated CV citation: {key}")
+            seen.add(key)
+            yield key, heading == "Tech Reports and Preprints"
+    if not seen:
+        raise ValueError("No CV citations found")
+
+
+def title_key(title):
+    return re.sub("[^a-z0-9]", "", display_text(title).lower())
+
+
+def cv_record(key, kind, fields, details, preprint):
+    """The CV determines membership, title and date. Preserve richer web metadata."""
+    year = fields.get("year", "").strip()
+    if not re.fullmatch(r"\d{4}|to appear", year, re.I):
+        raise ValueError(f"{key}: supply a year or 'to appear'")
+    result = dict(fields)
+    result["year"] = year if year.isdigit() else ""
+    same_year = year == details.get("year")
+    month = fields.get("month") or (details.get("month", "") if same_year else "")
+    result["month"] = month[:3].lower()
+    if fields.get("day") and result["year"] and result["month"]:
+        result["date"] = f"{year}-{MONTH_NUMBERS[result['month']]:02}-{int(fields['day']):02}"
+    elif same_year and not fields.get("date"):
+        result["date"] = details.get("date", "")
+    if not result["year"]:
+        result["pubstate"] = "inpress"
+    for field in ("category", "paper_url", "scholar_url", "url"):
+        if not fields.get(field) and details.get(field):
+            result[field] = details[field]
+    if fields.get("url") and not fields.get("scholar_url"):
+        result["scholar_url"] = fields["url"]
+    result["author"] = fields.get("web_author") or details.get("author") or fields["author"]
+    venue = fields.get("journal") or fields.get("booktitle") or fields.get("howpublished", "")
+    if preprint:
+        result["additional_record"] = "Preprint"
+        arxiv = re.search(r"\b\d{4}\.\d{4,5}(?:v\d+)?\b", fields.get("eprint") or details.get("eprint") or venue)
+        if arxiv:
+            identifier = arxiv.group()
+            venue = f"arXiv:{identifier}"
+            result["scholar_url"] = "https://arxiv.org/abs/" + identifier
+            result["paper_url"] = "https://arxiv.org/pdf/" + identifier
+    else:
+        if fields.get("cvdetails") and (kind in ("book", "phdthesis") or venue in ("Demo Paper", "IPPR Conference on Computer Vision", "(as participating team)")):
+            detail = fields["cvdetails"]
+            if fields.get("day"):
+                detail = re.sub(r", [A-Za-z]+\.? \d{1,2}$", "", detail)
+            venue += ", " + detail
+        web_venue = details.get("venue") or details.get("journal") or details.get("booktitle")
+        if web_venue and same_year and details.get("kind") == kind and "arxiv" not in web_venue.lower() and "…" not in web_venue:
+            venue = web_venue
+    result["venue"] = fields.get("venue") or venue
+    return result
+
+
+def website_records(args):
+    web = read_records(args.bib)
+    cv = read_records(args.cv_bib)
+    by_key, by_title = {}, {}
+    for key, (kind, fields) in web.items():
+        if kind == "patent" or fields.get("supplemental") == "yes":
+            yield kind, key, fields
+            continue
+        fields["kind"] = kind
+        by_key[fields.get("cv_key", key)] = fields
+        if fields.get("title"):
+            by_title[title_key(fields["title"])] = fields
+    for key, preprint in cv_citations(args.cv_list):
+        if key not in cv:
+            raise ValueError(f"{key} is listed in {args.cv_list} but missing from {args.cv_bib}")
+        kind, fields = cv[key]
+        if not fields.get("title") or not fields.get("author"):
+            raise ValueError(f"{key}: title and author are required")
+        details = by_key.get(key) or by_title.get(title_key(fields["title"]), {})
+        yield kind, key, cv_record(key, kind, fields, details, preprint)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--bib", type=Path, default=Path("data/chang.bib"))
+    parser.add_argument("--cv-bib", type=Path, default=Path("CV/chang.bib"))
+    parser.add_argument("--cv-list", type=Path, default=Path("CV/publications.tex"))
     parser.add_argument("--output-dir", type=Path, default=Path("_data"))
     parser.add_argument("--check", action="store_true", help="verify outputs without writing them")
     args = parser.parse_args()
 
     publications = []
-    metadata = None
-    seen_titles = set()
-    for block in bib_entries(args.bib.read_text(encoding="utf-8")):
-        kind, key, fields = parse(block)
-        if fields.get("entry_role") == "site_metadata":
-            metadata = fields
-            continue
-        if fields.get("website_record") != "yes":
-            continue
-        title = fields.get("title", "").strip()
-        if not title:
-            raise ValueError(f"{key}: website record has no title")
-        normalized = re.sub(r"[^a-z0-9]+", "", title.lower())
-        if normalized in seen_titles:
-            raise ValueError(f"Duplicate title in canonical BibTeX: {title}")
-        seen_titles.add(normalized)
+    for kind, key, fields in website_records(args):
+        title = fields["title"]
         venue = display_text(fields.get("venue", fields.get("journal", fields.get("booktitle", ""))))
         sort_year, sort_month, sort_day, date_display = publication_date(fields)
         venue = display_venue(venue, sort_year, sort_month)
@@ -161,11 +234,9 @@ def main():
             "category": fields.get("category", "Unclassified"),
             "scholar_url": fields.get("scholar_url", fields.get("url", "")),
         }
-        if fields.get("archive_year"):
-            publication["archive_year"] = fields["archive_year"]
-            reason = fields.get("archive_reason", "accepted")
-            publication["date_display"] += f" ({reason} {fields['archive_year']})"
-        if fields.get("additional_record"):
+        if fields.get("supplemental") == "yes":
+            publication["additional_record"] = "Other"
+        elif fields.get("additional_record"):
             publication["additional_record"] = fields["additional_record"]
         if fields.get("pubstate") == "inpress" and not sort_year and kind != "patent":
             publication["awaiting_year"] = True
@@ -191,44 +262,26 @@ def main():
         if fields.get("paper_url"):
             publication["paper_url"] = fields["paper_url"]
         publications.append(publication)
-    if metadata is None:
-        raise ValueError("Missing @misc{changWebsitePublicationStatistics,...} metadata entry")
 
     publications.sort(key=lambda item: (item.get("awaiting_year", False), item["sort_year"], item["sort_month"], item["sort_day"], item["title"].lower()), reverse=True)
-    paper_records = [item for item in publications if item["category"] != "Patents & Technology Transfer" and item["entry_type"] != "patent"]
-    patent_records = [item for item in publications if item["category"] == "Patents & Technology Transfer" or item["entry_type"] == "patent"]
+    paper_records = [
+        item for item in publications
+        if item["entry_type"] != "patent" and not item.get("additional_record")
+    ]
+    patent_records = [item for item in publications if item["entry_type"] == "patent"]
     journal_records = [item for item in paper_records if item["entry_type"] == "article"]
-    journal_annual = Counter(
-        int(item["year"])
-        for item in journal_records
-        if item["year"].isdigit()
-    )
-    annual = parse_annual(metadata["annual_totals"])
-    archive_counts = Counter(
-        item.get("archive_year", item["year"]) for item in paper_records
-        if not item.get("additional_record") and not item.get("awaiting_year")
-    )
-    for item in annual:
-        if item["year"] >= 2022 and archive_counts[str(item["year"])] != item["count"]:
-            raise ValueError(f"Annual list and chart disagree for {item['year']}")
-    expected_papers = int(metadata["paper_total"])
-    expected_patents = int(metadata["patent_total"])
-    awaiting_year = sum(bool(item.get("awaiting_year")) for item in paper_records)
-    if sum(item["count"] for item in annual) + awaiting_year != expected_papers:
-        raise ValueError("paper_total must equal annual_totals plus accepted papers awaiting a year")
-    if len(patent_records) != expected_patents:
-        raise ValueError(f"Expected {expected_patents} patents, found {len(patent_records)}")
-
-    catalog = {"publications": publications, "source": "data/chang.bib"}
+    annual = Counter(item["sort_year"] for item in paper_records if item["sort_year"])
+    journal_annual = Counter(item["sort_year"] for item in journal_records if item["sort_year"])
+    catalog = {"publications": publications, "source": "CV/chang.bib"}
     stats = {
-        "paper_publications": expected_papers,
+        "paper_publications": len(paper_records),
         "journal_publications": len(journal_records),
-        "patents": expected_patents,
-        "source_note": metadata.get("note", ""),
+        "patents": len(patent_records),
+        "source_note": "CV publication entries including works to appear. Preprints are listed separately.",
     }
     outputs = {
         args.output_dir / "bib_publications.json": json.dumps(catalog, indent=2, ensure_ascii=False) + "\n",
-        args.output_dir / "publication_year_counts.yml": "\n".join(f"- {{ year: {item['year']}, count: {item['count']} }}" for item in annual) + "\n",
+        args.output_dir / "publication_year_counts.yml": "\n".join(f"- {{ year: {year}, count: {count} }}" for year, count in sorted(annual.items(), reverse=True)) + "\n",
         args.output_dir / "journal_publication_year_counts.yml": "\n".join(
             f"- {{ year: {year}, count: {count} }}"
             for year, count in sorted(journal_annual.items(), reverse=True)
@@ -244,7 +297,7 @@ def main():
                 path.write_text(text, encoding="utf-8")
     if args.check and stale:
         raise SystemExit("Generated publication data is stale: " + ", ".join(map(str, stale)))
-    print(f"Validated {len(publications)} BibTeX records; {expected_papers} paper publications and {expected_patents} patents are published on the site.")
+    print(f"Validated {len(publications)} BibTeX records; {len(paper_records)} paper publications and {len(patent_records)} patents are published on the site.")
 
 
 if __name__ == "__main__":

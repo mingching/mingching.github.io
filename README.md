@@ -4,16 +4,16 @@ Personal academic homepage: https://mingching.github.io/
 
 ## Updating publications from BibTeX
 
-`data/chang.bib` is the canonical publication database for this site. Edit it
-first, then run `python scripts/build_publication_data.py`. The script creates
-the Jekyll data files used by the topic list, annual totals, and publication
-metrics. Do not edit those generated files directly.
+Edit CV/chang.bib and list the corresponding citation keys in CV/publications.tex.
+The six CV publication categories supply the website and Excel totals. Tech reports
+and preprints are searchable separately. Use full names for new authors. Optional
+web_author, category, url and paper_url fields provide web-specific details.
+The existing data/chang.bib file supplies legacy author names, topic and link
+metadata, patents and separately listed supplemental entries. Use cv_key there
+when a legacy key differs from the CV key.
 
-When `data/chang.bib` is committed to `main`, the **Build publication data from
-BibTeX** GitHub Action repeats this step automatically and commits any generated
-changes. The special `changWebsitePublicationStatistics` record at the top of
-the BibTeX file keeps the author-verified annual totals and should be updated
-when a new publication year is finalized.
+Run python scripts/build_publication_data.py to refresh the site data locally.
+The Pages build also regenerates it from the same checkout before Jekyll runs.
 
 ## 🖊️ How to update content (no HTML needed)
 

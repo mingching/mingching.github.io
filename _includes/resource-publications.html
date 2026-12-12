@@ -11,7 +11,7 @@
         {% assign matching_publications = site.data.bib_publications.publications | where: "title", publication.title %}
         {% assign citation = matching_publications | first %}
         <li class="journal-publication-item">
-          {% if citation.scholar_url %}
+          {% if citation.scholar_url != empty and citation.scholar_url %}
           <a href="{{ citation.scholar_url }}" target="_blank" rel="noopener">{{ citation.title }}</a>
           {% else %}
           <strong>{{ citation.title | default: publication.title }}</strong>
