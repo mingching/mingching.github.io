@@ -1,0 +1,14 @@
+{% assign abstracts = site.data.bib_publications.publications | where: "cv_section", "Peer-Reviewed Short/Abstract Publications" %}
+<details class="pub-topic" open>
+  <summary class="pub-topic__toggle">
+    <span>Short Papers and Abstracts</span>
+    <span class="pub-topic__count">{{ abstracts.size }} records</span>
+  </summary>
+  <div class="pub-topic__scroll">
+    <ol class="scholar-pub-list">
+      {% for publication in abstracts %}
+        {% include publication-row.html publication=publication row_class="abstract-publication-item" %}
+      {% endfor %}
+    </ol>
+  </div>
+</details>

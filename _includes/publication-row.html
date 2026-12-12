@@ -5,5 +5,6 @@
     <strong>{{ include.publication.title }}</strong>
   {% endif %}
   {% if include.publication.paper_url %}<a class="pub-paper-link" href="{{ include.publication.paper_url | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+  {% if include.publication.preprint_url %}<a class="pub-paper-link" href="{{ include.publication.preprint_url }}" target="_blank" rel="noopener">arXiv preprint</a>{% endif %}
   <span class="scholar-pub-meta">{{ include.publication.authors }}. {{ include.publication.venue }}{% if include.publication.date_display %}, {{ include.publication.date_display }}{% endif %}.</span>
 </li>

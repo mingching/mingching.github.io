@@ -14,6 +14,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
+      "cv_section": "Referred Journal Publications",
       "awaiting_year": true
     },
     {
@@ -30,6 +31,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2603.24680",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://arxiv.org/pdf/2603.24680"
     },
     {
@@ -45,7 +47,8 @@
       "sort_month": 12,
       "sort_day": 17,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://accv2026.org/conference-program/#:~:text=Reflect%20for%20Free"
+      "scholar_url": "https://accv2026.org/conference-program/#:~:text=Reflect%20for%20Free",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "ForceEdit:Editing:arXiv2026",
@@ -61,6 +64,7 @@
       "sort_day": 10,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2612.16323",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2612.16323"
     },
@@ -78,6 +82,7 @@
       "sort_day": 9,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2612.14234",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2612.14234"
     },
@@ -95,6 +100,7 @@
       "sort_day": 1,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2612.02686",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2612.02686"
     },
@@ -112,6 +118,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://openreview.net/pdf?id=v9TJRTPJEp"
     },
     {
@@ -128,6 +135,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://openreview.net/pdf?id=i4EGsPX5qd"
     },
     {
@@ -144,6 +152,7 @@
       "sort_day": 29,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2611.39862",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2611.39862"
     },
@@ -161,6 +170,7 @@
       "sort_day": 26,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2611.35956",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2611.35956"
     },
@@ -178,6 +188,7 @@
       "sort_day": 16,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://arxiv.org/abs/2610.23297",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2610.23297"
     },
@@ -195,6 +206,7 @@
       "sort_day": 14,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://arxiv.org/abs/2610.19520",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2610.19520"
     },
@@ -212,6 +224,7 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/MILCOM2026_Waveforms_CFO.pdf"
     },
     {
@@ -228,6 +241,7 @@
       "sort_day": 25,
       "category": "Medical AI & Healthcare",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/MICCAI26_RatSeizure_cameraready.pdf"
     },
     {
@@ -244,6 +258,7 @@
       "sort_day": 8,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/TRACE_TAR_Challange3.pdf"
     },
     {
@@ -260,6 +275,7 @@
       "sort_day": 8,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2608.17044",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://arxiv.org/pdf/2608.17044"
     },
     {
@@ -275,7 +291,8 @@
       "sort_month": 9,
       "sort_day": 8,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://github.com/bill900214/role-separated-hierarchical-wbf"
+      "scholar_url": "https://github.com/bill900214/role-separated-hierarchical-wbf",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "FETV:TrafficViolation:ECCVW2026",
@@ -290,7 +307,8 @@
       "sort_month": 9,
       "sort_day": 8,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://github.com/MoyoG/FETV"
+      "scholar_url": "https://github.com/MoyoG/FETV",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "TwoStageFusion:CrossCity:ECCVW2026",
@@ -305,7 +323,8 @@
       "sort_month": 9,
       "sort_day": 8,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://github.com/chelsea16-spec/aicity2026-track6-two-stage-fusion"
+      "scholar_url": "https://github.com/chelsea16-spec/aicity2026-track6-two-stage-fusion",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "SILVA-Mamba:Spatial:ICIP2026",
@@ -320,7 +339,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://doi.org/10.1109/ICIP61757.2026.11630416"
+      "scholar_url": "https://doi.org/10.1109/ICIP61757.2026.11630416",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "MAESTRO:ImageEditing:AVSS2026",
@@ -335,7 +355,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "ForensiText:SceneText:AVSS2026",
@@ -351,6 +372,7 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/Beyond_OCR.pdf"
     },
     {
@@ -367,6 +389,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/AVSS2026-246.pdf"
     },
     {
@@ -383,6 +406,7 @@
       "sort_day": 3,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/_ICPR__LLaVA_MR.pdf"
     },
     {
@@ -399,6 +423,7 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2511.14143",
+      "cv_section": "Referred Journal Publications",
       "paper_url": "/assets/papers/SMART_Final.pdf"
     },
     {
@@ -415,6 +440,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:7H_MAutzIkAC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "preprint_url": "https://arxiv.org/abs/2507.23534",
       "paper_url": "https://arxiv.org/pdf/2507.23534"
     },
     {
@@ -431,6 +458,7 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/MIPR_Industrial_FM_2026.pdf"
     },
     {
@@ -447,6 +475,7 @@
       "sort_day": 30,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2607.28166",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2607.28166"
     },
@@ -464,6 +493,7 @@
       "sort_day": 27,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://arxiv.org/abs/2607.23924",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2607.23924"
     },
@@ -481,6 +511,7 @@
       "sort_day": 8,
       "category": "Medical AI & Healthcare",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/PreClaim_GCT_2026_AIME___shortpaper.pdf"
     },
     {
@@ -497,6 +528,7 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://aclanthology.org/2026.trustnlp-main.4/",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/UAPR_TrustNLP2026.pdf"
     },
     {
@@ -513,6 +545,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ALROH1vI_8AC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://arxiv.org/pdf/2602.04170"
     },
     {
@@ -528,7 +561,8 @@
       "sort_month": 7,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "FlashSinkhornIO:ICML2026",
@@ -544,6 +578,7 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:lgwcVrK6X84C",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/FlashSinkhorn_paper.pdf"
     },
     {
@@ -560,6 +595,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/9_Causal_Volterra_Dynamics_of_.pdf"
     },
     {
@@ -576,6 +612,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:U4n9YNQMCAIC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/AIMS/papers/Chen_Weight_Group-wise_Post-Training_Quantization_for_Medical_Foundation_Model_CVPRW_2026_paper.pdf"
     },
     {
@@ -592,6 +629,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/SoREL_CVPR2026.pdf"
     },
     {
@@ -608,6 +646,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:MpfHP-DdYjUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/papers/Tsai_Optimization-Diverse_Transformer_Adaptation_with_Gated_Heterogeneous_Fusion_for_Robust_Thermal_CVPRW_2026_paper.pdf"
     },
     {
@@ -624,6 +663,7 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/cvpr26_FAVE.pdf"
     },
     {
@@ -640,6 +680,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:cK4Rrx0J3m0C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/papers/Kiefer_4th_Workshop_on_Maritime_Computer_Vision_MaCVi_Challenge_Overview_CVPRW_2026_paper.pdf"
     },
     {
@@ -656,6 +697,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
+      "cv_section": "Referred Journal Publications",
       "paper_url": "/assets/papers/FE_DETRAC_2026.pdf"
     },
     {
@@ -672,6 +714,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/PatchEAD_WACV2026.pdf"
     },
     {
@@ -688,6 +731,7 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://doi.org/10.1609/aaai.v40i44.41094",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/_AAAI2026__Diffusion_Bias.pdf"
     },
     {
@@ -772,6 +816,7 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/IEEE_ISM2025_Exposure_Metadata.pdf"
     },
     {
@@ -788,6 +833,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/AICity_Challenge_2025.pdf"
     },
     {
@@ -803,7 +849,8 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:6yz0xqPARnAC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:6yz0xqPARnAC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "LSSGen:LatentScaling:ICCVW2025",
@@ -819,6 +866,7 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/LSSGen_ICCVW2025.pdf"
     },
     {
@@ -835,6 +883,7 @@
       "sort_day": 23,
       "category": "Medical AI & Healthcare",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "/assets/papers/LLaMbaSeg_CARE2025.pdf"
     },
     {
@@ -850,7 +899,26 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BJbdYPG6LGMC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BJbdYPG6LGMC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+    },
+    {
+      "key": "Sharpness:Aware:arXiv2025",
+      "entry_type": "misc",
+      "title": "Sharpness-Aware Geometric Defense for Robust Out-of-Distribution Detection",
+      "authors": "Jeng-Lin Li and Ming-Ching Chang and Wei-Chiao Chen",
+      "venue": "arXiv:2508.17174",
+      "year": "2025",
+      "month": "aug",
+      "date_display": "Aug. 24, 2025",
+      "sort_year": 2025,
+      "sort_month": 8,
+      "sort_day": 24,
+      "category": "Computer Vision & Machine Learning",
+      "scholar_url": "https://arxiv.org/abs/2508.17174",
+      "cv_section": "Tech Reports and Preprints",
+      "additional_record": "Preprint",
+      "paper_url": "https://arxiv.org/pdf/2508.17174"
     },
     {
       "key": "Latent:Orthogonal:Paper2025",
@@ -865,7 +933,8 @@
       "sort_month": 8,
       "sort_day": 11,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QD3KBmkZPeQC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QD3KBmkZPeQC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "LLM:Enhancing:Paper2025",
@@ -880,7 +949,8 @@
       "sort_month": 8,
       "sort_day": 11,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:jL-93Qbq4QoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:jL-93Qbq4QoC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "IntelliCardiac:Intelligent:Paper2025",
@@ -895,7 +965,8 @@
       "sort_month": 8,
       "sort_day": 6,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Bg7qf7VwUHIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Bg7qf7VwUHIC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "IntelliCardiac:Intelligent:Paper2025:Preprint",
@@ -911,6 +982,7 @@
       "sort_day": 6,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://arxiv.org/abs/2505.03838",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2505.03838"
     },
@@ -927,7 +999,8 @@
       "sort_month": 8,
       "sort_day": 3,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:gKiMpY-AVTkC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:gKiMpY-AVTkC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Rlministyler:Light:arXiv2025",
@@ -943,6 +1016,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://www.ijcai.org/proceedings/2025/125",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://www.ijcai.org/proceedings/2025/0125.pdf"
     },
     {
@@ -958,7 +1032,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://2025.ieeeigarss.org/TempDev/view_paper.php?PaperNum=5980&SessionID=1149"
+      "scholar_url": "https://2025.ieeeigarss.org/TempDev/view_paper.php?PaperNum=5980&SessionID=1149",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "GAN:Spotting:ACM2025",
@@ -973,7 +1048,8 @@
       "sort_month": 7,
       "sort_day": 31,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2tRrZ1ZAMYUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2tRrZ1ZAMYUC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "BF-YOLOv7:Helmet:IEAAIE2025",
@@ -988,7 +1064,8 @@
       "sort_month": 7,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://link.springer.com/chapter/10.1007/978-981-96-8892-0_22"
+      "scholar_url": "https://link.springer.com/chapter/10.1007/978-981-96-8892-0_22",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Open:set:Paper2025",
@@ -1003,7 +1080,8 @@
       "sort_month": 6,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:NyGDZy8z5eUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:NyGDZy8z5eUC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "DNN:comprehensive:Paper2025",
@@ -1018,7 +1096,8 @@
       "sort_month": 5,
       "sort_day": 25,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sJsF-0ZLhtgC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sJsF-0ZLhtgC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Scale:aware:TIP2025",
@@ -1033,7 +1112,8 @@
       "sort_month": 4,
       "sort_day": 24,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BJbdYPG6LGMC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BJbdYPG6LGMC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "E4:Energy:AAAI2025:Preprint",
@@ -1049,6 +1129,7 @@
       "sort_day": 11,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2503.04865",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2503.04865"
     },
@@ -1065,7 +1146,24 @@
       "sort_month": 4,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ZzlSgRqYykMC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ZzlSgRqYykMC",
+      "cv_section": "Referred Journal Publications"
+    },
+    {
+      "key": "Generative:Kolmogorov:APS2025",
+      "entry_type": "inproceedings",
+      "title": "Generative Kolmogorov-Arnold Network Architecture for Enhanced Quantative Small Angle Neutron Scattering Data Analysis",
+      "authors": "Chi-Huan Tung and Wei-Ren Chen and Changwoo Do and Lijie Ding and Jan-Michael Y. Carrillo and Bobby G. Sumpter and Ming-Ching Chang",
+      "venue": "APS Global Physics Summit, Anaheim, CA, USA",
+      "year": "2025",
+      "month": "mar",
+      "date_display": "Mar. 20, 2025",
+      "sort_year": 2025,
+      "sort_month": 3,
+      "sort_day": 20,
+      "category": "Industrial AI & Scientific Computing",
+      "scholar_url": "https://meetings-archive.aps.org/smt/2025/mar-s39/",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Who:brings:WACV2025",
@@ -1080,7 +1178,8 @@
       "sort_month": 2,
       "sort_day": 26,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:nZcligLrVowC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:nZcligLrVowC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Who:brings:WACV2025:Preprint",
@@ -1096,6 +1195,7 @@
       "sort_day": 26,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://arxiv.org/abs/2412.02946",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2412.02946"
     },
@@ -1112,7 +1212,8 @@
       "sort_month": 2,
       "sort_day": 26,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:artPoR2Yc-kC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:artPoR2Yc-kC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Scattering:based:JCP2025",
@@ -1127,7 +1228,8 @@
       "sort_month": 2,
       "sort_day": 21,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:8xutWZnSdmoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:8xutWZnSdmoC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Underwater:Enhancement:TCI2025",
@@ -1142,7 +1244,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "TrainingFree:AAAI2025",
@@ -1157,7 +1260,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vDZJ-YLwNdEC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vDZJ-YLwNdEC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "E4:Energy:AAAI2025",
@@ -1172,7 +1276,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fbc8zXXH2BUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fbc8zXXH2BUC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Robust:defense:Paper2025",
@@ -1187,7 +1292,8 @@
       "sort_month": 1,
       "sort_day": 11,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:nVrZBo8bIpAC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:nVrZBo8bIpAC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "System:verifying:Paper2025",
@@ -1205,22 +1311,6 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:yFnVuubrUp4C",
       "patent_status": "granted",
       "jurisdictions": "US"
-    },
-    {
-      "key": "Sharpness:Aware:arXiv2025",
-      "entry_type": "inproceedings",
-      "title": "Sharpness-Aware Geometric Defense for Robust Out-of-Distribution Detection",
-      "authors": "Jeng-Lin Li and Ming-Ching Chang and Wei-Chiao Chen",
-      "venue": "arXiv preprint arXiv:2508.17174",
-      "year": "2025",
-      "month": "",
-      "date_display": "2025",
-      "sort_year": 2025,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:P7Ujq4OLJYoC",
-      "additional_record": "Other"
     },
     {
       "key": "Segmentation:model:Paper2025",
@@ -1359,22 +1449,6 @@
       "jurisdictions": "US"
     },
     {
-      "key": "Generative:Kolmogorov:Paper2025",
-      "entry_type": "inproceedings",
-      "title": "Generative Kolmogorov-Arnold Network Architecture for Enhanced Quantative Small Angle Neutron Scattering Data Analysis",
-      "authors": "CH Tung and WR Chen and Changwoo Do and L Ding and JMY Carrillo and BG Sumpter and Ming-Ching Chang",
-      "venue": "APS Global Physics Summit",
-      "year": "2025",
-      "month": "",
-      "date_display": "2025",
-      "sort_year": 2025,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:buQ7SEKw-1sC",
-      "additional_record": "Other"
-    },
-    {
       "key": "Federated:learning:Paper2025",
       "entry_type": "patent",
       "title": "Federated learning system using synonym",
@@ -1409,22 +1483,6 @@
       "jurisdictions": "US"
     },
     {
-      "key": "Continual:learning:arXiv2025",
-      "entry_type": "inproceedings",
-      "title": "Continual Learning with Synthetic Boundary Experience Blending",
-      "authors": "Chih-Fan Hsu and Ming-Ching Chang and Wei-Chiao Chen",
-      "venue": "arXiv e-prints, arXiv: 2507.23534",
-      "year": "2025",
-      "month": "",
-      "date_display": "2025",
-      "sort_year": 2025,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:0CzhzZyukY4C",
-      "additional_record": "Other"
-    },
-    {
       "key": "GPUAcceleration:TCHES2024",
       "entry_type": "article",
       "title": "GPU Acceleration for FHEW/TFHE Bootstrapping",
@@ -1437,7 +1495,8 @@
       "sort_month": 12,
       "sort_day": 9,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://doi.org/10.46586/tches.v2025.i1.314-339"
+      "scholar_url": "https://doi.org/10.46586/tches.v2025.i1.314-339",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Scattering:based:JCP2025:Preprint",
@@ -1453,6 +1512,7 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://arxiv.org/abs/2412.15474",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2412.15474"
     },
@@ -1470,6 +1530,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/b6e118c759c16f2424997bbb6a1ffd61-Abstract-Conference.html",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/b6e118c759c16f2424997bbb6a1ffd61-Paper-Conference.pdf"
     },
     {
@@ -1486,6 +1547,7 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2411.14505",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2411.14505"
     },
@@ -1502,7 +1564,8 @@
       "sort_month": 10,
       "sort_day": 27,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:bKqednn6t2AC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:bKqednn6t2AC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "FHEW:Efficient:ACM2024",
@@ -1517,7 +1580,8 @@
       "sort_month": 10,
       "sort_day": 27,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tH6gc1N1XXoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tH6gc1N1XXoC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Set-Nas:Sample:ICIP2024",
@@ -1532,7 +1596,8 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:3htObqc8RwsC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:3htObqc8RwsC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Image:manipulation:Paper2024",
@@ -1547,7 +1612,8 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:OR75R8vi5nAC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:OR75R8vi5nAC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Learning:multi:Paper2024",
@@ -1562,7 +1628,8 @@
       "sort_month": 9,
       "sort_day": 29,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:OP4eGU-M3BUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:OP4eGU-M3BUC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Cardiovascular:Segmentation:arXiv2024",
@@ -1578,6 +1645,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2409.14305",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2409.14305"
     },
@@ -1594,7 +1662,8 @@
       "sort_month": 8,
       "sort_day": 7,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:KbBQZpvPDL4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:KbBQZpvPDL4C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "InferringStructure:Journal2024",
@@ -1609,7 +1678,8 @@
       "sort_month": 8,
       "sort_day": 1,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://doi.org/10.1107/S1600576724004515"
+      "scholar_url": "https://doi.org/10.1107/S1600576724004515",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Uu-mamba:uncertainty:Paper2024",
@@ -1625,6 +1695,7 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:yqoGN6RLRZoC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://arxiv.org/pdf/2405.17496"
     },
     {
@@ -1640,7 +1711,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:r_AWSJRzSzQC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:r_AWSJRzSzQC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Diffusion:Model:Paper",
@@ -1655,7 +1727,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://store.computer.org/csdl/proceedings-article/mipr/2024/514200a061/215yrbrKWLm"
+      "scholar_url": "https://store.computer.org/csdl/proceedings-article/mipr/2024/514200a061/215yrbrKWLm",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Dual:Phase:Paper2024",
@@ -1670,7 +1743,8 @@
       "sort_month": 7,
       "sort_day": 15,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Aul-kAQHnToC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Aul-kAQHnToC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "8th:city:CVPR2024",
@@ -1686,6 +1760,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:cWzG1nlazyYC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://arxiv.org/pdf/2404.09432"
     },
     {
@@ -1702,6 +1777,7 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://arxiv.org/abs/2405.17496",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2405.17496"
     },
@@ -1718,7 +1794,8 @@
       "sort_month": 4,
       "sort_day": 14,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HIFyuExEbWQC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HIFyuExEbWQC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Unveiling:mesoscopic:Paper2024",
@@ -1733,7 +1810,8 @@
       "sort_month": 4,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2VqYfGB8ITEC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2VqYfGB8ITEC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "8th:city:CVPR2024:Preprint",
@@ -1749,6 +1827,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2404.09432",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2404.09432"
     },
@@ -1765,7 +1844,8 @@
       "sort_month": 3,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XvxMoLDsR5gC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XvxMoLDsR5gC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Addressing:long:arXiv2024",
@@ -1781,6 +1861,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2403.02363",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2403.02363"
     },
@@ -1798,6 +1879,7 @@
       "sort_day": 20,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2402.12627",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2402.12627"
     },
@@ -1814,7 +1896,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:OTTXONDVkokC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:OTTXONDVkokC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Pushing:limit:AAAI2024",
@@ -1829,7 +1912,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:dBIO0h50nwkC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:dBIO0h50nwkC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "IMD:Benchmark:AAAI2024",
@@ -1844,7 +1928,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sNmaIFBj_lkC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sNmaIFBj_lkC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "FootUlcer:Augmentation:arXiv2024",
@@ -1860,8 +1945,25 @@
       "sort_day": 16,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2401.08422",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2401.08422"
+    },
+    {
+      "key": "Vocoder:Artifacts:Book2024",
+      "entry_type": "incollection",
+      "title": "Using Vocoder Artifacts for Audio Deepfakes Detection",
+      "authors": "Chengzhe Sun and Ehab AlBadawy and Timothy F. Davison and Sarah R. Robinson and Ming-Ching Chang and Siwei Lyu",
+      "venue": "Adversarial Multimedia Forensics, Advances in Information Security, vol. 104, pp. 263–282, Springer",
+      "year": "2024",
+      "month": "",
+      "date_display": "2024",
+      "sort_year": 2024,
+      "sort_month": 0,
+      "sort_day": 0,
+      "category": "Trustworthy AI & Media Forensics",
+      "scholar_url": "https://link.springer.com/chapter/10.1007/978-3-031-49803-9_11",
+      "cv_section": "Book / Book Chapter"
     },
     {
       "key": "Privacy:computing:Paper2024",
@@ -1911,6 +2013,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2312.16771",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2312.16771"
     },
@@ -1927,7 +2030,8 @@
       "sort_month": 11,
       "sort_day": 24,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://doi.org/10.1093/llc/fqad065"
+      "scholar_url": "https://doi.org/10.1093/llc/fqad065",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "IMD:Benchmark:AAAI2024:Preprint",
@@ -1943,6 +2047,7 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://arxiv.org/abs/2311.14218",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2311.14218"
     },
@@ -1959,7 +2064,8 @@
       "sort_month": 10,
       "sort_day": 8,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LO7wyVUgiFcC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LO7wyVUgiFcC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Gan:generated:Paper2023",
@@ -1974,7 +2080,8 @@
       "sort_month": 9,
       "sort_day": 28,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kuK5TVdYjLIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kuK5TVdYjLIC",
+      "cv_section": "Book / Book Chapter"
     },
     {
       "key": "Gan:generated:Paper2023:Conference",
@@ -1989,7 +2096,8 @@
       "sort_month": 9,
       "sort_day": 28,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kuK5TVdYjLIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kuK5TVdYjLIC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Smiletrack:Similarity:AAAI2024:Preprint",
@@ -2005,6 +2113,7 @@
       "sort_day": 20,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2211.08824v3",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2211.08824v3"
     },
@@ -2022,6 +2131,7 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2308.12817",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2308.12817"
     },
@@ -2039,6 +2149,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-08_CVGIP_Fisheye_DETRAC.pdf"
     },
     {
@@ -2054,7 +2165,8 @@
       "sort_month": 6,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:GtLg2Ama23sC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:GtLg2Ama23sC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Fisheye8k:benchmark:CVPR2023:Preprint",
@@ -2070,6 +2182,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2305.17449",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2305.17449"
     },
@@ -2087,6 +2200,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2304.07500",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2304.07500"
     },
@@ -2103,7 +2217,8 @@
       "sort_month": 3,
       "sort_day": 28,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://doi.org/10.1007/s10845-023-02109-0"
+      "scholar_url": "https://doi.org/10.1007/s10845-023-02109-0",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "OZML:Carbon:Trends:2023",
@@ -2118,7 +2233,8 @@
       "sort_month": 3,
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:bz8QjSJIRt4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:bz8QjSJIRt4C",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Video:analytics:CVPR2023",
@@ -2133,23 +2249,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:_FM0Bhl9EiAC"
-    },
-    {
-      "key": "Using:vocoder:Paper2023",
-      "entry_type": "inproceedings",
-      "title": "Using Vocoder Artifacts for Audio Deepfakes Detection",
-      "authors": "Chengzhe Sun and E AlBadawy and TF Davison and SR Robinson and Ming-Ching Chang and S Lyu",
-      "venue": "Adversarial Multimedia Forensics, 263-282",
-      "year": "2023",
-      "month": "",
-      "date_display": "2023",
-      "sort_year": 2023,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:IUKN3-7HHlwC",
-      "additional_record": "Other"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:_FM0Bhl9EiAC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Two:stage:Paper2023",
@@ -2164,7 +2265,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:4hFrxpcac9AC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:4hFrxpcac9AC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Transformer:Based:Paper2023",
@@ -2179,7 +2281,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:0izLItjtcgwC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:0izLItjtcgwC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "AICity:Org:CVPRW2023",
@@ -2194,7 +2297,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:z_wVstp3MssC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:z_wVstp3MssC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Region:aware:Paper2023",
@@ -2209,7 +2313,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:a9-T7VOCCH8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:a9-T7VOCCH8C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Prb:fpn:CVPR2023",
@@ -2224,7 +2329,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:FAceZFleit8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:FAceZFleit8C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Fedrated:learning:Paper2023",
@@ -2273,7 +2379,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QYdC8u9Cj1oC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QYdC8u9Cj1oC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "CNN:Instance:Paper2022",
@@ -2288,7 +2395,8 @@
       "sort_month": 11,
       "sort_day": 13,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:xtoqd-5pKcoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:xtoqd-5pKcoC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Scale:Aware:arXiv2022",
@@ -2304,6 +2412,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2211.06835",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2211.06835"
     },
@@ -2321,6 +2430,7 @@
       "sort_day": 3,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2210.00698",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2210.00698"
     },
@@ -2338,6 +2448,7 @@
       "sort_day": 3,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2210.00737",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2210.00737"
     },
@@ -2354,7 +2465,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Ug5p-4gJ2f0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Ug5p-4gJ2f0C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "CLSyn:MIPR2022",
@@ -2369,7 +2481,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XoXfffV-tXoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XoXfffV-tXoC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "6thAI:CVPR2022",
@@ -2385,6 +2498,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2204.10380",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://arxiv.org/pdf/2204.10380"
     },
     {
@@ -2401,6 +2515,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2204.10380",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2204.10380"
     },
@@ -2417,7 +2532,8 @@
       "sort_month": 5,
       "sort_day": 23,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tuHXwOkdijsC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tuHXwOkdijsC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Eyes:tell:Paper2022",
@@ -2432,7 +2548,8 @@
       "sort_month": 5,
       "sort_day": 23,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:4MWp96NkSFoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:4MWp96NkSFoC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Open-eye:open:Paper2022:Preprint",
@@ -2448,6 +2565,7 @@
       "sort_day": 0,
       "category": "Unclassified",
       "scholar_url": "https://arxiv.org/abs/2205.06680",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2205.06680"
     },
@@ -2465,15 +2583,16 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2203.05983",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2203.05983"
     },
     {
       "key": "MachineLearning:Communicat2022",
       "entry_type": "article",
-      "title": "A Machine Learning Inversion Approach for Determining Effective Interaction Potential from Scattering",
+      "title": "A Machine Learning Inversion Scheme for Determining Interaction from Scattering",
       "authors": "Ming-Ching Chang and Chi-Huan Tung and Shou-Yi Chang and Jan Michael Carrillo and Yangyang Wang and Bobby G. Sumpter and Guan-Rong Huang and Changwoo Do and Wei-Ren Chen",
-      "venue": "Communications Physics 5 (1), 46",
+      "venue": "Communications Physics, vol. 5, Article 46",
       "year": "2022",
       "month": "feb",
       "date_display": "Feb. 28, 2022",
@@ -2481,7 +2600,9 @@
       "sort_month": 2,
       "sort_day": 28,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:b1wdh0AR-JQC"
+      "scholar_url": "https://doi.org/10.1038/s42005-021-00778-y",
+      "cv_section": "Referred Journal Publications",
+      "paper_url": "https://www.nature.com/articles/s42005-021-00778-y.pdf"
     },
     {
       "key": "Gan:generated:Paper2023:Preprint",
@@ -2497,24 +2618,9 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://arxiv.org/abs/2202.07145",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2202.07145"
-    },
-    {
-      "key": "MIPR:Welcome:Paper2022",
-      "entry_type": "inproceedings",
-      "title": "Welcome Message from MIPR 2022 Organization Committee",
-      "authors": "CCJ Kuo and K Nahrstedt and Y Rui and GM Su and Ming-Ching Chang and A El Saddik and Yan Tong and ...",
-      "venue": "Proceedings-5th International Conference on Multimedia Information …",
-      "year": "2022",
-      "month": "",
-      "date_display": "2022",
-      "sort_year": 2022,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:PVjk1bu6vJQC",
-      "additional_record": "Other"
     },
     {
       "key": "Vocbench:neural:Paper2022",
@@ -2529,7 +2635,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:hMsQuOkrut0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:hMsQuOkrut0C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "TowardMultimodal:MIPR2022",
@@ -2544,7 +2651,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:edDO8Oi4QzsC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:edDO8Oi4QzsC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Text:image:Paper2022",
@@ -2559,7 +2667,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:MLfJN-KU85MC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:MLfJN-KU85MC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Track:Activity:CVIU2022",
@@ -2574,7 +2683,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:EYYDruWGBe4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:EYYDruWGBe4C",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Bridge:Seg:NSR2022",
@@ -2589,7 +2699,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:86PQX7AUzd4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:86PQX7AUzd4C",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Robust:attentive:Paper2022",
@@ -2604,7 +2715,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BwyfMAYsbu0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BwyfMAYsbu0C",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Pseudoprop:Robust:CVPR2022",
@@ -2619,7 +2731,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LI9QrySNdTsC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LI9QrySNdTsC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Open-eye:open:Paper2022",
@@ -2634,7 +2747,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:-FonjvnnhkoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:-FonjvnnhkoC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "multimodal:semantic:Paper2022",
@@ -2649,7 +2763,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HbR8gkJAVGIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HbR8gkJAVGIC",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Observation:attention:Paper2022",
@@ -2664,7 +2779,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:rmuvC79q63oC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:rmuvC79q63oC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "FedTrust:MIPR2022",
@@ -2679,7 +2795,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:q3CdL3IzO_QC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:q3CdL3IzO_QC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Exposing:Synthesized:Paper2022",
@@ -2694,7 +2811,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fFSKOagxvKUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fFSKOagxvKUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "DetPoseNetImprove:TIP2022",
@@ -2709,39 +2827,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:VaXvl8Fpj5cC"
-    },
-    {
-      "key": "Class:Specific:arXiv2022",
-      "entry_type": "inproceedings",
-      "title": "Class-Specific Channel Attention for Few-Shot Learning",
-      "authors": "YY Chen and JW Hsieh and Ming-Ching Chang",
-      "venue": "arXiv preprint arXiv:2209.01332",
-      "year": "2022",
-      "month": "",
-      "date_display": "2022",
-      "sort_year": 2022,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:foquWX3nUaYC",
-      "additional_record": "Other"
-    },
-    {
-      "key": "machine:learning:Paper2022",
-      "entry_type": "inproceedings",
-      "title": "A Machine Learning Inversion Scheme for Determining Effective Interaction of Charged Colloidal Suspensions Using Scattering",
-      "authors": "CH Tung and Ming-Ching Chang and SY Chang and JM Carrillo and Y Wang and B Sumpter and ...",
-      "venue": "APS March Meeting Abstracts, T31. 010",
-      "year": "2022",
-      "month": "",
-      "date_display": "2022",
-      "sort_year": 2022,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:TIZ-Mc8IlK0C",
-      "additional_record": "Other"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:VaXvl8Fpj5cC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Vocbench:neural:Paper2022:Preprint",
@@ -2757,6 +2844,7 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://arxiv.org/abs/2112.03099",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2112.03099"
     },
@@ -2773,7 +2861,8 @@
       "sort_month": 11,
       "sort_day": 16,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:KUbvn5osdkgC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:KUbvn5osdkgC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "video:analytic:Paper2021",
@@ -2788,7 +2877,8 @@
       "sort_month": 11,
       "sort_day": 16,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tYavs44e6CUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tYavs44e6CUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "RobustAttentive:arXiv2021",
@@ -2804,6 +2894,7 @@
       "sort_day": 0,
       "category": "Unclassified",
       "scholar_url": "https://arxiv.org/abs/2109.02167",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2109.02167"
     },
@@ -2821,6 +2912,7 @@
       "sort_day": 0,
       "category": "Unclassified",
       "scholar_url": "https://arxiv.org/abs/2109.06638",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2109.06638"
     },
@@ -2838,6 +2930,7 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://arxiv.org/abs/2109.00162",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2109.00162"
     },
@@ -2855,6 +2948,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2108.09996",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2108.09996"
     },
@@ -2872,6 +2966,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2104.12233",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2104.12233"
     },
@@ -2888,7 +2983,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vbGhcppDl1QC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vbGhcppDl1QC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "5thAI:CVPR2021",
@@ -2903,7 +2999,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "LPCV:AICAS2021",
@@ -2918,7 +3015,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:L7CI7m0gUJcC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:L7CI7m0gUJcC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "PRBiFPN:arXiv2020",
@@ -2933,7 +3031,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:AvfA0Oy_GE0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:AvfA0Oy_GE0C",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Multi:Teacher:Paper2021",
@@ -2948,7 +3047,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ILKRHgRFtOwC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ILKRHgRFtOwC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "AICity:CCU:CVPRW2021",
@@ -2963,7 +3063,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Z5m8FVwuT1cC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Z5m8FVwuT1cC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "LDWPooling:BMVC2021",
@@ -2978,7 +3079,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:p__nRnzSRKYC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:p__nRnzSRKYC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "EffectiveLightWeight:IPPR2021",
@@ -2993,7 +3095,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "EdgeCloud:NCWIA2021",
@@ -3008,7 +3111,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Student:Concentration:TCE2021",
@@ -3023,7 +3127,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "PRBiFPN:arXiv2020:Preprint",
@@ -3039,6 +3144,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/2012.01724",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2012.01724"
     },
@@ -3055,7 +3161,8 @@
       "sort_month": 10,
       "sort_day": 24,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:URolC5Kub84C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:URolC5Kub84C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "MagGAN:ACCV2020:Preprint",
@@ -3071,6 +3178,7 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://arxiv.org/abs/2010.01424",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2010.01424"
     },
@@ -3087,7 +3195,8 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:epqYDVWIO7EC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:epqYDVWIO7EC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "License:Field:IEAAIE2020",
@@ -3102,7 +3211,8 @@
       "sort_month": 9,
       "sort_day": 4,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:uc_IGeMz5qoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:uc_IGeMz5qoC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "AICity:IEEE2020",
@@ -3117,7 +3227,8 @@
       "sort_month": 6,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XD-gHx7UXLsC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XD-gHx7UXLsC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "3D:Activity:RN:AAAI2020",
@@ -3132,7 +3243,8 @@
       "sort_month": 4,
       "sort_day": 3,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:-_dYPAW6P2MC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:-_dYPAW6P2MC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "4thAI:arXiv2020",
@@ -3148,6 +3260,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/2004.14619",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/2004.14619"
     },
@@ -3164,7 +3277,8 @@
       "sort_month": 3,
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fEOibwPWpKIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fEOibwPWpKIC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "DETRAC:CVIU2020",
@@ -3179,7 +3293,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:dfsIfKJdRG4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:dfsIfKJdRG4C",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Three:dimensional:Paper2020",
@@ -3211,7 +3326,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Railcar:ICIP2020",
@@ -3226,7 +3342,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:zLWjf1WUPmwC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:zLWjf1WUPmwC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "MultiPass:IPPR2020",
@@ -3241,7 +3358,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:e_rmSamDkqQC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:e_rmSamDkqQC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Modeling:Latent:Paper2020",
@@ -3256,7 +3374,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:t7zJ5fGR-2UC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:t7zJ5fGR-2UC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "MagGAN:ACCV2020",
@@ -3271,7 +3390,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vDijr-p_gm4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vDijr-p_gm4C",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Image:video:Paper2020",
@@ -3303,7 +3423,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:35r97b3x0nAC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:35r97b3x0nAC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Device:Free:ICCPS2019",
@@ -3318,7 +3439,8 @@
       "sort_month": 4,
       "sort_day": 16,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:evX43VCCuoAC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:evX43VCCuoAC",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Accelerating:neutron:arXiv2019",
@@ -3334,6 +3456,7 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://arxiv.org/abs/1904.08450",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1904.08450"
     },
@@ -3350,7 +3473,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WqliGbK-hY8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WqliGbK-hY8C",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "AICity:Org:CVPRW2019",
@@ -3365,7 +3489,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kzcrU_BdoSEC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kzcrU_BdoSEC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "OccupancySensing:Workshop2019",
@@ -3380,7 +3505,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:_Re3VWB3Y0AC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:_Re3VWB3Y0AC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:Ke:Pose:CYB2019",
@@ -3395,7 +3521,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2KloaMYe4IUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2KloaMYe4IUC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "BgPatches:BMVC2019",
@@ -3410,7 +3537,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tKAzc9rXhukC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tKAzc9rXhukC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "AICity:CVPRW2019",
@@ -3425,7 +3553,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:NJ774b8OgUMC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:NJ774b8OgUMC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "ictu:oculi:Paper2018",
@@ -3440,7 +3569,8 @@
       "sort_month": 12,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Mojj43d5GZwC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Mojj43d5GZwC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "BgPatches:BMVC2019:Preprint",
@@ -3456,6 +3586,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/1809.05966",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1809.05966"
     },
@@ -3473,6 +3604,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/1809.05962",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1809.05962"
     },
@@ -3490,6 +3622,7 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://arxiv.org/abs/1808.01623",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1808.01623"
     },
@@ -3506,7 +3639,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Y5dfb0dijaUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Y5dfb0dijaUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Who:did:arXiv2018",
@@ -3522,6 +3656,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/1807.01253",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1807.01253"
     },
@@ -3539,6 +3674,7 @@
       "sort_day": 0,
       "category": "Unclassified",
       "scholar_url": "https://arxiv.org/abs/1806.02877",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1806.02877"
     },
@@ -3556,6 +3692,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/1803.09894",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1803.09894"
     },
@@ -3572,7 +3709,8 @@
       "sort_month": 3,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:1qzjygNMrQYC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:1qzjygNMrQYC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "AICity:CVML:CVPRW2018",
@@ -3587,7 +3725,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:t6usbXjVLHcC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:t6usbXjVLHcC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "UniversalAdversarial:BMVC2018",
@@ -3602,7 +3741,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ipzZ9siozwsC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ipzZ9siozwsC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "UADETRAC:AVSS2018",
@@ -3617,7 +3757,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "NVIDIAAI:IEEE2018",
@@ -3632,7 +3773,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WA5NYHcadZ8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WA5NYHcadZ8C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Systems:methods:Paper2018",
@@ -3664,7 +3806,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ye4kPcJQO24C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ye4kPcJQO24C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "MultiScale:ICIP2018",
@@ -3679,7 +3822,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Ke:Chang:Qi:Lyu:Pose:ECCV2018",
@@ -3694,7 +3838,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:olpn-zPbct0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:olpn-zPbct0C",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Li:Wen:Chang:Lim:Lyu:RNNT:ICCV2017",
@@ -3709,7 +3854,8 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:5Ul4iDaHHb8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:5Ul4iDaHHb8C",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:etal:PUMotionPose:ICIP2017",
@@ -3724,7 +3870,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:D_sINldO8mEC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:D_sINldO8mEC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Li:etal:Tracking:ICIP2017",
@@ -3739,7 +3886,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kRWSkSYxWN8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kRWSkSYxWN8C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:etal:Cloud:ICIP2017",
@@ -3754,7 +3902,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eJXPG6dFmWUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eJXPG6dFmWUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Lyu:Chang:Du:etal:AVSS2017",
@@ -3769,7 +3918,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BrmTIyaxlBUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BrmTIyaxlBUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Naphade:etal:SmartWorld2017",
@@ -3784,7 +3934,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fQNAKQ3IYiAC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fQNAKQ3IYiAC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Yi:etal:SmartWorld2017",
@@ -3799,7 +3950,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:VOx2b1Wkg3QC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:VOx2b1Wkg3QC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Tu:Chang:Gao:Agent:Infer:GlobalSIP2016",
@@ -3814,7 +3966,8 @@
       "sort_month": 12,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sSrBHYA8nusC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sSrBHYA8nusC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Wen:Lei:Chang:Qi:Lyu:IJCV2017",
@@ -3829,7 +3982,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Tiz5es2fbqcC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Tiz5es2fbqcC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Efficient:large:Paper2016",
@@ -3844,7 +3998,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tOudhMTPpwUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tOudhMTPpwUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Wang:Ying:Chang:Lyu:CoPLSA:AAAI2016",
@@ -3859,23 +4014,8 @@
       "sort_month": 3,
       "sort_day": 2,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:nb7KW1ujOQ8C"
-    },
-    {
-      "key": "AVSS:2016:Paper2016",
-      "entry_type": "inproceedings",
-      "title": "AVSS 2016 Message from the Chairs",
-      "authors": "T Boult and R Nevatia and S Velipasalar and V Ramesh and C Sanderson and Ming-Ching Chang",
-      "venue": "13th IEEE International Conference on Advanced Video and Signal Based …",
-      "year": "2016",
-      "month": "",
-      "date_display": "2016",
-      "sort_year": 2016,
-      "sort_month": 0,
-      "sort_day": 0,
-      "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:9Nmd_mFXekcC",
-      "additional_record": "Other"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:nb7KW1ujOQ8C",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "DETRAC:CVIU2020:Preprint",
@@ -3891,6 +4031,7 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://arxiv.org/abs/1511.04136",
+      "cv_section": "Tech Reports and Preprints",
       "additional_record": "Preprint",
       "paper_url": "https://arxiv.org/pdf/1511.04136"
     },
@@ -3907,7 +4048,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:EUQCXRtRnyEC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:EUQCXRtRnyEC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "JointEvent:FG2015",
@@ -3922,14 +4064,15 @@
       "sort_month": 5,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:isC4tDSrTZIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:isC4tDSrTZIC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
-      "key": "live:video:Paper2015",
+      "key": "LiveVideo:Affect:FG2015",
       "entry_type": "inproceedings",
       "title": "A Live Video Analytic System for Affect Analysis in Public Space",
       "authors": "Jixu Chen and Ming-Ching Chang and Peter Tu",
-      "venue": "11th IEEE International Conference and Workshops on Automatic Face and …",
+      "venue": "IEEE Automatic Face and Gesture Recognition (FG), Ljubljana, Slovenia, p. 1",
       "year": "2015",
       "month": "may",
       "date_display": "May 2015",
@@ -3937,8 +4080,8 @@
       "sort_month": 5,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:70eg2SAEIzsC",
-      "additional_record": "Other"
+      "scholar_url": "https://doi.org/10.1109/FG.2015.7163168",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "visual:object:Paper2015",
@@ -3953,7 +4096,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LPZeul_q3PIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LPZeul_q3PIC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "VOT:thermal:Paper2015",
@@ -3968,7 +4112,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eMMeJKvmdy0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eMMeJKvmdy0C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Pulver:Chang:Lyu:ASIA2015",
@@ -3983,7 +4128,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:RYcK_YlVTxYC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:RYcK_YlVTxYC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Yang:Chang:Tu:Lyu:3DVideo:ICIP2015",
@@ -3998,7 +4144,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:b0M2c_1WBrUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:b0M2c_1WBrUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "QuantitativePharmacokinetic:Magnetic2015",
@@ -4013,7 +4160,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eflP2zaiRacC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eflP2zaiRacC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Chang:Qi:Wang:Cheng:Lyu:Pose:BMVC2015",
@@ -4028,7 +4176,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:g5m5HwL7SMYC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:g5m5HwL7SMYC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "CrossCulture:AHFE2015",
@@ -4043,7 +4192,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HoB7MX3m0LUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HoB7MX3m0LUC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Huang:Li:Li:Chang:etal:TransOnco2014",
@@ -4058,7 +4208,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:q3oQSFYPqjQC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:q3oQSFYPqjQC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Huang:Li:Li:Chang:etal:ISMRM2014",
@@ -4073,7 +4224,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:M7yex6snE4oC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:M7yex6snE4oC",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "SocialInteraction:GNYMVM2014",
@@ -4088,7 +4240,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "SocialInteraction:NSFFBIDARP2014",
@@ -4103,7 +4256,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Apparatus:method:Paper2014:2",
@@ -4152,7 +4306,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Usage:measurent:Paper2013",
@@ -4184,7 +4339,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:V3AGJWp-ZtQC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:V3AGJWp-ZtQC",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Person:tracking:Paper2013",
@@ -4216,7 +4372,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:FPJr55Dyh1AC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:FPJr55Dyh1AC",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Analytics:content:Paper2013",
@@ -4248,7 +4405,8 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:8k81kl-MbHgC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:8k81kl-MbHgC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "GroupLevel:WACV2012",
@@ -4263,7 +4421,8 @@
       "sort_month": 1,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:W7OEmFMy1HYC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:W7OEmFMy1HYC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "GroupLevel:GNYMVM2012",
@@ -4278,7 +4437,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Chang:Group:ICCV11",
@@ -4293,7 +4453,8 @@
       "sort_month": 11,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WF5omc3nYNoC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WF5omc3nYNoC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Krahnstoever:Chang:Gaze:AVSS11",
@@ -4308,7 +4469,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LkGwnXOMwfcC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LkGwnXOMwfcC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:Kimia:ShockMatch:CVIU11",
@@ -4323,7 +4485,8 @@
       "sort_month": 5,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Tyk-4Ss8FVUC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Tyk-4Ss8FVUC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Zhu:Chang:AIFProstate:ISMRM11",
@@ -4338,7 +4501,8 @@
       "sort_month": 5,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:oNZyr7d5Mn4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:oNZyr7d5Mn4C",
+      "cv_section": "Peer-Reviewed Short/Abstract Publications"
     },
     {
       "key": "Zhu:Chang:Gupta:SPIE11",
@@ -4353,7 +4517,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:UebtZRa9Y70C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:UebtZRa9Y70C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Karthik:Chang:Krahnstoever:WACV2011",
@@ -4368,7 +4533,8 @@
       "sort_month": 1,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:qjMakFHDy7sC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:qjMakFHDy7sC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:Krahnstoever:Lim:Yu:AMMCSS2010",
@@ -4383,7 +4549,8 @@
       "sort_month": 8,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:d1gkVwhDpl0C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:d1gkVwhDpl0C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Leymarie:Chang:etal:VCBM10",
@@ -4398,7 +4565,8 @@
       "sort_month": 7,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:hqOjcs7Dif8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:hqOjcs7Dif8C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:Tao:Cortical:SPIE10",
@@ -4413,7 +4581,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:zYLM7Y9cAGgC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:zYLM7Y9cAGgC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:Trinh:Fleming:Kimia:Knee:SPIE10",
@@ -4428,7 +4597,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:MXK_kJrjxJIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:MXK_kJrjxJIC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Tao:Chang:Skull:SPIE10",
@@ -4443,7 +4613,8 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Y0pCki6q_DkC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Y0pCki6q_DkC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:Leymarie:Kimia:3DIM2007",
@@ -4458,7 +4629,8 @@
       "sort_month": 11,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u-x6o8ySG0sC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u-x6o8ySG0sC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "Chang:Kimia:3DIM09",
@@ -4473,7 +4645,8 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:YsMSGLbcyi4C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:YsMSGLbcyi4C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:PhD:2008",
@@ -4488,7 +4661,8 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:J-pR_7NvFogC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:J-pR_7NvFogC",
+      "cv_section": "Thesis"
     },
     {
       "key": "Chang:Kimia:CVPR08",
@@ -4503,7 +4677,8 @@
       "sort_month": 6,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:9yKSN-GCB0IC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:9yKSN-GCB0IC",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:Leymarie:Kimia:3DIM2007:Conference",
@@ -4518,7 +4693,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u-x6o8ySG0sC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u-x6o8ySG0sC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "Chang:etal:3DPVT04",
@@ -4533,7 +4709,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u5HHmVD_uO8C"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u5HHmVD_uO8C",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "chang:etal:ijprai01",
@@ -4548,7 +4725,8 @@
       "sort_month": 6,
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2osOgNQ5qMEC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2osOgNQ5qMEC",
+      "cv_section": "Referred Journal Publications"
     },
     {
       "key": "chang:etal:mva98",
@@ -4563,7 +4741,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eQOLeE2rZwMC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eQOLeE2rZwMC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "chang:etal:mva98:Conference",
@@ -4578,7 +4757,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Thesis"
     },
     {
       "key": "chang:etal:cvgip97",
@@ -4593,7 +4773,8 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:UeHWp8X0CEIC"
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:UeHWp8X0CEIC",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
     },
     {
       "key": "ObjectWindowsProgramming:7001994",
@@ -4608,7 +4789,8 @@
       "sort_month": 3,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": ""
+      "scholar_url": "",
+      "cv_section": "Book / Book Chapter"
     }
   ],
   "source": "CV/chang.bib"

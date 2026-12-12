@@ -46,6 +46,12 @@ I lead research spanning intelligent video understanding, visual perception, and
 
 {% include journal-publications.html %}
 
+<span class='anchor' id='short-papers-abstracts'></span>
+
+# Short Papers and Abstracts
+
+{% include abstract-publications.html %}
+
 <span class='anchor' id='papers-with-code'></span>
 
 # 💻 Papers with Code

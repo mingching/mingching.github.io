@@ -129,7 +129,7 @@ def cv_citations(path):
             if key in seen:
                 raise ValueError(f"Repeated CV citation: {key}")
             seen.add(key)
-            yield key, heading == "Tech Reports and Preprints"
+            yield key, heading
     if not seen:
         raise ValueError("No CV citations found")
 
@@ -194,14 +194,16 @@ def website_records(args):
         by_key[fields.get("cv_key", key)] = fields
         if fields.get("title"):
             by_title[title_key(fields["title"])] = fields
-    for key, preprint in cv_citations(args.cv_list):
+    for key, section in cv_citations(args.cv_list):
         if key not in cv:
             raise ValueError(f"{key} is listed in {args.cv_list} but missing from {args.cv_bib}")
         kind, fields = cv[key]
         if not fields.get("title") or not fields.get("author"):
             raise ValueError(f"{key}: title and author are required")
         details = by_key.get(key) or by_title.get(title_key(fields["title"]), {})
-        yield kind, key, cv_record(key, kind, fields, details, preprint)
+        result = cv_record(key, kind, fields, details, section == "Tech Reports and Preprints")
+        result["cv_section"] = section
+        yield kind, key, result
 
 
 def main():
@@ -234,6 +236,10 @@ def main():
             "category": fields.get("category", "Unclassified"),
             "scholar_url": fields.get("scholar_url", fields.get("url", "")),
         }
+        if fields.get("cv_section"):
+            publication["cv_section"] = fields["cv_section"]
+        if fields.get("preprint_url"):
+            publication["preprint_url"] = fields["preprint_url"]
         if fields.get("supplemental") == "yes":
             publication["additional_record"] = "Other"
         elif fields.get("additional_record"):
