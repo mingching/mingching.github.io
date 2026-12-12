@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1bdad325c657fcf439392e",
+    "id": "6b1d312640fad4c024b3d030",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/OLPgkYJaLgIc-bFiqslm-2FNXkkOfUSmqNA7UfF6PZw/6b1bdad325c657fcf439392e.json",
-    "markdown_endpoint": "https://serpapi.com/searches/OLPgkYJaLgIc-bFiqslm-2FNXkkOfUSmqNA7UfF6PZw/6b1bdad325c657fcf439392e.md",
-    "created_at": "2026-12-11 11:13:23 UTC",
-    "processed_at": "2026-12-11 11:13:23 UTC",
+    "json_endpoint": "https://serpapi.com/searches/-iq6ABrAajJYB4xl_m09h1qtJ7OGWky1yBKctP66ftQ/6b1d312640fad4c024b3d030.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-iq6ABrAajJYB4xl_m09h1qtJ7OGWky1yBKctP66ftQ/6b1d312640fad4c024b3d030.md",
+    "created_at": "2026-12-12 11:33:58 UTC",
+    "processed_at": "2026-12-12 11:33:58 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/OLPgkYJaLgIc-bFiqslm-2FNXkkOfUSmqNA7UfF6PZw/6b1bdad325c657fcf439392e.html",
-    "total_time_taken": 1.72
+    "raw_html_file": "https://serpapi.com/searches/-iq6ABrAajJYB4xl_m09h1qtJ7OGWky1yBKctP66ftQ/6b1d312640fad4c024b3d030.html",
+    "total_time_taken": 3.34
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1946,
+        "value": 1950,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1091,
+        "value": 1094,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -104,7 +104,7 @@
       "authors": "M Naphade, S Wang, DC Anastasiu, Z Tang, MC Chang, Y Yao, L Zheng, ...",
       "publication": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2023",
       "cited_by": {
-        "value": 367,
+        "value": 368,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8514837401369599104,13362556837794583216",
         "serpapi_link": "https://serpapi.com/search.json?cites=8514837401369599104%2C13362556837794583216&engine=google_scholar&hl=en",
         "cites_id": "8514837401369599104,13362556837794583216"
@@ -118,7 +118,7 @@
       "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
       "publication": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
       "cited_by": {
-        "value": 210,
+        "value": 211,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1676622857584811586",
         "serpapi_link": "https://serpapi.com/search.json?cites=1676622857584811586&engine=google_scholar&hl=en",
         "cites_id": "1676622857584811586"
@@ -272,7 +272,7 @@
       "authors": "S Wang, DC Anastasiu, Z Tang, MC Chang, Y Yao, L Zheng, MS Rahman, ...",
       "publication": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2024",
       "cited_by": {
-        "value": 108,
+        "value": 109,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11141166804242901158",
         "serpapi_link": "https://serpapi.com/search.json?cites=11141166804242901158&engine=google_scholar&hl=en",
         "cites_id": "11141166804242901158"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10389,
-          "since_2021": 7327
+          "all": 10406,
+          "since_2021": 7343
         }
       },
       {
@@ -394,19 +394,19 @@
       },
       {
         "year": 2023,
-        "citations": 1132
+        "citations": 1133
       },
       {
         "year": 2024,
-        "citations": 1306
+        "citations": 1304
       },
       {
         "year": 2025,
-        "citations": 1498
+        "citations": 1492
       },
       {
         "year": 2026,
-        "citations": 1421
+        "citations": 1444
       }
     ]
   },
@@ -462,15 +462,6 @@
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=v0Qt7BAAAAAJ&citpid=10"
     },
     {
-      "name": "Xin Wang",
-      "link": "https://scholar.google.com/citations?user=jUWx8fcAAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=jUWx8fcAAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "jUWx8fcAAAAJ",
-      "affiliations": "Assistant Professor, College of Integrated Health Science | AI Plus Inst, University at Albany SUNY",
-      "email": "Verified email at albany.edu",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=jUWx8fcAAAAJ&citpid=4"
-    },
-    {
       "name": "Ping-Yang Chen",
       "link": "https://scholar.google.com/citations?user=cGHFHm0AAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=cGHFHm0AAAAJ&engine=google_scholar_author&hl=en",
@@ -478,6 +469,15 @@
       "affiliations": "National Yang Ming Chiao Tung University",
       "email": "Verified email at nctu.edu.tw",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=cGHFHm0AAAAJ&citpid=1"
+    },
+    {
+      "name": "Xin Wang",
+      "link": "https://scholar.google.com/citations?user=jUWx8fcAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=jUWx8fcAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "jUWx8fcAAAAJ",
+      "affiliations": "Assistant Professor, College of Integrated Health Science | AI Plus Inst, University at Albany SUNY",
+      "email": "Verified email at albany.edu",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=jUWx8fcAAAAJ&citpid=4"
     },
     {
       "name": "Chih-Fan Hsu",
