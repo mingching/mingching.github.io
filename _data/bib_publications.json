@@ -868,21 +868,6 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QD3KBmkZPeQC"
     },
     {
-      "key": "Latent:Orthogonal:Paper2025:Conference",
-      "entry_type": "inproceedings",
-      "title": "Latent Orthogonal Perturbation: A Data Poisoning Approach to Prevent Unauthorized LoRA Fine-Tuning",
-      "authors": "Hong Bin Tan and Ching Yun Fu and Ming-Ching Chang and Wei-Chiao Chen",
-      "venue": "IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS)",
-      "year": "2025",
-      "month": "aug",
-      "date_display": "Aug. 11, 2025",
-      "sort_year": 2025,
-      "sort_month": 8,
-      "sort_day": 11,
-      "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QD3KBmkZPeQC"
-    },
-    {
       "key": "LLM:Enhancing:Paper2025",
       "entry_type": "inproceedings",
       "title": "Enhancing LLM Question Answering with RAG through Dense Vector Search and Re-Ranking",
