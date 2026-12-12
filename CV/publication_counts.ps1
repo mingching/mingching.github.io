@@ -1,11 +1,16 @@
 # Read the CV, then let Excel fill in a copy of the original workbook.
-param([string]$Template, [string]$Output = (Join-Path $PSScriptRoot 'Publication_Counts.xlsx'))
+param([string]$Template, [string]$Output)
 $ErrorActionPreference = 'Stop'
+$parent = Split-Path $PSScriptRoot
+if ((Split-Path $parent -Leaf) -eq '.cv-website') { $parent = Split-Path $parent }
 if (!$Template) {
-    $parent = Split-Path $PSScriptRoot
-    if ((Split-Path $parent -Leaf) -eq '.cv-website') { $parent = Split-Path $parent }
     $Template = Join-Path $parent 'Publication_Counts.xlsx'
+    if (!(Test-Path -LiteralPath $Template)) {
+        $Template = Join-Path $parent 'Word_Ver_up_to_2026-1205\Publication_Counts.xlsx'
+    }
 }
+if (!$Output) { $Output = Join-Path $parent 'Publication_Counts_Generated.xlsx' }
+& "$PSScriptRoot\bat_print.bat" file "Excel destination" "$Output"
 $Template = (Resolve-Path -LiteralPath $Template).Path
 $Output = [IO.Path]::GetFullPath($Output)
 if ($Template -eq $Output) { throw 'Choose a different file for the output and the template.' }
@@ -136,4 +141,5 @@ try {
     if (!$saved) { Remove-Item -LiteralPath $tempFile -ErrorAction SilentlyContinue }
 }
 Move-Item -LiteralPath $tempFile -Destination $Output -Force
-& "$PSScriptRoot\bat_print.bat" pass COUNTS "$total publications, $arxiv arXiv entries."
+& "$PSScriptRoot\bat_print.bat" pass COUNTS "Excel saved in the parent folder (..) - $total publications, $arxiv arXiv entries."
+& "$PSScriptRoot\bat_print.bat" file "Saved workbook" "$Output"
