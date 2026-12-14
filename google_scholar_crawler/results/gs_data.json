@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1e63439bc9c91cf05abdee",
+    "id": "6b1fba6fe85e6e171a459e36",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/jU277FHrNtDvDOs3WHtcotQ_zKHBz6PFC37p6P1bOKw/6b1e63439bc9c91cf05abdee.json",
-    "markdown_endpoint": "https://serpapi.com/searches/jU277FHrNtDvDOs3WHtcotQ_zKHBz6PFC37p6P1bOKw/6b1e63439bc9c91cf05abdee.md",
-    "created_at": "2026-12-13 09:20:03 UTC",
-    "processed_at": "2026-12-13 09:20:03 UTC",
+    "json_endpoint": "https://serpapi.com/searches/YnoHlh2djC7XJyEwfS6TyZU_rrqgzsHEu-wYXpoRADw/6b1fba6fe85e6e171a459e36.json",
+    "markdown_endpoint": "https://serpapi.com/searches/YnoHlh2djC7XJyEwfS6TyZU_rrqgzsHEu-wYXpoRADw/6b1fba6fe85e6e171a459e36.md",
+    "created_at": "2026-12-14 09:44:15 UTC",
+    "processed_at": "2026-12-14 09:44:15 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/jU277FHrNtDvDOs3WHtcotQ_zKHBz6PFC37p6P1bOKw/6b1e63439bc9c91cf05abdee.html",
-    "total_time_taken": 0.5
+    "raw_html_file": "https://serpapi.com/searches/YnoHlh2djC7XJyEwfS6TyZU_rrqgzsHEu-wYXpoRADw/6b1fba6fe85e6e171a459e36.html",
+    "total_time_taken": 1.29
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1950,
+        "value": 1940,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -118,7 +118,7 @@
       "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
       "publication": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
       "cited_by": {
-        "value": 211,
+        "value": 212,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1676622857584811586",
         "serpapi_link": "https://serpapi.com/search.json?cites=1676622857584811586&engine=google_scholar&hl=en",
         "cites_id": "1676622857584811586"
@@ -244,7 +244,7 @@
       "authors": "W Li, L Wen, MC Chang, S Nam Lim, S Lyu",
       "publication": "Proceedings of the IEEE international conference on computer vision, 1444-1452, 2017",
       "cited_by": {
-        "value": 154,
+        "value": 155,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11345588149848693105",
         "serpapi_link": "https://serpapi.com/search.json?cites=11345588149848693105&engine=google_scholar&hl=en",
         "cites_id": "11345588149848693105"
@@ -272,7 +272,7 @@
       "authors": "S Wang, DC Anastasiu, Z Tang, MC Chang, Y Yao, L Zheng, MS Rahman, ...",
       "publication": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2024",
       "cited_by": {
-        "value": 109,
+        "value": 110,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11141166804242901158",
         "serpapi_link": "https://serpapi.com/search.json?cites=11141166804242901158&engine=google_scholar&hl=en",
         "cites_id": "11141166804242901158"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10406,
-          "since_2021": 7343
+          "all": 10399,
+          "since_2021": 7337
         }
       },
       {
@@ -378,11 +378,11 @@
       },
       {
         "year": 2019,
-        "citations": 698
+        "citations": 699
       },
       {
         "year": 2020,
-        "citations": 809
+        "citations": 808
       },
       {
         "year": 2021,
@@ -394,19 +394,19 @@
       },
       {
         "year": 2023,
-        "citations": 1133
+        "citations": 1131
       },
       {
         "year": 2024,
-        "citations": 1304
+        "citations": 1303
       },
       {
         "year": 2025,
-        "citations": 1492
+        "citations": 1493
       },
       {
         "year": 2026,
-        "citations": 1444
+        "citations": 1440
       }
     ]
   },
