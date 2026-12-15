@@ -69,6 +69,24 @@
       "paper_url": "https://arxiv.org/pdf/2612.16323"
     },
     {
+      "key": "FlyRouter:VideoDetection:arXiv2026",
+      "entry_type": "misc",
+      "title": "FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection",
+      "authors": "Abhineet Kumar Pandey and Ming-Ching Chang",
+      "venue": "arXiv:2612.16211",
+      "year": "2026",
+      "month": "dec",
+      "date_display": "Dec. 10, 2026",
+      "sort_year": 2026,
+      "sort_month": 12,
+      "sort_day": 10,
+      "category": "Video Analytics, Tracking & Transportation",
+      "scholar_url": "https://arxiv.org/abs/2612.16211",
+      "cv_section": "Tech Reports and Preprints",
+      "additional_record": "Preprint",
+      "paper_url": "https://arxiv.org/pdf/2612.16211"
+    },
+    {
       "key": "VLA:WriteBack:arXiv2026",
       "entry_type": "misc",
       "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
