@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b23417dc346ed6091eed4ee",
+    "id": "6b24864c7e702864f6f13405",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/yloWEwEXJuqEmxYnveIrorkBa8ErQkkB786ss9GvIA4/6b23417dc346ed6091eed4ee.json",
-    "markdown_endpoint": "https://serpapi.com/searches/yloWEwEXJuqEmxYnveIrorkBa8ErQkkB786ss9GvIA4/6b23417dc346ed6091eed4ee.md",
-    "created_at": "2026-12-17 01:57:17 UTC",
-    "processed_at": "2026-12-17 01:57:17 UTC",
+    "json_endpoint": "https://serpapi.com/searches/urOikuUEdwOkuk0F6JRcD2Og9fwiGIh4Z9epE1LkgCc/6b24864c7e702864f6f13405.json",
+    "markdown_endpoint": "https://serpapi.com/searches/urOikuUEdwOkuk0F6JRcD2Og9fwiGIh4Z9epE1LkgCc/6b24864c7e702864f6f13405.md",
+    "created_at": "2026-12-18 01:03:08 UTC",
+    "processed_at": "2026-12-18 01:03:08 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/yloWEwEXJuqEmxYnveIrorkBa8ErQkkB786ss9GvIA4/6b23417dc346ed6091eed4ee.html",
-    "total_time_taken": 0.67
+    "raw_html_file": "https://serpapi.com/searches/urOikuUEdwOkuk0F6JRcD2Og9fwiGIh4Z9epE1LkgCc/6b24864c7e702864f6f13405.html",
+    "total_time_taken": 0.61
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1941,
+        "value": 1945,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -62,7 +62,7 @@
       "authors": "M Kristan, J Matas, A Leonardis, M Felsberg, L Cehovin, G Fernandez, ...",
       "publication": "Proceedings of the IEEE international conference on computer vision …, 2015",
       "cited_by": {
-        "value": 1761,
+        "value": 1757,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5030672482439802527",
         "serpapi_link": "https://serpapi.com/search.json?cites=5030672482439802527&engine=google_scholar&hl=en",
         "cites_id": "5030672482439802527"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10420,
-          "since_2021": 7357
+          "all": 10423,
+          "since_2021": 7360
         }
       },
       {
@@ -378,7 +378,7 @@
       },
       {
         "year": 2019,
-        "citations": 699
+        "citations": 698
       },
       {
         "year": 2020,
@@ -390,7 +390,7 @@
       },
       {
         "year": 2022,
-        "citations": 993
+        "citations": 992
       },
       {
         "year": 2023,
@@ -398,15 +398,15 @@
       },
       {
         "year": 2024,
-        "citations": 1303
+        "citations": 1306
       },
       {
         "year": 2025,
-        "citations": 1467
+        "citations": 1470
       },
       {
         "year": 2026,
-        "citations": 1484
+        "citations": 1482
       }
     ]
   },
