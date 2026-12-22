@@ -190,6 +190,7 @@ html[data-theme="dark"] .author__urls_sm i[class*="ai-"] {
 
 .hero {
   position: relative;
+  container-type: inline-size;
   padding: 1.6em 0 0.4em;
 }
 .hero__blob {
@@ -222,16 +223,36 @@ html[data-theme="dark"] .author__urls_sm i[class*="ai-"] {
   color: var(--ink-2);
   margin-bottom: 0.1em;
 }
-.hero__name {
-  font-size: 2.3em;
+.hero__heading {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  // Scale both names together to keep a single line on narrow screens.
+  font-size: clamp(1rem, 6cqi, 2.3em);
+  margin-bottom: 0.6em;
+}
+.hero__heading .hero__name {
+  flex: 0 0 auto;
+  font-size: 1em;
   font-weight: 800;
   line-height: 1.15;
-  margin: 0 0 0.15em;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: transparent;
+}
+.hero__heading .hero__name::after { bottom: -0.16em; }
+.hero__chinese-name {
+  display: block;
+  flex: 0 0 auto;
+  width: auto;
+  height: 1em;
+  max-width: none;
+  margin: 0;
 }
 .hero__typing-line {
   min-height: 1.7em;
@@ -799,7 +820,6 @@ html.js .reveal.revealed {
 @media (max-width: 768px) {
   .pub-card { grid-template-columns: 1fr; gap: 12px; }
   .pub-card__media { max-width: 420px; }
-  .hero__name { font-size: 1.9em; }
   .stats-row { grid-template-columns: repeat(2, 1fr); }
   .global-reach { padding: 1.1rem; }
   .global-reach__counter { flex-basis: 100%; }

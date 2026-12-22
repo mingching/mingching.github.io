@@ -13,7 +13,10 @@ redirect_from:
 <div class="hero">
   <span class="hero__blob hero__blob--1" aria-hidden="true"></span>
   <span class="hero__blob hero__blob--2" aria-hidden="true"></span>
-  <h1 class="hero__name">Dr. Ming-Ching Chang</h1>
+  <div class="hero__heading">
+    <h1 class="hero__name">Dr. Ming-Ching Chang</h1>
+    <img class="hero__chinese-name" src="{{ '/images/mcc_name_160.jpg' | relative_url }}" alt="張明清" width="528" height="160">
+  </div>
 
   <div class="hero__intro" markdown="1">
 I am an Associate Professor with tenure in the [Department of Computer Science](https://www.albany.edu/computer-science) at the [University at Albany, State University of New York](https://www.albany.edu/). My research interests include video analytics, computer vision, image processing, and artificial intelligence.
