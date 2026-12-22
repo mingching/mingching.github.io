@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b2877948bed6d431bec00ee",
+    "id": "6b29e6ab4f56b94b674f6ca8",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/pSMzqz3vuuGXI_hKfQaSAWRG-CSLLveG-EFvlkby3po/6b2877948bed6d431bec00ee.json",
-    "markdown_endpoint": "https://serpapi.com/searches/pSMzqz3vuuGXI_hKfQaSAWRG-CSLLveG-EFvlkby3po/6b2877948bed6d431bec00ee.md",
-    "created_at": "2026-12-21 00:49:24 UTC",
-    "processed_at": "2026-12-21 00:49:24 UTC",
+    "json_endpoint": "https://serpapi.com/searches/D81ROnzPurEOjwezzfGuIcZmwxNpfEBhwFrf2XzNfQw/6b29e6ab4f56b94b674f6ca8.json",
+    "markdown_endpoint": "https://serpapi.com/searches/D81ROnzPurEOjwezzfGuIcZmwxNpfEBhwFrf2XzNfQw/6b29e6ab4f56b94b674f6ca8.md",
+    "created_at": "2026-12-22 02:55:39 UTC",
+    "processed_at": "2026-12-22 02:55:39 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/pSMzqz3vuuGXI_hKfQaSAWRG-CSLLveG-EFvlkby3po/6b2877948bed6d431bec00ee.html",
-    "total_time_taken": 0.26
+    "raw_html_file": "https://serpapi.com/searches/D81ROnzPurEOjwezzfGuIcZmwxNpfEBhwFrf2XzNfQw/6b29e6ab4f56b94b674f6ca8.html",
+    "total_time_taken": 0.83
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1949,
+        "value": 1952,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -62,7 +62,7 @@
       "authors": "M Kristan, J Matas, A Leonardis, M Felsberg, L Cehovin, G Fernandez, ...",
       "publication": "Proceedings of the IEEE international conference on computer vision …, 2015",
       "cited_by": {
-        "value": 1758,
+        "value": 1762,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5030672482439802527",
         "serpapi_link": "https://serpapi.com/search.json?cites=5030672482439802527&engine=google_scholar&hl=en",
         "cites_id": "5030672482439802527"
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1096,
+        "value": 1097,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10446,
-          "since_2021": 7382
+          "all": 10457,
+          "since_2021": 7392
         }
       },
       {
@@ -338,8 +338,8 @@
       },
       {
         "i10_index": {
-          "all": 100,
-          "since_2021": 84
+          "all": 101,
+          "since_2021": 85
         }
       }
     ],
@@ -390,7 +390,7 @@
       },
       {
         "year": 2022,
-        "citations": 992
+        "citations": 993
       },
       {
         "year": 2023,
@@ -398,7 +398,7 @@
       },
       {
         "year": 2024,
-        "citations": 1306
+        "citations": 1308
       },
       {
         "year": 2025,
@@ -406,7 +406,7 @@
       },
       {
         "year": 2026,
-        "citations": 1500
+        "citations": 1507
       }
     ]
   },
