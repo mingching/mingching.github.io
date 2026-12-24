@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b2b28f39f4a37c25e1e0087",
+    "id": "6b2c7cca67e83315e331fa07",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/Rduqt2z8U4cPhYf301lbaIIq-cH-EWzwszX5o8uBcjk/6b2b28f39f4a37c25e1e0087.json",
-    "markdown_endpoint": "https://serpapi.com/searches/Rduqt2z8U4cPhYf301lbaIIq-cH-EWzwszX5o8uBcjk/6b2b28f39f4a37c25e1e0087.md",
-    "created_at": "2026-12-23 01:50:43 UTC",
-    "processed_at": "2026-12-23 01:50:43 UTC",
+    "json_endpoint": "https://serpapi.com/searches/iSBr_h0O9_Yy2kDmqos9GuLyMu4htI6bW98D6COU-wA/6b2c7cca67e83315e331fa07.json",
+    "markdown_endpoint": "https://serpapi.com/searches/iSBr_h0O9_Yy2kDmqos9GuLyMu4htI6bW98D6COU-wA/6b2c7cca67e83315e331fa07.md",
+    "created_at": "2026-12-24 02:00:42 UTC",
+    "processed_at": "2026-12-24 02:00:42 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/Rduqt2z8U4cPhYf301lbaIIq-cH-EWzwszX5o8uBcjk/6b2b28f39f4a37c25e1e0087.html",
-    "total_time_taken": 2.15
+    "raw_html_file": "https://serpapi.com/searches/iSBr_h0O9_Yy2kDmqos9GuLyMu4htI6bW98D6COU-wA/6b2c7cca67e83315e331fa07.html",
+    "total_time_taken": 0.39
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -62,7 +62,7 @@
       "authors": "M Kristan, J Matas, A Leonardis, M Felsberg, L Cehovin, G Fernandez, ...",
       "publication": "Proceedings of the IEEE international conference on computer vision …, 2015",
       "cited_by": {
-        "value": 1762,
+        "value": 1763,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5030672482439802527",
         "serpapi_link": "https://serpapi.com/search.json?cites=5030672482439802527&engine=google_scholar&hl=en",
         "cites_id": "5030672482439802527"
@@ -132,7 +132,7 @@
       "authors": "M Felsberg, A Berg, G Hager, J Ahlberg, M Kristan, J Matas, A Leonardis, ...",
       "publication": "Proceedings of the ieee international conference on computer vision …, 2015",
       "cited_by": {
-        "value": 200,
+        "value": 201,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4263847520949387597",
         "serpapi_link": "https://serpapi.com/search.json?cites=4263847520949387597&engine=google_scholar&hl=en",
         "cites_id": "4263847520949387597"
@@ -216,7 +216,7 @@
       "authors": "Y Li, D Tian, MC Chang, X Bian, S Lyu",
       "publication": "arXiv preprint arXiv:1809.05962, 2018",
       "cited_by": {
-        "value": 160,
+        "value": 161,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12556617050203552423",
         "serpapi_link": "https://serpapi.com/search.json?cites=12556617050203552423&engine=google_scholar&hl=en",
         "cites_id": "12556617050203552423"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10457,
-          "since_2021": 7392
+          "all": 10461,
+          "since_2021": 7394
         }
       },
       {
@@ -366,7 +366,7 @@
       },
       {
         "year": 2016,
-        "citations": 255
+        "citations": 257
       },
       {
         "year": 2017,
@@ -398,7 +398,7 @@
       },
       {
         "year": 2024,
-        "citations": 1308
+        "citations": 1307
       },
       {
         "year": 2025,
@@ -406,7 +406,7 @@
       },
       {
         "year": 2026,
-        "citations": 1507
+        "citations": 1510
       }
     ]
   },
