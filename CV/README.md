@@ -26,8 +26,8 @@ The website and Excel workbook count the six publication sections in **publicati
 On Windows the website checkout is in WEBSITE_MING\mingching.github.io. Under the same research directory, RESUME__MING\__CV_Ming\cv_chang is a directory junction to its CV folder. Edits through either path are immediately visible in both places.
 
 1. In WEBSITE_MING run **_git_pull_githubio.bat** before editing. Review any existing local changes first.
-2. In **cv_chang** run **build_cv_chang.bat** to build the PDF with Tectonic. Review **__CV_Ming\cv_chang.pdf**.
-3. Run **generate_publication_counts.bat** for **__CV_Ming\Publication_Counts_Generated.xlsx**. The template is Publication_Counts.xlsx in __CV_Ming or the adjacent _CV_Ming_Word_2026-1205 folder. Both scripts also work directly from the website CV directory.
+2. In **cv_chang** run **_build_cv_chang.bat** to build the PDF with Tectonic. Review **__CV_Ming\cv_chang.pdf**.
+3. Run **_generate_publication_counts.bat** for **__CV_Ming\Publication_Counts_Generated.xlsx**. The template is Publication_Counts.xlsx in __CV_Ming or the adjacent _CV_Ming_Word_2026-1205 folder. Both scripts also work directly from the website CV directory.
 4. Run **publish_cv_chang.bat** to copy the reviewed PDF to the website root, commit CV sources and the public PDF, and push main. Git pushes all pending main commits. Check the [public CV](https://mingching.github.io/CV_Ming-Ching_Chang.pdf) after deployment.
 
 The website commit-all button includes pending website and CV edits. It does not rebuild or copy the PDF. The website discard button also affects CV sources. The local PDF and Excel workbook live outside Git.
