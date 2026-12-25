@@ -21,19 +21,15 @@ LaTeX renumbers the section. BibTeX abbreviates given names and the CV underline
 
 The website and Excel workbook count the six publication sections in **publications.tex**, using **chang.bib** for citations and publication years. Tech reports and preprints have a separate list. Use full author names for new BibTeX entries. The CV style prints initials. Optional category, paper_url and url fields supply website details. [Website metadata](../data/chang.bib) supplies existing full names, links, topics and patents.
 
-## Build and sync on Windows
+## One checkout for the website and CV
 
-1. In the parent folder, double-click **git_pull_cv_chang.bat** to get the latest committed sources.
-2. Edit the files inside **cv_chang**. Double-click **build_cv_chang.bat** there to generate **cv_chang.pdf** in the parent folder **__CV_Ming**. The build runs Tectonic, which handles BibTeX automatically. Its executable path is set near the top of the batch file. The PDF and compiler outputs are local.
-3. To publish, double-click **publish_cv_chang.bat** inside **cv_chang**. After you review the built PDF, this script copies it to the website root, commits the CV sources and public PDF together if changed, and pushes to GitHub. Once GitHub Pages deploys, the sidebar opens the [public CV](https://mingching.github.io/CV_Ming-Ching_Chang.pdf). The editable sources stay in **CV/**.
-4. To commit source edits on their own, use **git_commit_push_all_cv_chang.bat** in the parent folder.
+On Windows the website checkout is in WEBSITE_MING\mingching.github.io. Under the same research directory, RESUME__MING\__CV_Ming\cv_chang is a directory junction to its CV folder. Edits through either path are immediately visible in both places.
 
-Run **generate_publication_counts.bat** to create **Publication_Counts_Generated.xlsx** in **__CV_Ming**. The script looks for **Publication_Counts.xlsx** there first, then in **Word_Ver_up_to_2026-1205**.
+1. In WEBSITE_MING run **_git_pull_githubio.bat** before editing. Review any existing local changes first.
+2. In **cv_chang** run **build_cv_chang.bat** to build the PDF with Tectonic. Review **__CV_Ming\cv_chang.pdf**.
+3. Run **generate_publication_counts.bat** for **__CV_Ming\Publication_Counts_Generated.xlsx**. The template is Publication_Counts.xlsx in __CV_Ming or the adjacent _CV_Ming_Word_2026-1205 folder. Both scripts also work directly from the website CV directory.
+4. Run **publish_cv_chang.bat** to copy the reviewed PDF to the website root, commit CV sources and the public PDF, and push main. Git pushes all pending main commits. Check the [public CV](https://mingching.github.io/CV_Ming-Ching_Chang.pdf) after deployment.
 
-From scripts, use `build_cv_chang.bat --no-pause` to return the build status immediately.
+The website commit-all button includes pending website and CV edits. It does not rebuild or copy the PDF. The website discard button also affects CV sources. The local PDF and Excel workbook live outside Git.
 
-**git_discard_local_pull_cv_chang.bat** previews changes and asks you to type DISCARD before restoring the GitHub version. It discards uncommitted CV edits and untracked source files. Ignored PDFs and build outputs stay on disk. In the dedicated checkout it preserves any unpushed commits on a local recovery branch before resetting main.
-
-The local project folder is a Windows directory junction to the CV directory inside the adjacent **.cv-website** sparse checkout. Both paths refer to the same files. Word documents, the parent bibliography, and other files beside the checkout are outside its scope. The three Git buttons live in **__CV_Ming** outside the checkout.
-
-On another platform, compile in this folder with **tectonic cv_chang.tex** or **latexmk -pdf cv_chang.tex**.
+On other platforms, compile in this folder with **tectonic cv_chang.tex** or **latexmk -pdf cv_chang.tex**.

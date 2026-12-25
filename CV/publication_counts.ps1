@@ -2,11 +2,13 @@
 param([string]$Template, [string]$Output)
 $ErrorActionPreference = 'Stop'
 $parent = Split-Path $PSScriptRoot
-if ((Split-Path $parent -Leaf) -eq '.cv-website') { $parent = Split-Path $parent }
+if (Test-Path -LiteralPath (Join-Path $parent '.git')) {
+    $parent = [IO.Path]::GetFullPath((Join-Path $parent '..\..\RESUME__MING\__CV_Ming'))
+}
 if (!$Template) {
     $Template = Join-Path $parent 'Publication_Counts.xlsx'
     if (!(Test-Path -LiteralPath $Template)) {
-        $Template = Join-Path $parent 'Word_Ver_up_to_2026-1205\Publication_Counts.xlsx'
+        $Template = Join-Path (Split-Path $parent) '_CV_Ming_Word_2026-1205\Publication_Counts.xlsx'
     }
 }
 if (!$Output) { $Output = Join-Path $parent 'Publication_Counts_Generated.xlsx' }
@@ -80,7 +82,7 @@ $yearLabels = @($years.Keys | Sort-Object)
 
 # Keep the template's fonts, borders, formulas, column widths and print settings.
 # Work on a temporary copy so errors leave the previous output intact.
-$tempFile = Join-Path (Split-Path $Output) ("counts-" + [guid]::NewGuid() + ".xlsx")
+$tempFile = Join-Path ([IO.Path]::GetTempPath()) ("counts-" + [guid]::NewGuid() + ".xlsx")
 Copy-Item -LiteralPath $Template -Destination $tempFile
 $excel = $null
 $book = $null
@@ -141,5 +143,5 @@ try {
     if (!$saved) { Remove-Item -LiteralPath $tempFile -ErrorAction SilentlyContinue }
 }
 Move-Item -LiteralPath $tempFile -Destination $Output -Force
-& "$PSScriptRoot\bat_print.bat" pass COUNTS "Excel saved in the parent folder (..) - $total publications, $arxiv arXiv entries."
+& "$PSScriptRoot\bat_print.bat" pass COUNTS "Excel saved - $total publications, $arxiv arXiv entries."
 & "$PSScriptRoot\bat_print.bat" file "Saved workbook" "$Output"
