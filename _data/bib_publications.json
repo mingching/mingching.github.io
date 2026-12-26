@@ -1717,7 +1717,8 @@
       "sort_day": 7,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:KbBQZpvPDL4C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2024-08_MIPR_Semantic_Seg_IMD.pdf"
     },
     {
       "key": "InferringStructure:Journal2024",
@@ -1798,7 +1799,8 @@
       "sort_day": 15,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Aul-kAQHnToC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2024-07_ICMEW_Animal_Kingdom_Challenge.pdf"
     },
     {
       "key": "8th:city:CVPR2024",
@@ -1849,7 +1851,8 @@
       "sort_day": 14,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HIFyuExEbWQC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2024-04_ICASSP_Foot_Ulcer_Seg.pdf"
     },
     {
       "key": "Unveiling:mesoscopic:Paper2024",
@@ -2119,7 +2122,8 @@
       "sort_day": 8,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LO7wyVUgiFcC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-10_ICIP_Fisheye_MOT.pdf"
     },
     {
       "key": "Gan:generated:Paper2023",
@@ -2272,7 +2276,8 @@
       "sort_day": 28,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://doi.org/10.1007/s10845-023-02109-0",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-03_JIM_PreAugNet.pdf"
     },
     {
       "key": "OZML:Carbon:Trends:2023",
@@ -2320,7 +2325,8 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:4hFrxpcac9AC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-08_MIPR_CLIPDraw.pdf"
     },
     {
       "key": "Transformer:Based:Paper2023",
@@ -2336,7 +2342,8 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:0izLItjtcgwC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-08_MIPR_Infographic_Consistency.pdf"
     },
     {
       "key": "AICity:Org:CVPRW2023",
@@ -2368,7 +2375,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:a9-T7VOCCH8C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-08_MIPR_PhotoAssurance_ZKP.pdf"
     },
     {
       "key": "Prb:fpn:CVPR2023",
@@ -2434,7 +2442,8 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QYdC8u9Cj1oC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2023-09_PriST-AI_CKKS-FHEW-TFHE.pdf"
     },
     {
       "key": "CNN:Instance:Paper2022",
@@ -2450,7 +2459,8 @@
       "sort_day": 13,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:xtoqd-5pKcoC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-10_ECCV_ImageEditing.pdf"
     },
     {
       "key": "Scale:Aware:arXiv2022",
@@ -2520,7 +2530,8 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Ug5p-4gJ2f0C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-08_MIPR_YOLOv4_DefectInsp.pdf"
     },
     {
       "key": "CLSyn:MIPR2022",
@@ -2536,7 +2547,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XoXfffV-tXoC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-08_MIPR_CLSyn.pdf"
     },
     {
       "key": "6thAI:CVPR2022",
@@ -2587,7 +2599,8 @@
       "sort_day": 23,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tuHXwOkdijsC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022_05_ICASSP_WSOL_CAM.pdf"
     },
     {
       "key": "Eyes:tell:Paper2022",
@@ -2603,7 +2616,8 @@
       "sort_day": 23,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:4MWp96NkSFoC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022_05_ICASSP_FakeFace_Pupil.pdf"
     },
     {
       "key": "Open-eye:open:Paper2022:Preprint",
@@ -2690,7 +2704,8 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:hMsQuOkrut0C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-05_ICASSP_Vocoder_Benchmark.pdf"
     },
     {
       "key": "TowardMultimodal:MIPR2022",
@@ -2722,7 +2737,8 @@
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:MLfJN-KU85MC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022_05_ICASSP_De-Contextualization.pdf"
     },
     {
       "key": "Track:Activity:CVIU2022",
@@ -2738,7 +2754,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:EYYDruWGBe4C",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_01_CVIU_TrackingActivity.pdf"
     },
     {
       "key": "Bridge:Seg:NSR2022",
@@ -2770,7 +2787,8 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:BwyfMAYsbu0C",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-02_IEEEAccess_GAN_FakeFace_Iris.pdf"
     },
     {
       "key": "Pseudoprop:Robust:CVPR2022",
@@ -2818,7 +2836,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HbR8gkJAVGIC",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-07_ICCE_Article_Consistency.pdf"
     },
     {
       "key": "Observation:attention:Paper2022",
@@ -2850,7 +2869,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:q3CdL3IzO_QC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-08_MIPR_FedTrust.pdf"
     },
     {
       "key": "Exposing:Synthesized:Paper2022",
@@ -2866,7 +2886,8 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fFSKOagxvKUC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-06_WIFS_ExposeAudio.pdf"
     },
     {
       "key": "DetPoseNetImprove:TIP2022",
@@ -2882,7 +2903,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:VaXvl8Fpj5cC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-03_TIP_DetPoseNet.pdf"
     },
     {
       "key": "Vocbench:neural:Paper2022:Preprint",
@@ -2916,7 +2938,8 @@
       "sort_day": 16,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:KUbvn5osdkgC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_11_AVSS_FlagDetSeg.pdf"
     },
     {
       "key": "video:analytic:Paper2021",
@@ -3038,7 +3061,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vbGhcppDl1QC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_03_CVIU_TransRPN_draft.pdf"
     },
     {
       "key": "5thAI:CVPR2021",
@@ -3054,7 +3078,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_06_CVPRW_AICity_Org.pdf"
     },
     {
       "key": "LPCV:AICAS2021",
@@ -3070,7 +3095,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:L7CI7m0gUJcC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_02_AICAS_LPCV.pdf"
     },
     {
       "key": "PRBiFPN:arXiv2020",
@@ -3086,7 +3112,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:AvfA0Oy_GE0C",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_02_TIP_PRBNet_draft.pdf"
     },
     {
       "key": "Multi:Teacher:Paper2021",
@@ -3102,7 +3129,8 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ILKRHgRFtOwC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_11_BMVC_FaceSpoof.pdf"
     },
     {
       "key": "AICity:CCU:CVPRW2021",
@@ -3134,7 +3162,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:p__nRnzSRKYC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_11_BMVC_LDW_Pooling.pdf"
     },
     {
       "key": "EffectiveLightWeight:IPPR2021",
@@ -3216,7 +3245,8 @@
       "sort_day": 24,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:URolC5Kub84C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_10_IROS_SCN.pdf"
     },
     {
       "key": "MagGAN:ACCV2020:Preprint",
@@ -3250,7 +3280,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:epqYDVWIO7EC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_09_ICIP_Drone_CoBiF.pdf"
     },
     {
       "key": "License:Field:IEAAIE2020",
@@ -3266,7 +3297,8 @@
       "sort_day": 4,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:uc_IGeMz5qoC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_07_IEAAIE_LicenseField.pdf"
     },
     {
       "key": "AICity:IEEE2020",
@@ -3282,7 +3314,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:XD-gHx7UXLsC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_06_CVPRW_AICity2020.pdf"
     },
     {
       "key": "4thAI:arXiv2020",
@@ -3316,7 +3349,8 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fEOibwPWpKIC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_01_MRSComm_NeutronAI.pdf"
     },
     {
       "key": "3D:Activity:RN:AAAI2020",
@@ -3332,7 +3366,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:-_dYPAW6P2MC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_02_AAAI_SRN.pdf"
     },
     {
       "key": "DETRAC:CVIU2020",
@@ -3348,7 +3383,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:dfsIfKJdRG4C",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_01_CVIU_DETRAC.pdf"
     },
     {
       "key": "Three:dimensional:Paper2020",
@@ -3381,7 +3417,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_06_CVPRW_AICityOrg2020.pdf"
     },
     {
       "key": "Railcar:ICIP2020",
@@ -3397,7 +3434,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:zLWjf1WUPmwC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_09_ICIP_GERail.pdf"
     },
     {
       "key": "MultiPass:IPPR2020",
@@ -3413,7 +3451,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:e_rmSamDkqQC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_08_CVGIP_ScooterLPR.pdf"
     },
     {
       "key": "Modeling:Latent:Paper2020",
@@ -3429,7 +3468,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:t7zJ5fGR-2UC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_05_AIHealth_FLAIRS33.pdf"
     },
     {
       "key": "MagGAN:ACCV2020",
@@ -3445,7 +3485,8 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:vDijr-p_gm4C",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2020_11_ACCV_MagGAN_Face_Editing.pdf"
     },
     {
       "key": "Image:video:Paper2020",
@@ -3478,7 +3519,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:35r97b3x0nAC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_09_AVSS_Video_Obj_Seg.pdf"
     },
     {
       "key": "Device:Free:ICCPS2019",
@@ -3494,7 +3536,8 @@
       "sort_day": 16,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:evX43VCCuoAC",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_04_ICCPS_Wireless_Tracking.pdf"
     },
     {
       "key": "Accelerating:neutron:arXiv2019",
@@ -3544,7 +3587,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kzcrU_BdoSEC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_06_CVPRW_AICity_Org.pdf"
     },
     {
       "key": "OccupancySensing:Workshop2019",
@@ -3576,7 +3620,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2KloaMYe4IUC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_CYB_Pose.pdf"
     },
     {
       "key": "BgPatches:BMVC2019",
@@ -3592,7 +3637,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tKAzc9rXhukC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_09_BMVC_SSM_BgPatch.pdf"
     },
     {
       "key": "AICity:CVPRW2019",
@@ -3608,7 +3654,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:NJ774b8OgUMC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_06_CVPRW_AICity.pdf"
     },
     {
       "key": "ictu:oculi:Paper2018",
@@ -3624,7 +3671,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Mojj43d5GZwC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_12_WIFS_EyeBlink_FakeVideos.pdf"
     },
     {
       "key": "BgPatches:BMVC2019:Preprint",
@@ -3694,7 +3742,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Y5dfb0dijaUC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_08_ICPR_InterpretDNN.pdf"
     },
     {
       "key": "Who:did:arXiv2018",
@@ -3764,7 +3813,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:1qzjygNMrQYC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_TII_VA_Assessment.pdf"
     },
     {
       "key": "AICity:CVML:CVPRW2018",
@@ -3780,7 +3830,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:t6usbXjVLHcC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_04_CVPRW_AICity.pdf"
     },
     {
       "key": "UADETRAC:AVSS2018",
@@ -3796,7 +3847,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_11_AVSS_T4S_Challenge.pdf"
     },
     {
       "key": "NVIDIAAI:IEEE2018",
@@ -3812,7 +3864,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WA5NYHcadZ8C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_04_CVPRW_AICity_Org.pdf"
     },
     {
       "key": "Systems:methods:Paper2018",
@@ -3845,7 +3898,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ipzZ9siozwsC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_09_BMVC_AdversarialRPN.pdf"
     },
     {
       "key": "Pixel:offset:Paper2018",
@@ -3861,7 +3915,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ye4kPcJQO24C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_11_AVSS_PoRSSIS.pdf"
     },
     {
       "key": "MultiScale:ICIP2018",
@@ -3877,7 +3932,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_10_ICIP_Pose.pdf"
     },
     {
       "key": "Ke:Chang:Qi:Lyu:Pose:ECCV2018",
@@ -3893,7 +3949,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:olpn-zPbct0C",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2018_09_ECCV_Pose.pdf"
     },
     {
       "key": "Li:Wen:Chang:Lim:Lyu:RNNT:ICCV2017",
@@ -3909,7 +3966,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:5Ul4iDaHHb8C",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2017_11_ICCV_RNNTree.pdf"
     },
     {
       "key": "Chang:etal:PUMotionPose:ICIP2017",
@@ -3925,7 +3983,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:D_sINldO8mEC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2017_09_ICIP_VA_PU_Prevention.pdf"
     },
     {
       "key": "Li:etal:Tracking:ICIP2017",
@@ -3941,7 +4000,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:kRWSkSYxWN8C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2017_09_ICIP_NHStructureTracker.pdf"
     },
     {
       "key": "Chang:etal:Cloud:ICIP2017",
@@ -3957,7 +4017,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eJXPG6dFmWUC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2017_09_ICIP_CloudTracking.pdf"
     },
     {
       "key": "Lyu:Chang:Du:etal:AVSS2017",
@@ -3989,7 +4050,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:fQNAKQ3IYiAC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2017_09_AICity_Challenge.pdf"
     },
     {
       "key": "Yi:etal:SmartWorld2017",
@@ -4005,7 +4067,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:VOx2b1Wkg3QC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2017_09_AICity_Challenge_Team5.pdf"
     },
     {
       "key": "Tu:Chang:Gao:Agent:Infer:GlobalSIP2016",
@@ -4021,7 +4084,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sSrBHYA8nusC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2016_08_GlobalSIP_OneShotAgent.pdf"
     },
     {
       "key": "Wen:Lei:Chang:Qi:Lyu:IJCV2017",
@@ -4037,7 +4101,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Tiz5es2fbqcC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2016_09_IJCV_MVMT.pdf"
     },
     {
       "key": "Efficient:large:Paper2016",
@@ -4053,7 +4118,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:tOudhMTPpwUC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2016_08_AVSS_3DRecon.pdf"
     },
     {
       "key": "Wang:Ying:Chang:Lyu:CoPLSA:AAAI2016",
@@ -4069,7 +4135,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:nb7KW1ujOQ8C",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2016_02_AAAI_CoPLSA.pdf"
     },
     {
       "key": "DETRAC:CVIU2020:Preprint",
@@ -4103,7 +4170,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:EUQCXRtRnyEC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_09_ICIP_Darpa.pdf"
     },
     {
       "key": "JointEvent:FG2015",
@@ -4119,7 +4187,8 @@
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:isC4tDSrTZIC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_05_FG_Event.pdf"
     },
     {
       "key": "LiveVideo:Affect:FG2015",
@@ -4151,7 +4220,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LPZeul_q3PIC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_12_ICCVW_VOTChallenge.pdf"
     },
     {
       "key": "VOT:thermal:Paper2015",
@@ -4167,7 +4237,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eMMeJKvmdy0C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_12_ICCVW_VOTITRChallenge.pdf"
     },
     {
       "key": "Pulver:Chang:Lyu:ASIA2015",
@@ -4183,7 +4254,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:RYcK_YlVTxYC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_06_ASIA_PTZ_Video_Shot.pdf"
     },
     {
       "key": "Yang:Chang:Tu:Lyu:3DVideo:ICIP2015",
@@ -4199,7 +4271,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:b0M2c_1WBrUC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_09_ICIP_3DVideo.pdf"
     },
     {
       "key": "QuantitativePharmacokinetic:Magnetic2015",
@@ -4215,7 +4288,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eflP2zaiRacC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_09_MRI_DCEMRI3T.pdf"
     },
     {
       "key": "Chang:Qi:Wang:Cheng:Lyu:Pose:BMVC2015",
@@ -4231,7 +4305,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:g5m5HwL7SMYC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_09_BMVC_Pose.pdf"
     },
     {
       "key": "CrossCulture:AHFE2015",
@@ -4247,7 +4322,8 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:HoB7MX3m0LUC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2015_07_AHFE_Darpa_Social.pdf"
     },
     {
       "key": "Huang:Li:Li:Chang:etal:TransOnco2014",
@@ -4263,7 +4339,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:q3oQSFYPqjQC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2014_02_TransOnc_DCE_Breast.pdf"
     },
     {
       "key": "Huang:Li:Li:Chang:etal:ISMRM2014",
@@ -4279,7 +4356,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:M7yex6snE4oC",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2014_05_ISMRM_Breast_DCE_Challenge.pdf"
     },
     {
       "key": "SocialInteraction:GNYMVM2014",
@@ -4394,7 +4472,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:V3AGJWp-ZtQC",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2013_04_ISMRM_PCA_DCE.pdf"
     },
     {
       "key": "Person:tracking:Paper2013",
@@ -4427,7 +4506,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:FPJr55Dyh1AC",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2013_04_ISMRM_Prostate_B1_DCE.pdf"
     },
     {
       "key": "Analytics:content:Paper2013",
@@ -4460,7 +4540,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:8k81kl-MbHgC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2012_03_ECCV_STPhrases.pdf"
     },
     {
       "key": "GroupLevel:WACV2012",
@@ -4508,7 +4589,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:WF5omc3nYNoC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2011_11_ICCV_Group_Behavior.pdf"
     },
     {
       "key": "Krahnstoever:Chang:Gaze:AVSS11",
@@ -4524,7 +4606,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:LkGwnXOMwfcC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2011_09_AVSS_Gaze.pdf"
     },
     {
       "key": "Chang:Kimia:ShockMatch:CVIU11",
@@ -4540,7 +4623,8 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Tyk-4Ss8FVUC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2011_05_CVIU_Shock_Matching.pdf"
     },
     {
       "key": "Zhu:Chang:AIFProstate:ISMRM11",
@@ -4556,7 +4640,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:oNZyr7d5Mn4C",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2011_05_ISMRM_Prostate.pdf"
     },
     {
       "key": "Zhu:Chang:Gupta:SPIE11",
@@ -4572,7 +4657,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:UebtZRa9Y70C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2011_02_SPIE_Prostate.pdf"
     },
     {
       "key": "Karthik:Chang:Krahnstoever:WACV2011",
@@ -4588,7 +4674,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:qjMakFHDy7sC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2011_01_WACV_Gaze.pdf"
     },
     {
       "key": "Chang:Krahnstoever:Lim:Yu:AMMCSS2010",
@@ -4604,7 +4691,8 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:d1gkVwhDpl0C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2010_07_AMMCSS_Group_Analysis.pdf"
     },
     {
       "key": "Leymarie:Chang:etal:VCBM10",
@@ -4620,7 +4708,8 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:hqOjcs7Dif8C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2010_07_VCBM_Scaffold_Medical.pdf"
     },
     {
       "key": "Chang:Tao:Cortical:SPIE10",
@@ -4636,7 +4725,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:zYLM7Y9cAGgC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2010_01_SPIE_Cortical_Thickness.pdf"
     },
     {
       "key": "Chang:Trinh:Fleming:Kimia:Knee:SPIE10",
@@ -4652,7 +4742,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:MXK_kJrjxJIC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2010_01_SPIE_Bone_Fusion.pdf"
     },
     {
       "key": "Tao:Chang:Skull:SPIE10",
@@ -4668,7 +4759,8 @@
       "sort_day": 0,
       "category": "Medical AI & Healthcare",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:Y0pCki6q_DkC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2010_01_SPIE_Skull_Stripping.pdf"
     },
     {
       "key": "Chang:Leymarie:Kimia:3DIM2007",
@@ -4684,7 +4776,8 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u-x6o8ySG0sC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2009_11_CVIU_Surface_Meshing.pdf"
     },
     {
       "key": "Chang:Kimia:3DIM09",
@@ -4700,7 +4793,8 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:YsMSGLbcyi4C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2009_08_3DIM_Shock_Match.pdf"
     },
     {
       "key": "Chang:PhD:2008",
@@ -4716,7 +4810,8 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:J-pR_7NvFogC",
-      "cv_section": "Thesis"
+      "cv_section": "Thesis",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2008_10_Brown_PhD_Thesis_Chang.pdf"
     },
     {
       "key": "Chang:Kimia:CVPR08",
@@ -4732,7 +4827,8 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:9yKSN-GCB0IC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2008_09_CVPR_Shock_Transforms.pdf"
     },
     {
       "key": "Chang:Leymarie:Kimia:3DIM2007:Conference",
@@ -4747,8 +4843,9 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "3D Vision & Geometry",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u-x6o8ySG0sC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2007_05_3DIM_Surface_Meshing.pdf"
     },
     {
       "key": "Chang:etal:3DPVT04",
@@ -4764,7 +4861,8 @@
       "sort_day": 0,
       "category": "3D Vision & Geometry",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:u5HHmVD_uO8C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2004_07_3DPVT_Scaffold_Registration.pdf"
     },
     {
       "key": "chang:etal:ijprai01",
@@ -4780,7 +4878,8 @@
       "sort_day": 0,
       "category": "Industrial AI & Scientific Computing",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2osOgNQ5qMEC",
-      "cv_section": "Refereed Journal Publications"
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/2001_IJPRAI_Fast_Inspection.pdf"
     },
     {
       "key": "chang:etal:mva98",
@@ -4796,7 +4895,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:eQOLeE2rZwMC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/1998_IWMVA_IC_Mark_Inspect.pdf"
     },
     {
       "key": "chang:etal:mva98:Conference",
@@ -4812,7 +4912,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "",
-      "cv_section": "Thesis"
+      "cv_section": "Thesis",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/1998_NTU_MS_Thesis_Chang.pdf"
     },
     {
       "key": "chang:etal:cvgip97",
@@ -4828,7 +4929,8 @@
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:UeHWp8X0CEIC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "https://www.albany.edu/faculty/mchang2/files/1997_CVGIP_IC_Mark_Inspect.pdf"
     },
     {
       "key": "ObjectWindowsProgramming:7001994",
