@@ -8,7 +8,7 @@ if (Test-Path -LiteralPath (Join-Path $parent '.git')) {
 if (!$Template) {
     $Template = Join-Path $parent 'Publication_Counts.xlsx'
     if (!(Test-Path -LiteralPath $Template)) {
-        $Template = Join-Path (Split-Path $parent) '_CV_Ming_Word_2026-1205\Publication_Counts.xlsx'
+        $Template = Join-Path (Split-Path $parent) 'CV_Word_upto_2026-12-05\Publication_Counts.xlsx'
     }
 }
 if (!$Output) { $Output = Join-Path $parent 'Publication_Counts_Generated.xlsx' }
@@ -32,7 +32,7 @@ function Read-Sections($filename) {
 
 # The list in publications.tex decides which records count. The BibTeX key supplies the year.
 $categories = [ordered]@{
-    'Referred Journal Publications' = 'Journal'
+    'Refereed Journal Publications' = 'Journal'
     'Book / Book Chapter' = 'Book'
     'Prestigious Peer-Reviewed Conference and Workshop Publications' = 'Conf Prestigious'
     'Additional Peer-Reviewed Conference and Workshop Publications' = 'Conf Regular'

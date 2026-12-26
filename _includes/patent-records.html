@@ -5,7 +5,6 @@
 {% endfor %}
 <section class="pub-section patent-section">
   <h2>{{ include.label }} <span class="pub-topic__count">{{ country_count }} records</span></h2>
-  <p class="scholar-pub-meta">Formal public patent records only. An entry may appear in more than one jurisdiction when a patent family has filings or grants in multiple countries.</p>
   {% assign patent_years = patent_records | group_by: "year" | sort: "name" | reverse %}
   {% for year_group in patent_years %}
     {% assign year_count = 0 %}
@@ -22,9 +21,9 @@
         <ol class="scholar-pub-list scholar-pub-list--year">
           {% for item in year_group.items %}
             {% if item.jurisdictions contains include.country %}
-            <li>
+            <li data-record-key="{{ item.key | escape }}">
               {% if item.scholar_url %}<a href="{{ item.scholar_url }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}<strong>{{ item.title }}</strong>{% endif %}
-              <span class="scholar-pub-meta">{{ item.authors }}. {{ item.venue }}{% if item.date_display %}, {{ item.date_display }}{% endif %}.</span>
+              <span class="scholar-pub-meta">{{ item.authors | replace: " and ", ", " }}. {{ item.venue }}{% if item.date_display %}, {{ item.date_display }}{% endif %}.</span>
             </li>
             {% endif %}
           {% endfor %}

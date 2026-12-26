@@ -1,0 +1,14 @@
+{% assign prestigious = site.data.bib_publications.publications | where: "cv_section", "Prestigious Peer-Reviewed Conference and Workshop Publications" %}
+<details class="pub-topic" open>
+  <summary class="pub-topic__toggle">
+    <span>Prestigious Conference Papers</span>
+    <span class="pub-topic__count">{{ prestigious.size }} papers</span>
+  </summary>
+  <div class="pub-topic__scroll">
+    <ol class="scholar-pub-list">
+      {% for publication in prestigious %}
+        {% include publication-row.html publication=publication row_class="prestigious-publication-item" %}
+      {% endfor %}
+    </ol>
+  </div>
+</details>

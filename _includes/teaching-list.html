@@ -1,0 +1,18 @@
+{% assign course_total = 0 %}
+{% for place in site.data.teaching %}{% assign course_total = course_total | plus: place.courses.size %}{% endfor %}
+<details class="pub-topic" open>
+  <summary class="pub-topic__toggle">
+    <span>Courses Taught</span>
+    <span class="pub-topic__count">{{ course_total }} courses</span>
+  </summary>
+  <div class="pub-topic__scroll pub-topic__scroll--full">
+    {% for place in site.data.teaching %}
+      <h3 class="record-group">{{ place.place }}</h3>
+      <ul class="scholar-pub-list record-list">
+        {% for course in place.courses %}
+          <li><strong>{{ course.title }}</strong>{% if course.code %} ({{ course.code }}){% endif %}<span class="scholar-pub-meta">{{ course.terms }}</span></li>
+        {% endfor %}
+      </ul>
+    {% endfor %}
+  </div>
+</details>

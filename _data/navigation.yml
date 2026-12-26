@@ -7,4 +7,10 @@ main:
     url: "/#publications"
 
   - title: "Complete Record"
-    url: "/#complete-publication-record"
+    url: "/#browse-by-year"
+
+  - title: "Teaching"
+    url: "/#teaching"
+
+  - title: "Service"
+    url: "/#service"

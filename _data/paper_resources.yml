@@ -57,7 +57,7 @@ code_papers:
 
   - title: "PatchEAD: Unifying Industrial Visual Prompting Frameworks for Patch-Exclusive Anomaly Detection"
     venue: "WACV 2026"
-    paper: /assets/papers/_WACV2026__PatchEAD.pdf
+    paper: /assets/papers/PatchEAD_WACV2026.pdf
     resource_url: https://github.com/inventec-ai-center/DuoAD
     resource_label: "Maintained GitHub implementation"
 

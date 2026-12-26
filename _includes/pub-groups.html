@@ -7,7 +7,7 @@
   <details class="pub-topic">
     <summary class="pub-topic__toggle">
       <span>{{ group.name }}</span>
-      <span class="pub-topic__count">{{ group.items | size }} selected papers</span>
+      <span class="pub-topic__count">{{ group.items | size }} selected paper{% if group.items.size != 1 %}s{% endif %}</span>
     </summary>
     <div class="pub-topic__scroll pub-topic__scroll--cards">
       {% include pub-cards.html data=group.items %}

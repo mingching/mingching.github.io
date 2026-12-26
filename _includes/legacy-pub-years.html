@@ -2,11 +2,8 @@
   {{ site.data.publication_stats.paper_publications }} CV entries, including books, short papers, abstracts, theses and accepted work awaiting a publication year. Preprints and other records are listed separately below.
 </p>
 
-<div class="publication-search" role="search">
-  <label for="publication-search-input">Search all publications and preprints</label>
-  <input id="publication-search-input" type="search" placeholder="Title, author, venue, or year" autocomplete="off">
-  <p id="publication-search-status" class="publication-search__status" aria-live="polite"></p>
-</div>
+<div class="searchable-records">
+{% include record-search.html kind="publication" label="Search all publications and preprints" hint="Title, author, venue, or year" %}
 
 {% assign in_press = site.data.bib_publications.publications | where: "awaiting_year", true %}
 {% if in_press.size > 0 %}
@@ -60,3 +57,4 @@
 </details>
   {% endif %}
 {% endfor %}
+</div>

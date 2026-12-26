@@ -8,33 +8,34 @@
   {% for group in disclosure_year_groups %}{"year":{{ group.name | jsonify }},"count":{{ group.items | size }}}{% unless forloop.last %},{% endunless %}{% endfor %}
 ]{% endcapture %}
 
-<div class="stats-row reveal" aria-label="Research metrics">
+{% assign citations = site.data.scholar_stats.citations | append: "" %}
+<div class="stats-row" aria-label="Research metrics">
   <a class="stat-tile js-cit-tile" href="https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="View Google Scholar profile">
-    <span class="stat-tile__value js-count js-cit-count" data-count="{{ site.data.scholar_stats.citations }}">0</span>
+    <span class="stat-tile__value js-count js-cit-count" data-count="{{ citations }}">{% if citations.size > 3 %}{{ site.data.scholar_stats.citations | divided_by: 1000 }},{{ citations | slice: -3, 3 }}{% else %}{{ citations }}{% endif %}</span>
     <span class="stat-tile__label">Total citations</span>
   </a>
-  <a class="stat-tile js-publications-tile" href="#browse-by-year" aria-label="Browse complete paper publication records by year" data-publication-year-counts='{{ site.data.publication_year_counts | jsonify }}'>
-    <span class="stat-tile__value js-count" data-count="{{ site.data.publication_stats.paper_publications }}">0</span>
+  <a class="stat-tile js-publications-tile" target="_self" href="#browse-by-year" aria-label="Browse complete paper publication records by year" data-publication-year-counts='{{ site.data.publication_year_counts | jsonify }}'>
+    <span class="stat-tile__value js-count" data-count="{{ site.data.publication_stats.paper_publications }}">{{ site.data.publication_stats.paper_publications }}</span>
     <span class="stat-tile__label">Paper publications</span>
   </a>
-  <a class="stat-tile js-journals-tile" href="#journal-publications" aria-label="Browse journal publications" data-journal-year-counts='{{ site.data.journal_publication_year_counts | jsonify }}'>
-    <span class="stat-tile__value js-count" data-count="{{ site.data.publication_stats.journal_publications }}">0</span>
-    <span class="stat-tile__label">Journal publications</span>
+  <a class="stat-tile js-journals-tile" target="_self" href="#journal-publications" aria-label="Browse journal publications" data-journal-year-counts='{{ site.data.journal_publication_year_counts | jsonify }}'>
+    <span class="stat-tile__value js-count" data-count="{{ site.data.publication_stats.journal_publications }}">{{ site.data.publication_stats.journal_publications }}</span>
+    <span class="stat-tile__label">Journal papers</span>
   </a>
-  <a class="stat-tile js-patents-tile" href="#patents" aria-label="View all formal patent records" data-patent-year-counts='{{ patent_year_counts | strip_newlines | strip }}'>
-    <span class="stat-tile__value js-count" data-count="{{ site.data.publication_stats.patents }}">0</span>
+  <a class="stat-tile js-patents-tile" target="_self" href="#patents" aria-label="View all formal patent records" data-patent-year-counts='{{ patent_year_counts | strip_newlines | strip }}'>
+    <span class="stat-tile__value js-count" data-count="{{ site.data.publication_stats.patents }}">{{ site.data.publication_stats.patents }}</span>
     <span class="stat-tile__label">Patents</span>
   </a>
-  <a class="stat-tile js-disclosures-tile" href="#disclosures" aria-label="View all invention disclosures" data-disclosure-year-counts='{{ disclosure_year_counts | strip_newlines | strip }}'>
-    <span class="stat-tile__value js-count" data-count="{{ site.data.patent_disclosures | size }}">0</span>
+  <a class="stat-tile js-disclosures-tile" target="_self" href="#disclosures" aria-label="View all invention disclosures" data-disclosure-year-counts='{{ disclosure_year_counts | strip_newlines | strip }}'>
+    <span class="stat-tile__value js-count" data-count="{{ site.data.patent_disclosures | size }}">{{ site.data.patent_disclosures | size }}</span>
     <span class="stat-tile__label">Patent disclosures</span>
   </a>
   <a class="stat-tile js-scholar-index-tile" href="https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="View Google Scholar h-index">
-    <span class="stat-tile__value js-count js-hindex" data-count="{{ site.data.scholar_stats.h_index }}">0</span>
+    <span class="stat-tile__value js-count js-hindex" data-count="{{ site.data.scholar_stats.h_index }}">{{ site.data.scholar_stats.h_index }}</span>
     <span class="stat-tile__label">h-index</span>
   </a>
   <a class="stat-tile js-scholar-index-tile" href="https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="View Google Scholar i10-index">
-    <span class="stat-tile__value js-count js-i10index" data-count="{{ site.data.scholar_stats.i10_index }}">0</span>
+    <span class="stat-tile__value js-count js-i10index" data-count="{{ site.data.scholar_stats.i10_index }}">{{ site.data.scholar_stats.i10_index }}</span>
     <span class="stat-tile__label">i10-index</span>
   </a>
 </div>

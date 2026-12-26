@@ -1,0 +1,43 @@
+# Keep this list in step with the Teaching section of CV/cv_after_publications.tex.
+- place: University at Albany, State University of New York
+  courses:
+    - title: Artificial Intelligence
+      code: CSI-435/535
+      terms: Fall 2017, Fall 2018, Fall 2019, Fall 2020, Fall 2021, Fall 2022, Fall 2025, Spring 2026
+    - title: Computer Vision
+      code: CSI-471/571
+      terms: Spring 2025, Fall 2026
+    - title: Machine Learning
+      code: CSI-536
+      terms: Spring 2022, Spring 2023
+    - title: Data Mining
+      code: CSI-431/531
+      terms: Spring 2020, Fall 2022, Spring 2023, Spring 2025
+    - title: Algorithms and Data Structures
+      code: CSI-503
+      terms: Spring 2025, Spring 2026, Fall 2026
+    - title: Computer Graphics
+      code: CSI-502
+      terms: Spring 2019
+    - title: Image Processing
+      code: CEN-360
+      terms: Spring 2018
+    - title: Human Computer Interaction
+      code: CEN-470
+      terms: Spring 2017
+    - title: Microprocessor Applications
+      code: CEN-353
+      terms: Fall 2016
+    - title: Artificial Intelligence II, Computer Vision
+      code: CSI-635
+      terms: Spring 2013
+- place: National Taiwan University
+  courses:
+    - title: Trustworthy Artificial Intelligence
+      terms: Fall 2023, Fall 2024, Fall 2026
+    - title: Special Topics in AI and Cybersecurity
+      terms: Fall 2022
+- place: University of Chinese Academy of Sciences
+  courses:
+    - title: Frontier R&Ds in Image/Video Processing and Industrial Computer Vision
+      terms: Summer 2015

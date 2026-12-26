@@ -7,7 +7,8 @@
 
 # Site Settings
 title: "Dr. Ming-Ching Chang"
-description: "Associate Professor of Computer Science"
+description: "Associate Professor of Computer Science, University at Albany, SUNY. Computer vision, trustworthy AI, and agentic AI."
+url: "https://mingching.github.io"
 repository: "mingching/mingching.github.io"
 google_scholar_stats_use_cdn: False
 
@@ -30,7 +31,7 @@ author:
   googlescholar: "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en"
   email: "mchang2@albany.edu"
   researchgate:
-  uri: "https://www.albany.edu/faculty/mchang2/"
+  uri: "https://mingching.github.io/"
   bitbucket:
   codepen:
   dribbble:
@@ -63,7 +64,15 @@ include:
   - .htaccess
   - _pages
   - files
+  # Jekyll skips file names that start with an underscore unless they are listed here.
+  - "_AAAI2026*"
+  - "_ICCV_2025*"
+  - "_ICPR__*"
+  - "_WACV2026*.jpg"
 exclude:
+  - _pages/docs # leftover template files
+  - _pages/widgets.md
+  - "images/personal page tutorial.pdf"
   - docs
   - google_scholar_crawler
   - "*.sublime-project"

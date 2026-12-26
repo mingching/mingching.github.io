@@ -67,6 +67,8 @@
     var duration = 1100;
     var start = null;
     function step(ts) {
+      // A fresh Scholar value may have arrived since this animation began.
+      if (el.getAttribute("data-count") !== String(target)) return;
       if (!start) start = ts;
       var p = Math.min((ts - start) / duration, 1);
       var eased = 1 - Math.pow(1 - p, 3); /* ease-out cubic */
@@ -76,7 +78,9 @@
     requestAnimationFrame(step);
     /* safety net: rAF can stall (background tab, frozen virtual time) —
        make sure the final value always lands */
-    setTimeout(function () { el.textContent = formatCount(el, target); }, duration + 400);
+    setTimeout(function () {
+      el.textContent = formatCount(el, el.getAttribute("data-count"));
+    }, duration + 400);
   }
 
   /* Static counters (from data-count) start when scrolled into view */
@@ -103,18 +107,15 @@
   /* Live Google-Scholar stats (event fired by fetch_google_scholar_stats.html) */
   document.addEventListener("gs-stats-loaded", function (ev) {
     var data = ev.detail || {};
-    var cit = document.querySelector(".stats-row .js-cit-count");
-    if (cit && typeof data.citedby !== "undefined") {
-      countUp(cit, parseInt(data.citedby, 10) || 0);
+    function updateCounter(selector, value) {
+      var el = document.querySelector(selector);
+      if (!el || !/^\d+$/.test(String(value))) return;
+      el.setAttribute("data-count", value);
+      el.textContent = formatCount(el, value);
     }
-    var hEl = document.querySelector(".js-hindex");
-    if (hEl && typeof data.hindex !== "undefined") {
-      countUp(hEl, parseInt(data.hindex, 10) || 0);
-    }
-    var i10El = document.querySelector(".js-i10index");
-    if (i10El && typeof data.i10index !== "undefined") {
-      countUp(i10El, parseInt(data.i10index, 10) || 0);
-    }
+    updateCounter(".js-cit-count", data.citedby);
+    updateCounter(".js-hindex", data.hindex);
+    updateCounter(".js-i10index", data.i10index);
     renderCitationChips(data.articles || []);
     renderCitationBars(data.graph || []);
   });
@@ -207,6 +208,7 @@
     wrap.className = "stat-tile__trend stat-tile__citation-trend";
     wrap.title = "Citations per year (" + pts[0].year + "–" + pts[pts.length - 1].year + ")";
     var svg = document.createElementNS(svgns, "svg");
+    svg.setAttribute("preserveAspectRatio", "none");
     svg.setAttribute("width", w);
     svg.setAttribute("height", h);
     svg.setAttribute("viewBox", "0 0 " + w + " " + h);
@@ -270,6 +272,7 @@
     wrap.className = "stat-tile__trend " + trendClass;
     wrap.title = label + " by year (" + pts[0].year + "–" + pts[pts.length - 1].year + ")";
     var svg = document.createElementNS(svgns, "svg");
+    svg.setAttribute("preserveAspectRatio", "none");
     svg.setAttribute("width", w);
     svg.setAttribute("height", h);
     svg.setAttribute("viewBox", "0 0 " + w + " " + h);
@@ -383,28 +386,64 @@
     });
   }
 
-  /* ---------- Complete-publication keyword search ---------- */
-  var publicationSearch = document.getElementById("publication-search-input");
-  if (publicationSearch) {
-    var publicationStatus = document.getElementById("publication-search-status");
-    var publicationItems = Array.prototype.slice.call(document.querySelectorAll(".all-publication-item"));
-    publicationSearch.addEventListener("input", function () {
-      var query = (publicationSearch.value || "").trim().toLowerCase();
-      var visible = 0;
-      publicationItems.forEach(function (item) {
-        var match = !query || (item.textContent || "").toLowerCase().indexOf(query) !== -1;
-        item.hidden = !match;
-        if (match) {
-          visible++;
-          if (query && item.closest) {
-            var section = item.closest("details.pub-topic");
-            if (section) section.open = true;
-          }
-        }
-      });
-      if (publicationStatus) {
-        publicationStatus.textContent = query ? visible + " matching publication" + (visible === 1 ? "" : "s") + "." : "";
-      }
-    });
+  /* Each search filters only its own list, leaving other copies of papers intact. */
+  function searchText(text) {
+    return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/(\d)[,/.](?=\d)/g, "$1").replace(/[-\u2010-\u2014,./]+/g, " ").trim();
   }
+
+  document.querySelectorAll(".searchable-records").forEach(function (list) {
+    var controls = list.querySelector(".publication-search");
+    var input = controls.querySelector("input");
+    var clear = controls.querySelector("button");
+    var status = controls.querySelector("[role=status]");
+    var filtering = false;
+    var groups = Array.from(list.querySelectorAll("details.pub-topic"), function (group) {
+      var label = group.querySelector("summary .pub-topic__count");
+      var rows = Array.from(group.querySelectorAll("ol > li"), function (item) {
+        return { item: item, text: searchText(item.textContent) };
+      });
+      return { el: group, label: label, total: label.textContent, rows: rows };
+    });
+
+    function filter() {
+      var query = searchText(input.value);
+      var terms = query.split(/\s+/);
+      var matches = new Set();
+      clear.disabled = !input.value;
+      groups.forEach(function (group) {
+        if (query && !filtering) group.wasOpen = group.el.open;
+        var count = 0;
+        group.rows.forEach(function (row) {
+          var match = terms.every(function (word) { return row.text.includes(word); });
+          row.item.hidden = !match;
+          if (match) {
+            count++;
+            // A single patent can be listed under multiple jurisdictions.
+            matches.add(row.item.dataset.recordKey || row.item);
+          }
+        });
+        group.el.hidden = !count;
+        if (query || filtering) group.el.open = query ? count > 0 : group.wasOpen;
+        group.label.textContent = query ? count + " of " + group.total : group.total;
+      });
+      list.querySelectorAll(".patent-section").forEach(function (section) {
+        var count = section.querySelectorAll("ol > li:not([hidden])").length;
+        section.hidden = !count;
+        section.querySelector("h2 .pub-topic__count").textContent = count + (count === 1 ? " record" : " records");
+      });
+      filtering = Boolean(query);
+      status.textContent = !query ? "" : matches.size === 0 ? "No matches. Try fewer words or clear the search."
+        : matches.size + (matches.size === 1 ? " matching record." : " matching records.");
+    }
+
+    input.addEventListener("input", filter);
+    clear.addEventListener("click", function () {
+      input.value = "";
+      filter();
+      input.focus();
+    });
+    controls.hidden = false;
+    if (input.value) filter();
+  });
 })();

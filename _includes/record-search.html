@@ -1,0 +1,8 @@
+<div class="publication-search" role="search" aria-labelledby="{{ include.kind }}-search-label" hidden>
+  <label id="{{ include.kind }}-search-label" for="{{ include.kind }}-search-input">{{ include.label }}</label>
+  <div class="publication-search__controls">
+    <input id="{{ include.kind }}-search-input" type="search" placeholder="{{ include.hint }}" autocomplete="off">
+    <button type="button" disabled>Clear</button>
+  </div>
+  <p id="{{ include.kind }}-search-status" class="publication-search__status" role="status" aria-atomic="true"></p>
+</div>

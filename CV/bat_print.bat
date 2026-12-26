@@ -10,8 +10,7 @@ rem   call bat_print.bat pass    NAME "detail"         bright green card: it suc
 rem   call bat_print.bat fail    NAME "detail"         bright red card: it failed
 rem The caller's ERRORLEVEL is kept. It lives beside var.py; a copy is in
 rem _Setup\PyCVInstallers for the live installer folder.
-setlocal EnableDelayedExpansion
-set "CODE=%ERRORLEVEL%"
+setlocal EnableDelayedExpansion & set "CODE=%ERRORLEVEL%"
 for /f %%e in ('echo prompt $E ^| cmd') do set "E=%%e"
 set "N=%~2"
 set "V=%~3"

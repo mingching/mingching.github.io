@@ -1,0 +1,39 @@
+# Keep this list in step with the Professional Service section of CV/cv_after_publications.tex.
+- group: Conference and workshop leadership
+  items:
+    - role: IEEE Conference on Advanced Visual and Signal-Based Systems (AVSS)
+      detail: Chair of the Steering Committee, 2022-present. General Co-Chair, 2025. Program Co-Chair, 2024. Program Chair, 2019.
+    - role: IEEE Multimedia Information Processing and Retrieval (MIPR)
+      detail: General Co-Chair Lead, 2024. TPC Chair Lead, 2022.
+    - role: IEEE International Conference on Multimedia and Expo (ICME)
+      detail: TPC Co-Chair, 2025.
+    - role: ACM International Conference on Multimedia (ACM MM)
+      detail: Proceedings Co-Chair, 2023.
+    - role: AI City Challenge Workshop
+      detail: Co-Chair, with CVPR 2018-2024, ICCV 2025, and ECCV 2026 (10th edition).
+    - role: Low-Power Computer Vision (LPCV) Workshop and Challenge
+      detail: Organization Committee, with CVPR 2020 and ICCV 2021.
+    - role: Workshop on Traffic and Street Surveillance for Safety and Security (IWT4S)
+      detail: Co-Chair, with AVSS 2017-2019 and ICIAP 2025.
+- group: Editorial boards
+  items:
+    - role: IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
+      detail: Associate Editor, 2025-2027.
+    - role: IEEE Transactions on Multimedia (TMM)
+      detail: Associate Editor, 2024-2026.
+    - role: Journal of Imaging
+      detail: Editorial Board, 2026-present.
+    - role: ETRI Journal
+      detail: Guest Editor, Special Issue on Smart City and Digital Twin Applications, 2025.
+- group: Area chair and senior program committee
+  items:
+    - role: Area Chair
+      detail: CVPR 2026-2027, ICLR 2026-2027, NeurIPS 2026 (Evaluations and Datasets Track), ICME 2021-2024 and 2026 (Outstanding Area Chair, 2021), ICIP 2017 and 2019-2026.
+    - role: Senior Program Committee
+      detail: AAAI 2025-2027, IJCAI 2025.
+- group: University and community
+  items:
+    - role: University at Albany
+      detail: AI+ program representative for Computer Science, 2026-2027. Artificial Intelligence and Cybersecurity institute design team, appointed by the President, 2021. Chair of Computer Science MS and PhD admissions, 2021-2023. Graduate Academic Council, 2022-2023.
+    - role: Outreach
+      detail: PBS NewsHour interview on AI image generators, 2022. Judge, SCUDEM VI and the Upstate New York Junior Science and Humanities Symposium, 2021.
