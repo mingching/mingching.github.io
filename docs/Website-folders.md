@@ -1,12 +1,12 @@
 # 網站目錄與建置方式
 
-本機網站在 `D:\___RESEARCH\WEBSITE_MING\mingching.github.io`。目前以 Python、Jinja2 和 PyYAML 產生靜態網站。網頁樣式直接使用 CSS，不需 Ruby、Bundler、Jekyll 或 Sass。GitHub Pages 只接收建置結果。
+本機網站在 `D:\___RESEARCH\CV_WEBSITE\mingching.github.io`。目前以 Python、Jinja2 和 PyYAML 產生靜態網站。網頁樣式直接使用 CSS，不需 Ruby、Bundler、Jekyll 或 Sass。GitHub Pages 只接收建置結果。
 
 ## 兩個個人目錄
 
 | 路徑 | 用途 |
 |---|---|
-| `_CV/` | 履歷來源。`chang.bib` 決定引用資料，`publications.tex` 決定收錄、順序和分類。Windows 的 `D:\___RESEARCH\RESUME__MING\__CV_Ming\cv_chang` 是連往這裡的目錄連接點。 |
+| `_CV/` | 履歷來源。`chang.bib` 決定引用資料，`publications.tex` 決定收錄、順序和分類。Windows 的 `D:\___RESEARCH\CV_WEBSITE\CV\cv_chang` 是連往這裡的目錄連接點。 |
 | `_Papers/` | 論文、海報、簡報、補充資料平放於此。見 [PDF 命名規則](../_Papers/README.md)。`Index.html` 與 `Missing.md` 是本機管理檔，不隨 Git 同步。 |
 | `CV_Ming-Ching_Chang.pdf` | 已審閱的公開履歷。網站建置直接複製，沒有重新編譯 LaTeX。 |
 
@@ -27,7 +27,7 @@
 | 顏色、版面、搜尋及深色模式 | `assets/css/main.css` 與 `assets/js/theme.js`。字型在 `assets/fonts/`。 |
 | 引用統計 | `google_scholar_crawler/results/` 由排程更新，`data/scholar_stats.yml` 為本機備用值。 |
 | 建置與自動化 | `scripts/build_publication_data.py`、`scripts/build_website.py`、`.github/workflows/` |
-| 說明與計畫 | `docs/`。未來合併方案見 [CV_WEBSITE 工作區整併計畫](CV_WEBSITE-plan.md)。 |
+| 說明與計畫 | `docs/`。八個日常入口見 [CV_WEBSITE 工作區操作說明](CV_WEBSITE-plan.md)。 |
 
 `data/bib_publications.json`、`data/publication_year_counts.yml`、`data/journal_publication_year_counts.yml` 和 `data/publication_stats.yml` 是產生檔，不直接修改。官方論文與預印本分開統計，專利使用獨立清單。
 
@@ -54,7 +54,7 @@ python -m http.server 4000 --bind 127.0.0.1 --directory build
 
 ## 提交與部署
 
-1. 檢查 `git status --short --untracked-files=all` 和 `git diff --check`。首次搬移必須一併提交舊檔刪除及新檔新增。只用 `git commit -a` 會漏掉新檔。
+1. 檢查 `git status --short --untracked-files=all` 和 `git diff --check`。只用 `git commit -a` 會漏掉新檔。
 2. 手動暫存後查看 `git diff --cached --stat` 和 `git diff --cached --name-status`。核對 `_CV/`、`_Papers/` 的公開檔案、`templates/`、`data/`、CSS、`requirements.txt`、Python 程式與工作流程。不要強制加入私人 PDF、索引、建置輸出或虛擬環境。
-3. 審閱後用網站整體流程提交。原本的網站整批按鈕會同時提交與推送。首次改版不使用 CV 限定範圍按鈕。
+3. 純網站變更使用根目錄的 _git_commit_push_all_githubio.bat。履歷變更先建置並審閱，再執行 _git_commit_push_all_CV_Ming.bat。混合變更需要手動審閱後選取提交範圍。
 4. main 推送觸發 `.github/workflows/pages.yml`，安裝相依套件、建置並上傳 `build/`。另保留 `build-publications.yml` 書目同步和 `update_google_scholar.yml` 排程。確認部署成功後核對正式首頁、履歷 PDF、搜尋、舊論文網址及手機版。

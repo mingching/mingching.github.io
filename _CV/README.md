@@ -1,6 +1,6 @@
 # Ming-Ching Chang’s LaTeX CV
 
-The editable Windows project is in `D:\___RESEARCH\RESUME__MING\__CV_Ming\cv_chang`. Open `cv_chang.tex` there, or edit the same sources in [the GitHub CV folder](https://github.com/mingching/mingching.github.io/tree/main/_CV). This edition follows the December 2026 Word CV and uses standard LaTeX lists and BibTeX.
+The editable Windows project is in `D:\___RESEARCH\CV_WEBSITE\mingching.github.io\_CV`. Open `cv_chang.tex` there, or edit the same sources in [the GitHub CV folder](https://github.com/mingching/mingching.github.io/tree/main/_CV). This edition follows the December 2026 Word CV and uses standard LaTeX lists and BibTeX.
 
 ## Folder convention
 
@@ -29,15 +29,11 @@ The website and Excel workbook count the six publication sections in **publicati
 
 ## One checkout for the website and CV
 
-On Windows the website checkout is in WEBSITE_MING\mingching.github.io. Under the same research directory, RESUME__MING\__CV_Ming\cv_chang is a directory junction to its `_CV` folder. Edits through either path are immediately visible in both places.
+Open the [workspace guide](../docs/CV_WEBSITE-plan.md) for the eight daily launchers. On Windows start in D:\___RESEARCH\CV_WEBSITE. The private CV folder and the website checkout are siblings. The old CV\cv_chang junction still opens the tracked _CV folder. Both build launchers use the physical sources directly.
 
-1. In __CV_Ming run **_git_pull_CV_Ming.bat** before editing. Review any existing local changes first.
-2. In **cv_chang** run **_build_cv_chang.bat** to build the PDF with Tectonic. Review **__CV_Ming\cv_chang.pdf**.
-3. Run **_generate_publication_counts.bat** for **__CV_Ming\Publication_Counts_Generated.xlsx**. The template is Publication_Counts.xlsx in __CV_Ming or the adjacent CV_Word_upto_2026-12-05 folder. Both scripts also work directly from the website CV directory.
-4. In __CV_Ming run **_git_commit_push_all_CV_Ming.bat** to copy the reviewed PDF to the website root, commit CV sources and the public PDF, and push main. Git pushes all pending main commits. Check the [public CV](https://mingching.github.io/CV_Ming-Ching_Chang.pdf) after deployment.
-
-The local Git buttons and bat_print.bat live outside the repository in __CV_Ming. On first setup, **git_clone_CV_Ming.bat** reuses or creates the shared website checkout and links cv_chang. **_git_discard_local_pull_CV_Ming.bat** discards uncommitted CV changes after confirmation and stops if there are unpushed commits.
-
-The website commit-all button includes pending website and CV edits. It does not rebuild or copy the PDF. The website discard button also affects CV sources. The local PDF and Excel workbook live outside Git.
+1. Run **_git_pull_CV_Ming.bat** before editing. This updates the shared main branch.
+2. Run **_build_cv_chang.bat** with Python and Tectonic available. Review **CV\cv_chang.pdf**. The build records the source and PDF hashes in **CV\cv_chang.review.json**.
+3. Run **_generate_publication_counts.bat** to generate **CV\Publication_Counts_Generated.xlsx** from the private **CV\Publication_Counts.xlsx** template using Excel.
+4. Run **_git_commit_push_all_CV_Ming.bat** after review. It verifies the hashes, checks the publication catalog, and publishes only the CV sources, reviewed PDF and related generated data. Pending commits or conflicting edits require manual review. The website push stops if CV changes are pending.
 
 On other platforms, compile in this folder with **tectonic cv_chang.tex** or **latexmk -pdf cv_chang.tex**.

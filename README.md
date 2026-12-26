@@ -1,6 +1,6 @@
 # Ming-Ching Chang’s research website
 
-[Website](https://mingching.github.io/) · [目錄與操作說明](docs/Website-folders.md) · [CV_WEBSITE 整併計畫](docs/CV_WEBSITE-plan.md)
+[Website](https://mingching.github.io/) · [目錄與操作說明](docs/Website-folders.md) · [CV_WEBSITE 工作區與八個入口](docs/CV_WEBSITE-plan.md)
 
 ## Build and preview
 

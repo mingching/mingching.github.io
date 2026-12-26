@@ -3,13 +3,10 @@ param([string]$Template, [string]$Output)
 $ErrorActionPreference = 'Stop'
 $parent = Split-Path $PSScriptRoot
 if (Test-Path -LiteralPath (Join-Path $parent '.git')) {
-    $parent = [IO.Path]::GetFullPath((Join-Path $parent '..\..\RESUME__MING\__CV_Ming'))
+    $parent = [IO.Path]::GetFullPath((Join-Path $parent '..\CV'))
 }
 if (!$Template) {
     $Template = Join-Path $parent 'Publication_Counts.xlsx'
-    if (!(Test-Path -LiteralPath $Template)) {
-        $Template = Join-Path (Split-Path $parent) 'CV_Word_upto_2026-12-05\Publication_Counts.xlsx'
-    }
 }
 if (!$Output) { $Output = Join-Path $parent 'Publication_Counts_Generated.xlsx' }
 & "$PSScriptRoot\bat_print.bat" file "Excel destination" "$Output"
