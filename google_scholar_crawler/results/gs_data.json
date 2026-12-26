@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b2dcd8ea02ca98707a4f133",
+    "id": "6b2f1e1e25bc2c43d233d4d0",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/APdcPnbMu-CZ-8GQ1YuupCs0iqWwnaUkbtDR_yiD36Y/6b2dcd8ea02ca98707a4f133.json",
-    "markdown_endpoint": "https://serpapi.com/searches/APdcPnbMu-CZ-8GQ1YuupCs0iqWwnaUkbtDR_yiD36Y/6b2dcd8ea02ca98707a4f133.md",
-    "created_at": "2026-12-25 01:57:34 UTC",
-    "processed_at": "2026-12-25 01:57:34 UTC",
+    "json_endpoint": "https://serpapi.com/searches/VFY69ZydRRlHJ2xxQuU1ctc5pMWejhrcvl1m0on-IsY/6b2f1e1e25bc2c43d233d4d0.json",
+    "markdown_endpoint": "https://serpapi.com/searches/VFY69ZydRRlHJ2xxQuU1ctc5pMWejhrcvl1m0on-IsY/6b2f1e1e25bc2c43d233d4d0.md",
+    "created_at": "2026-12-26 01:53:34 UTC",
+    "processed_at": "2026-12-26 01:53:34 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/APdcPnbMu-CZ-8GQ1YuupCs0iqWwnaUkbtDR_yiD36Y/6b2dcd8ea02ca98707a4f133.html",
-    "total_time_taken": 1.14
+    "raw_html_file": "https://serpapi.com/searches/VFY69ZydRRlHJ2xxQuU1ctc5pMWejhrcvl1m0on-IsY/6b2f1e1e25bc2c43d233d4d0.html",
+    "total_time_taken": 7.27
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1100,
+        "value": 1101,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -118,7 +118,7 @@
       "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
       "publication": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
       "cited_by": {
-        "value": 212,
+        "value": 213,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1676622857584811586",
         "serpapi_link": "https://serpapi.com/search.json?cites=1676622857584811586&engine=google_scholar&hl=en",
         "cites_id": "1676622857584811586"
@@ -160,7 +160,7 @@
       "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
       "publication": "IEEE transactions on Image Processing 30, 9099-9111, 2021",
       "cited_by": {
-        "value": 172,
+        "value": 173,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6300912631097634278",
         "serpapi_link": "https://serpapi.com/search.json?cites=6300912631097634278&engine=google_scholar&hl=en",
         "cites_id": "6300912631097634278"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10481,
-          "since_2021": 7410
+          "all": 10487,
+          "since_2021": 7415
         }
       },
       {
@@ -362,7 +362,7 @@
       },
       {
         "year": 2015,
-        "citations": 119
+        "citations": 120
       },
       {
         "year": 2016,
@@ -374,7 +374,7 @@
       },
       {
         "year": 2018,
-        "citations": 460
+        "citations": 459
       },
       {
         "year": 2019,
@@ -382,7 +382,7 @@
       },
       {
         "year": 2020,
-        "citations": 810
+        "citations": 809
       },
       {
         "year": 2021,
@@ -402,11 +402,11 @@
       },
       {
         "year": 2025,
-        "citations": 1472
+        "citations": 1473
       },
       {
         "year": 2026,
-        "citations": 1515
+        "citations": 1519
       }
     ]
   },
@@ -588,13 +588,13 @@
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=cuJ3QG8AAAAJ&citpid=3"
     },
     {
-      "name": "Dawei Du",
-      "link": "https://scholar.google.com/citations?user=PylnA-0AAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=PylnA-0AAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "PylnA-0AAAAJ",
-      "affiliations": "Research Scientist at ByteDance, Inc.",
-      "email": "Verified email at bytedance.com",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=PylnA-0AAAAJ&citpid=3"
+      "name": "Feng-Hao Liu",
+      "link": "https://scholar.google.com/citations?user=vvWcl-wAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=vvWcl-wAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "vvWcl-wAAAAJ",
+      "affiliations": "Washington State University",
+      "email": "Verified email at wsu.edu",
+      "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
     }
   ],
   "serpapi_pagination": {
