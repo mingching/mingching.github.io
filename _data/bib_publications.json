@@ -2870,7 +2870,7 @@
       "key": "Open-eye:open:Paper2022",
       "entry_type": "inproceedings",
       "title": "Open-Eye: An Open Platform to Study Human Performance on Identifying AI-Synthesized Faces",
-      "authors": "Hui Guo and Shu Hu and Ming-Ching Chang and Siwei Lyu",
+      "authors": "Hui Guo and Shu Hu and Xin Wang and Ming-Ching Chang and Siwei Lyu",
       "venue": "Demo Paper, IEEE International Conference on Multimedia Information Processing and Retrieval (MIPR)",
       "year": "2022",
       "month": "",
@@ -2879,7 +2879,7 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:-FonjvnnhkoC",
+      "scholar_url": "https://doi.org/10.1109/MIPR54900.2022.00047",
       "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
       "paper_url": "https://arxiv.org/pdf/2205.06680",
       "pdf_label": "Preprint PDF"
