@@ -6,7 +6,7 @@
 
 | 路徑 | 用途 |
 |---|---|
-| `_CV/` | 履歷來源。`chang.bib` 決定引用資料，`publications.tex` 決定收錄、順序和分類。Windows 的 `D:\___RESEARCH\CV_WEBSITE\CV\cv_chang` 是連往這裡的目錄連接點。 |
+| `_CV/` | 履歷來源。`chang.bib` 決定引用資料，`publications.tex` 決定收錄、順序和分類。直接開啟此處的 `cv_chang.tex`。程式都在 `scripts/`，工作區根目錄存放私人檔案，無須 Junction。 |
 | `_Papers/` | 論文、海報、簡報、補充資料平放於此。見 [PDF 命名規則](../_Papers/README.md)。`Index.html` 與 `Missing.md` 是本機管理檔，不隨 Git 同步。 |
 | `CV_Ming-Ching_Chang.pdf` | 已審閱的公開履歷。網站建置直接複製，沒有重新編譯 LaTeX。 |
 

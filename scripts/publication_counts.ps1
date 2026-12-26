@@ -1,21 +1,26 @@
 # Read the CV, then let Excel fill in a copy of the original workbook.
 param([string]$Template, [string]$Output)
 $ErrorActionPreference = 'Stop'
-$parent = Split-Path $PSScriptRoot
-if (Test-Path -LiteralPath (Join-Path $parent '.git')) {
-    $parent = [IO.Path]::GetFullPath((Join-Path $parent '..\CV'))
-}
+$repo = Split-Path -Parent $PSScriptRoot
+$workspace = Split-Path -Parent $repo
+$source = Join-Path $repo '_CV'
+if (!$Output) { $Output = Join-Path $workspace 'Publication_Counts_Generated.xlsx' }
+# Use the last saved report for formatting when a separate template is absent.
+$refreshExisting = $false
 if (!$Template) {
-    $Template = Join-Path $parent 'Publication_Counts.xlsx'
+    $Template = Join-Path $workspace 'Publication_Counts.xlsx'
+    if (!(Test-Path -LiteralPath $Template -PathType Leaf)) {
+        $Template = Join-Path $workspace 'Publication_Counts_Generated.xlsx'
+        $refreshExisting = $true
+    }
 }
-if (!$Output) { $Output = Join-Path $parent 'Publication_Counts_Generated.xlsx' }
 & "$PSScriptRoot\bat_print.bat" file "Excel destination" "$Output"
 $Template = (Resolve-Path -LiteralPath $Template).Path
 $Output = [IO.Path]::GetFullPath($Output)
-if ($Template -eq $Output) { throw 'Choose a different file for the output and the template.' }
+if (!$refreshExisting -and $Template -eq $Output) { throw 'Choose a different file for the output and the template.' }
 
 function Read-CV($filename) {
-    $text = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $PSScriptRoot $filename)
+    $text = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $source $filename)
     return ($text -replace '(?m)(?<!\\)%[^\r\n]*','')
 }
 function Read-Sections($filename) {
@@ -103,8 +108,10 @@ try {
         if (!$other.Contains($heading)) { throw "Missing CV section: $heading" }
         (LabelCell 5 $label).Offset(0,1).Formula = [string]([regex]::Matches($other[$heading], '(?m)^\s*\\item\b').Count)
     }
-    foreach ($label in 'Journal under review','Conference under review') {
-        (LabelCell 5 $label).Offset(0,1).Formula = '?'  # The CV has no submission-status register.
+    if (!$refreshExisting) {
+        foreach ($label in 'Journal under review','Conference under review') {
+            (LabelCell 5 $label).Offset(0,1).Formula = '?'  # No submission-status register in the CV.
+        }
     }
     $first = (LabelCell 2 'Publication by Years').Row + 1
     $last = $first
@@ -139,6 +146,11 @@ try {
     if ($excel) { $excel.Quit() }
     if (!$saved) { Remove-Item -LiteralPath $tempFile -ErrorAction SilentlyContinue }
 }
-Move-Item -LiteralPath $tempFile -Destination $Output -Force
+try {
+    if (Test-Path -LiteralPath $Output -PathType Container) { throw 'Expected an output workbook, not a folder.' }
+    Move-Item -LiteralPath $tempFile -Destination $Output -Force -ErrorAction Stop
+} finally {
+    if (Test-Path -LiteralPath $tempFile) { Remove-Item -LiteralPath $tempFile -ErrorAction SilentlyContinue }
+}
 & "$PSScriptRoot\bat_print.bat" pass COUNTS "Excel saved - $total publications, $arxiv arXiv entries."
 & "$PSScriptRoot\bat_print.bat" file "Saved workbook" "$Output"

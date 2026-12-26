@@ -1,4 +1,4 @@
-# Track the CV sources and maintenance scripts. Build outputs stay local.
+# Track the CV sources. Build outputs stay local.
 *
 !.gitignore
 !README.md
@@ -7,9 +7,7 @@
 !/*.bst
 !/*.cls
 !/*.sty
-!/*.bat
 # Common generated TeX fragments and backups.
 *-blx.bib
 *.synctex*
 *.bak.*
-!/publication_counts.ps1

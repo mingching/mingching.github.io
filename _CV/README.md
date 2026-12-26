@@ -5,7 +5,7 @@ The editable Windows project is in `D:\___RESEARCH\CV_WEBSITE\mingching.github.i
 ## Folder convention
 
 The two personal folders are `_CV/` and `_Papers/`. Keep web metadata in `data/`.
-The Windows `cv_chang` junction targets `_CV/`. The Python builder preserves the old `/CV/` URLs and copies the reviewed public PDF.
+The Python builder preserves the old `/CV/` URLs and copies the reviewed public PDF.
 See [the folder guide](../docs/Website-folders.md) for the full-site migration checklist.
 
 ## Edit the CV
@@ -29,11 +29,11 @@ The website and Excel workbook count the six publication sections in **publicati
 
 ## One checkout for the website and CV
 
-Open the [workspace guide](../docs/CV_WEBSITE-plan.md) for the eight daily launchers. On Windows start in D:\___RESEARCH\CV_WEBSITE. The private CV folder and the website checkout are siblings. The old CV\cv_chang junction still opens the tracked _CV folder. Both build launchers use the physical sources directly.
+Open the [workspace guide](../docs/CV_WEBSITE-plan.md) for the eight daily launchers. On Windows start in D:\___RESEARCH\CV_WEBSITE. Edit the real _CV sources directly. All private files and launchers live beside the checkout. The build tools live in scripts. No junction is needed.
 
 1. Run **_git_pull_CV_Ming.bat** before editing. This updates the shared main branch.
-2. Run **_build_cv_chang.bat** with Python and Tectonic available. Review **CV\cv_chang.pdf**. The build records the source and PDF hashes in **CV\cv_chang.review.json**.
-3. Run **_generate_publication_counts.bat** to generate **CV\Publication_Counts_Generated.xlsx** from the private **CV\Publication_Counts.xlsx** template using Excel.
+2. Run **_build_cv_chang.bat** with Python and Tectonic available. Review **cv_chang.pdf** beside the launcher. The build records source and PDF hashes in **cv_chang.review.json**.
+3. Close Excel. Run **_generate_publication_counts.bat** to refresh **Publication_Counts_Generated.xlsx** in the workspace root. The script uses a copy of the existing report unless a separate **Publication_Counts.xlsx** template is present. Keep private tasks in **CV_Ming_notes.md**.
 4. Run **_git_commit_push_all_CV_Ming.bat** after review. It verifies the hashes, checks the publication catalog, and publishes only the CV sources, reviewed PDF and related generated data. Pending commits or conflicting edits require manual review. The website push stops if CV changes are pending.
 
 On other platforms, compile in this folder with **tectonic cv_chang.tex** or **latexmk -pdf cv_chang.tex**.

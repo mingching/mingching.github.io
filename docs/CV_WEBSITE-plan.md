@@ -10,16 +10,13 @@ CV_WEBSITE\
 │   ├── CV_Ming-Ching_Chang.pdf          已審閱的公開版
 │   ├── data\  templates\  images\  assets\
 │   └── scripts\  docs\  .github\
-├── CV\                                 私人工作區
-│   ├── cv_chang\                       Junction → ..\mingching.github.io\_CV
-│   ├── cv_chang.pdf                     本機審閱版
-│   ├── cv_chang.review.json             建置時記錄來源與 PDF 雜湊
-│   ├── Publication_Counts.xlsx          原始範本
-│   ├── Publication_Counts_Generated.xlsx
-│   ├── __NOTE_CV.txt
-│   └── CV_Ming_handoff.md
-├── mingching_githubio_handoff.md
-└── ARCHIVE\  ToDo\                     原有管理資料
+├── cv_chang.pdf                         本機審閱版
+├── cv_chang.review.json                 建置時記錄來源與 PDF 雜湊
+├── Publication_Counts_Generated.xlsx    論文統計，原檔更新
+├── CV_Ming_notes.md                     私人筆記和待辦
+├── CV_Ming_handoff.md                   履歷交接
+├── mingching_githubio_handoff.md         網站交接
+└── ToDo\                                本機工作資料
 ```
 
 ## 在根目錄執行
@@ -27,7 +24,7 @@ CV_WEBSITE\
 | 檔名 | 作用 |
 |---|---|
 | `_build_cv_chang.bat` | 使用 Tectonic 編譯，寫入私人審閱版與雜湊紀錄。完成後自行檢視 PDF。 |
-| `_generate_publication_counts.bat` | 使用 Windows Excel 從範本產生統計，保留範本。 |
+| `_generate_publication_counts.bat` | 先關閉 Excel。以 `Publication_Counts_Generated.xlsx` 的副本更新統計，保留手填的審稿中數量。檢查分類及年度總計後覆寫原檔。若另有 `Publication_Counts.xlsx` 則優先採用它作為範本。 |
 | `build_website.bat` | 重新整理四份書目資料，驗證並建置 Python 網站。 |
 | `preview_website.bat` | 建置並啟動 [本機預覽](http://127.0.0.1:4000/)，按 Ctrl+C 停止。 |
 | `_git_pull_CV_Ming.bat` | 從履歷入口更新整個 main。 |
@@ -42,11 +39,13 @@ CV_WEBSITE\
 - Push 核對 main、origin、推送網址與遠端進度。有尚未推送的提交或落後遠端時停止。先檢視 `git status -sb` 和 `git log --oneline origin/main..HEAD`。網路中斷後已有本機提交時，先核對該提交，再手動重試 `git push origin main`。
 - CV Push 遇到範圍外的暫存變更、未提交的網站書目輸入或生成內容衝突就停止。網站 Push 提交網站的全部變更，請逐項檢視。兩種 Push 在提交訊息留白時取消，建置可能已更新本機書目。
 - 同一筆更新需要一起改網站與履歷時，先建置並檢視兩者，手動選擇要提交的檔案後整批審閱。請勿強制加入私人論文、索引或 Excel。網站部署只上傳 Python 產生的靜態內容。公開 PDF 由審閱過的檔案提供。
-- 原有 Clone、Discard 和 `bat_print.bat` 是維護工具，另行保留。網站 Discard 可能捨棄共用工作目錄中的履歷修改。一般更新請使用 Pull。
-- 舊名批次檔由本機 MingTools 的 `GitSync` 管理。根目錄六個轉接入口使用相對路徑。履歷 Git 實作仍在 `CV\`，網站 Git 實作在根目錄。變更範本後，同時驗證 `githubio` 與 `CV_Ming`，並更新兩份交接檔。
+- 另保留維護工具 `_git_discard_local_pull_githubio.bat`。輸入 DISCARD 會捨棄共用工作目錄中未提交的網站與 CV 修改，包括未追蹤且未忽略的檔案。日常更新請用一般 Pull。
+- 根目錄的九個批次檔由 MingTools 的 GitSync 管理。兩組 Git 入口直接存取同一份工作目錄。四個建置與預覽入口以相對路徑呼叫 `mingching.github.io/scripts` 的實作，共用 `scripts/bat_print.bat`。調整入口時同步核對 `githubio`、`CV_Ming` 和兩份交接檔。
 
-## 日後移除 Junction
+## 新電腦與復原
 
-編譯和統計已直接讀取 `mingching.github.io\_CV`。現在保留連接點供原有編輯路徑與 CV 同步檢查使用。可先把編輯器書籤改指向 `mingching.github.io\_CV\cv_chang.tex`。等不再使用 `CV\cv_chang\` 時，將 GitSync 的 CV Clone、Pull、Push、Discard 和路徑檢查改為只驗證實體 `_CV`，在沒有 Junction 的測試目錄驗證後，再移除連接點本身。保留實體來源和 Git 歷史，避免複製成兩份。
+1. 在工作區根目錄執行 `git clone https://github.com/mingching/mingching.github.io.git` 一次。直接編輯 `mingching.github.io/_CV/cv_chang.tex`，不用建立 CV 子目錄或 Junction。
+2. 用 MingTools GitSync 安裝兩組入口。另從個人備份還原私人筆記、交接檔、統計檔與未追蹤的論文。若未備份統計結果，可從原始 Excel 範本開始產生。
+3. 執行 CV 和網站建置，核對輸出。網站原有的 `/CV/` 下載網址由 Python 建置程式維持，與 Windows 目錄名稱無關。
 
 另見 [網站目錄](Website-folders.md) 和 [論文管理規則](../_Papers/README.md)。

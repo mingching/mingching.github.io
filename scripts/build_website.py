@@ -22,8 +22,8 @@ from markupsafe import Markup, escape
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-CV_FILES = ("README.md", "bat_print.bat", "chang.bib", "cv.bst", "cv_after_publications.tex",
-            "cv_before_publications.tex", "cv_chang.tex", "publication_counts.ps1", "publications.tex")
+CV_FILES = ("README.md", "chang.bib", "cv.bst", "cv_after_publications.tex",
+            "cv_before_publications.tex", "cv_chang.tex", "publications.tex")
 PUBLIC_DATA = ("chang.bib", "crossref_date_cache.json", "publication_pdf_links.json")
 # Preserve the five original script URLs without exposing new local tooling.
 PUBLIC_SCRIPTS = ("build_publication_data.py", "enrich_bib_dates.py", "migrate_legacy_bib.py",
@@ -122,6 +122,9 @@ def copy_assets(out):
     copy("images/mcc_name_160.jpg", "mcc_name_160.jpg")
     for name in PUBLIC_DATA:
         copy(f"data/{name}")
+    # Keep existing download URLs after moving the Windows tools out of _CV.
+    for name in ("bat_print.bat", "publication_counts.ps1"):
+        copy(f"scripts/{name}", f"CV/{name}")
     for name in CV_FILES:
         copy(f"_CV/{name}", f"CV/{name}")
     for name in PUBLIC_SCRIPTS:

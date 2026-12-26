@@ -1,1 +1,4 @@
 _Papers/*.pdf -text
+scripts/*.bat text eol=crlf
+scripts/publication_counts.ps1 text eol=crlf
+scripts/prepare_cv.py text eol=lf
