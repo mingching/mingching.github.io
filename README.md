@@ -1,51 +1,40 @@
-# mingching.github.io
+# Ming-Ching Chang’s research website
 
-Personal academic homepage: https://mingching.github.io/
+[Website](https://mingching.github.io/) · [目錄與操作說明](docs/Website-folders.md) · [CV_WEBSITE 整併計畫](docs/CV_WEBSITE-plan.md)
 
-## Updating publications from BibTeX
+## Build and preview
 
-Edit CV/chang.bib and list the corresponding citation keys in CV/publications.tex.
-The six CV publication categories supply the website and Excel totals. Tech reports
-and preprints are searchable separately. Use full names for new authors. Optional
-web_author, category, url and paper_url fields provide web-specific details.
-The existing data/chang.bib file supplies legacy author names, topic and link
-metadata, patents and separately listed supplemental entries. Use cv_key there
-when a legacy key differs from the CV key.
+On Windows run [build_website.bat](scripts/build_website.bat) to build or [preview_website.bat](scripts/preview_website.bat) to serve the result on 127.0.0.1:4000. Both use an isolated environment in `G:\Codex\Temp\mingching-website`. Set `MING_SITE_WORK` to use another work directory. Neither button commits or pushes.
 
-Run python scripts/build_publication_data.py to refresh the site data locally.
-The Pages build also regenerates it from the same checkout before Jekyll runs.
+For a shell with Python 3.12 or 3.13 and an active virtual environment, run
 
-## 🖊️ How to update content (no HTML needed)
-
-All content lives in `_data/*.yml` — edit the YAML, commit, done.
-The templates render everything (cards, badges, buttons, timeline) automatically.
-
-| What to update | File | How |
-|---|---|---|
-| Add a publication | `_data/publications.yml` | Copy an entry to the **top**, edit fields. `media:` ending in `.mp4` auto-plays as a muted looping video. Only fill the `links:` you have (`paper` / `arxiv` / `project` / `code`) — buttons appear automatically. |
-| Add news | `_data/news.yml` | New entry at top. `hot: true` = highlighted gradient dot. |
-| Add an award | `_data/awards.yml` | New entry at top. `tier: gold / silver / bronze` picks the medal 🥇🥈🥉. |
-| Research projects | `_data/research_projects.yml` | Same format as publications. |
-| Funded projects | `_data/funded_projects.yml` | `period` + `text`. |
-| Education / services | `_data/education.yml`, `_data/services.yml` | Self-explanatory fields. |
-| Biography / hero | `_pages/about.md` | The intro text, typing-effect roles (`data-roles`), interest chips, CV link. |
-| Nav bar | `_data/navigation.yml` | Section anchors. |
-
-## 🖥️ Local preview (Windows)
-
-```bash
-bundle _2.6.7_ install          # first time only
-bundle _2.6.7_ exec jekyll serve --watch
-# open http://127.0.0.1:4000/
+```sh
+python -m pip install -r requirements.txt
+python -B scripts/build_website.py
+python -m http.server 4000 --bind 127.0.0.1 --directory build
 ```
 
-Notes:
-- Use bundler `2.6.7` (`bundle _2.6.7_ ...`) — the default 2.2.19 crashes on Ruby 3.4.
-- Test dark mode with the 🌙 button (bottom-right), or force it via `http://127.0.0.1:4000/?theme=dark`.
+The builder regenerates the publication catalog, validates public files, renders Jinja2 templates, and writes a static site. Run `python -B scripts/build_website.py --check` to require current catalog files before rendering. Only use a dedicated output folder named `build`. The builder replaces its previously generated contents.
 
-## 🎨 Design system
+## Source map
 
-- Dual light/dark theme via CSS variables — tokens defined at the top of `_sass/_theme.scss` (`:root` = light, `html[data-theme="dark"]` = dark). Change accent colors there.
-- Interactions (theme toggle, scroll reveal, stat counters, typing effect, news show-more, card tilt/spotlight) in `assets/js/theme.js`.
-- Live Google-Scholar data (total citations, h-index, per-paper "Cited by" chips, citation-trend sparkline) comes from `google_scholar_crawler/results/gs_data.json` on `main`, refreshed daily by the GitHub Action — no manual upkeep. Per-paper chips match cards by title, so keep `_data/publications.yml` titles close to the Scholar titles.
-- Card / timeline / chip / button templates in `_includes/pub-cards.html`, `news-timeline.html`, `awards-list.html`, `stats-row.html`, etc.
+Only the personal folders [\_CV](_CV/README.md) and [\_Papers](_Papers/README.md) use a leading underscore. Keep internal folders lowercase.
+
+| Task | Edit |
+|---|---|
+| Publications and CV order | `_CV/chang.bib` and `_CV/publications.tex` |
+| Website-specific details and patents | `data/chang.bib` |
+| PDF labels and URLs | `data/publication_pdf_links.json` |
+| Public PDF and thumbnail mappings | `data/paper_files.json` and `_Papers/.gitignore` |
+| Profile, navigation and home | `data/site.yml`, `data/navigation.yml`, `templates/about.html`, `templates/profile.html` |
+| Featured papers and research resources | `data/publications.yml`, `data/paper_resources.yml` and `images/` |
+| Disclosures, teaching and service | `data/patent_disclosures.yml`, `data/teaching.yml`, `data/service.yml` |
+| Layout, style and interactions | `templates/index.html`, `assets/css/main.css`, `assets/js/theme.js` |
+
+Name PDFs `YYYY-MM_CONF_Keyword[_Keyword].pdf` with one or two short keywords and no spaces. A supplement must share the main stem plus `_Supp.pdf`. Verify permissions before registering a public file. Never publish the entire local library. Keep separate backups of ignored files.
+
+## Deployment
+
+GitHub Actions builds with Python on main and uploads only the generated site to Pages. The scheduled Scholar updater and CV-derived catalog workflow run separately. The reviewed root CV PDF remains independent of the website build. The old publication URLs, redirects, sitemap and Atom feed are maintained by [build_website.py](scripts/build_website.py).
+
+See [credits](docs/README-zh.md) for the original theme and font acknowledgments.

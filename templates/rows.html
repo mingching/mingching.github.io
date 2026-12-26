@@ -1,0 +1,65 @@
+{% macro search(kind, label, hint) %}
+<div class="publication-search" role="search" aria-labelledby="{{ kind }}-search-label" hidden>
+  <label id="{{ kind }}-search-label" for="{{ kind }}-search-input">{{ label }}</label>
+  <div class="publication-search__controls">
+    <input id="{{ kind }}-search-input" type="search" placeholder="{{ hint }}" autocomplete="off">
+    <button type="button" disabled>Clear</button>
+  </div>
+  <p id="{{ kind }}-search-status" class="publication-search__status" role="status" aria-atomic="true"></p>
+</div>
+{% endmacro %}
+
+{% macro title(p) %}
+{% if p.scholar_url %}<a href="{{ p.scholar_url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}<strong>{{ p.title }}</strong>{% endif %}
+{% endmacro %}
+
+{% macro citation(p) -%}
+{{ p.authors|replace(" and ", ", ") }}. {{ p.venue }}{% if p.date_display %}, {{ p.date_display }}{% endif %}.
+{%- endmacro %}
+
+{% macro papers(heading, entries, unit, row_class, year_style=false, expanded=true, anchor='') %}
+<details class="pub-topic{% if anchor.startswith('scholar-') %} pub-topic--year{% endif %}"{% if anchor %} id="{{ anchor }}"{% endif %}{% if expanded %} open{% endif %}>
+  <summary class="pub-topic__toggle">
+    <span>{{ heading }}</span>
+    <span class="pub-topic__count">{{ entries|length }} {{ unit }}</span>
+  </summary>
+  <div class="pub-topic__scroll">
+    <ol class="scholar-pub-list{% if year_style %} scholar-pub-list--year{% endif %}">
+      {% for p in entries %}
+      <li class="{{ row_class }}">
+        {{ title(p) }}
+        {% if p.paper_url %}<a class="pub-paper-link" href="{{ p.paper_url }}" target="_blank" rel="noopener">{{ p.pdf_label or 'PDF' }}</a>{% endif %}
+        {% if p.preprint_pdf_url %}<a class="pub-paper-link" href="{{ p.preprint_pdf_url }}" target="_blank" rel="noopener">Earlier preprint PDF</a>{% endif %}
+        {% if p.preprint_url %}<a class="pub-paper-link" href="{{ p.preprint_url }}" target="_blank" rel="noopener">arXiv preprint</a>{% endif %}
+        <span class="scholar-pub-meta">{{ citation(p) }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</details>
+{% endmacro %}
+
+{% macro resource_list(label, items, icon, references) %}
+<details class="pub-topic" open>
+  <summary class="pub-topic__toggle">
+    <span>{{ label }}</span>
+    <span class="pub-topic__count">{{ items|length }} papers</span>
+  </summary>
+  <div class="pub-topic__scroll">
+    <ol class="scholar-pub-list scholar-pub-list--year">
+    {% for item in items %}
+      {% set p = references.get(item.title) %}
+      {% set pdf = (p and p.paper_url) or item.paper %}
+      <li class="journal-publication-item">
+        {{ title(p or item) }}
+        <span class="scholar-pub-meta">{% if p %}{{ citation(p) }}{% elif item.venue %}{{ item.venue }}.{% endif %}</span>
+        <span class="resource-publication-links">
+          {% if pdf %}<a href="{{ pdf }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> {{ p.pdf_label or 'PDF' }}</a>{% endif %}
+          <a href="{{ item.resource_url }}" target="_blank" rel="noopener"><i class="{{ icon }}" aria-hidden="true"></i> {{ item.resource_label }}</a>
+        </span>
+      </li>
+    {% endfor %}
+    </ol>
+  </div>
+</details>
+{% endmacro %}

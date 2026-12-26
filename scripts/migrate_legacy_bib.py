@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """One-time migration: merge the legacy BibTeX file and the site catalogue.
 
-The resulting `data/chang.bib` is intentionally the only hand-maintained
-publication source.  This utility is kept for provenance; it is not used by
-the production build.
+The migrated data/chang.bib now augments _CV/chang.bib. This utility is kept
+for provenance and is outside the production build.
 """
 from __future__ import annotations
 
@@ -117,7 +116,7 @@ def main():
         "% Ming-Ching Chang publication database",
         "% Canonical source for the website. Edit this file, then run",
         "%   python scripts/build_publication_data.py",
-        "% Do not edit generated files in _data/ directly.",
+        "% Edit the CV for citations and data/chang.bib for web metadata.",
         "",
     ]
     used = set()

@@ -1,0 +1,36 @@
+<p><span class="anchor" id="about-me"></span></p>
+
+<div class="hero">
+  <span class="hero__blob hero__blob--1" aria-hidden="true"></span>
+  <span class="hero__blob hero__blob--2" aria-hidden="true"></span>
+  <div class="hero__heading">
+    <h1 class="hero__name">{{ author.name }}</h1>
+    <img class="hero__chinese-name" src="/images/mcc_name_160.jpg" alt="張明清" width="528" height="160" />
+  </div>
+
+  <nav class="hero__links" aria-label="Contact and research">
+    <a href="/CV_Ming-Ching_Chang.pdf" target="_blank" rel="noopener">CV</a>
+    <a href="mailto:{{ author.email }}" target="_self">Email</a>
+    <a href="{{ author.googlescholar }}" target="_blank" rel="noopener">Google Scholar</a>
+  </nav>
+
+  <div class="hero__intro">
+    <p>I am an Associate Professor with tenure in the <a href="https://www.albany.edu/computer-science">Department of Computer Science</a> at the <a href="https://www.albany.edu/">University at Albany, State University of New York</a>. I co-direct the <a href="https://ua-cvml.github.io/">Computer Vision and Machine Learning Lab</a>. My research interests include computer vision, multimodal foundation models, trustworthy and agentic AI, media forensics, secure and privacy-preserving AI, and video analytics.</p>
+
+    <p>Before joining UAlbany, I was a Computer Scientist at GE Global Research Center and an Assistant Researcher at the Industrial Technology Research Institute in Taiwan. I received my Ph.D. from Brown University, and my M.S. and B.S. degrees from National Taiwan University.</p>
+
+    <p>My group asks what must be true before people rely on an AI system: whether its input is real, whether its answer rests on evidence, whether private data stays protected, and whether an AI agent can check its work fast enough to be useful. We test these ideas in health, transportation, and public information, with projects supported by government, industry, and academic partners. In 2027 I will lead a new project with IBM Research on memory reuse for multi-agent AI.</p>
+  </div>
+
+  <div class="hero__interests">
+    <span class="tag-chip">Trustworthy AI</span>
+    <span class="tag-chip">Agentic AI</span>
+    <span class="tag-chip">Multimodal Foundation Models</span>
+    <span class="tag-chip">Computer Vision</span>
+    <span class="tag-chip">Media Forensics</span>
+    <span class="tag-chip">Secure and Private AI</span>
+    <span class="tag-chip">Video Analytics</span>
+    <span class="tag-chip">AI for Health and Transportation</span>
+  </div>
+  {% include "stats.html" %}
+</div>

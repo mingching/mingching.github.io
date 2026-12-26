@@ -1,0 +1,139 @@
+{
+  "papers": {
+    "2014-10_GNYMVM_3DVideo_Poster.pdf": [
+      "2014-3d-video-visualization-poster.pdf"
+    ],
+    "2014-10_GNYMVM_SocialBehavior_Poster.pdf": [
+      "2014-social-behavior-poster.pdf"
+    ],
+    "2022-12_APWiMob_PCB_Inspection.pdf": [
+      "2022-pcb-surface-inspection.pdf"
+    ],
+    "2023-06_CVPRW_PRB-FPN_Helmet.pdf": [
+      "2023-prb-fpn-helmet.pdf"
+    ],
+    "2024-08_JAC_Colloid_Scattering.pdf": [
+      "Tung_2024_JAC_S1600576724004515.pdf"
+    ],
+    "2024-10_ICIP_SET-NAS.pdf": [
+      "2024-set-nas.pdf"
+    ],
+    "2025-02_TCI_UIEAR_Underwater.pdf": [
+      "2025-underwater-image-enhancement.pdf"
+    ],
+    "2025-02_WACV_ObjAware_IMD.pdf": [
+      "2025-semantic-image-manipulation.pdf"
+    ],
+    "2025-04_EpilepsyBehav_RatSeizure.pdf": [
+      "2025-rodent-seizure-classification.pdf"
+    ],
+    "2025-05_ISCAS_Encrypted_DNN.pdf": [
+      "2025-encrypted-inference-evaluation.pdf"
+    ],
+    "2025-08_AVSS_Latent_Poisoning.pdf": [
+      "2025-latent-orthogonal-perturbation.pdf"
+    ],
+    "2025-08_AVSS_RAG_VectorSearch.pdf": [
+      "2025-rag-vector-search.pdf"
+    ],
+    "2025-08_IJGIS_LandUse.pdf": [
+      "2025-historical-land-use.pdf"
+    ],
+    "2025-09_MICCAIW_LLaMbaSeg.pdf": [
+      "32-A-Latent-Guided-Hybrid-Architecture-for-Liver-Segmentation-in-Contrast-Enhanced-MRI.pdf",
+      "LLaMbaSeg_CARE2025.pdf"
+    ],
+    "2025-10_ICCVW_AICity.pdf": [
+      "AICity_Challenge_2025.pdf"
+    ],
+    "2025-10_ICCVW_LSSGen.pdf": [
+      "_ICCV_2025__text2image_schedule.pdf",
+      "LSSGen_ICCVW2025.pdf"
+    ],
+    "2025-11_ISM_Exposure_Metadata.pdf": [
+      "IEEE_ISM2025_Exposure_Metadata.pdf",
+      "IEEE_ISM2025_SR.pdf"
+    ],
+    "2026-01_AAAI_Diffusion_Bias.pdf": [
+      "_AAAI2026__Diffusion_Bias.pdf"
+    ],
+    "2026-03_WACV_PatchEAD.pdf": [
+      "PatchEAD_WACV2026.pdf"
+    ],
+    "2026-04_IoTJ_FE-DETRAC.pdf": [
+      "FE-DETRAC_An_Infrastructure_Fisheye_Video_Benchmark_with_Distortion-Aware_Hybrid_Data_Association_for_Multi-Object_Tracking.pdf",
+      "FE_DETRAC_2026.pdf"
+    ],
+    "2026-06_CVPRW_MaCVi_ThermalDet_Poster.pdf": [
+      "2026-macvi-thermal-detection-poster.pdf"
+    ],
+    "2026-06_CVPRW_SoREL_LongTail.pdf": [
+      "CVPR2026_CAMERA_READY__Long_Tail_Noisy_Label_Learning__Two_Stage_Solution_via_Label_Refurbishment_with_Label_Rarity.pdf",
+      "SoREL_CVPR2026.pdf"
+    ],
+    "2026-06_CVPR_FAVE.pdf": [
+      "cvpr26_FAVE.pdf"
+    ],
+    "2026-07_AIME_PreClaim-GCT.pdf": [
+      "PreClaim_GCT_2026_AIME___shortpaper.pdf"
+    ],
+    "2026-07_HiLD_Volterra_Mamba.pdf": [
+      "9_Causal_Volterra_Dynamics_of_.pdf"
+    ],
+    "2026-07_ICML_FlashSinkhorn.pdf": [
+      "FlashSinkhorn_paper.pdf"
+    ],
+    "2026-07_TrustNLP_UAPR_MediaBias.pdf": [
+      "2026-07_ACL_TrustNLP_Media_Bias.pdf",
+      "UAPR_TrustNLP2026.pdf"
+    ],
+    "2026-08_ICPR_LLaVA-MR.pdf": [
+      "_ICPR__LLaVA_MR.pdf"
+    ],
+    "2026-08_MIPR_IndustrialFM.pdf": [
+      "MIPR_26_IMF.pdf",
+      "MIPR_Industrial_FM_2026.pdf"
+    ],
+    "2026-08_TMM_SMART_Retrieval.pdf": [
+      "SMART_Final.pdf"
+    ],
+    "2026-09_AVSS_ForensiText.pdf": [
+      "Beyond_OCR.pdf"
+    ],
+    "2026-09_AVSS_MAESTRO_ImageEditing.pdf": [
+      "2026-maestro-image-editing.pdf"
+    ],
+    "2026-09_AVSS_MoneyMule_LVLM.pdf": [
+      "AVSS2026-246.pdf"
+    ],
+    "2026-09_ECCVW_TRACE-TAR.pdf": [
+      "TRACE_TAR_Challange3.pdf"
+    ],
+    "2026-09_MICCAI_RatSeizure.pdf": [
+      "MICCAI26_RatSeizure_cameraready.pdf"
+    ],
+    "2026-10_MILCOM_Waveforms_CFO.pdf": [
+      "MILCOM2026_Waveforms_CFO.pdf"
+    ]
+  },
+  "thumbnails": {
+    "2025-09_MICCAIW_LLaMbaSeg.jpg": "32-A-Latent-Guided-Hybrid-Architecture-for-Liver-Segmentation-in-Contrast-Enhanced-MRI.jpg",
+    "2025-10_ICCVW_LSSGen.jpg": "_ICCV_2025__text2image_schedule.jpg",
+    "2025-11_ISM_Exposure_Metadata.jpg": "IEEE_ISM2025_SR.jpg",
+    "2026-01_AAAI_Diffusion_Bias.jpg": "_AAAI2026__Diffusion_Bias.jpg",
+    "2026-03_WACV_PatchEAD.jpg": "_WACV2026__PatchEAD.jpg",
+    "2026-04_IoTJ_FE-DETRAC.jpg": "FE-DETRAC_An_Infrastructure_Fisheye_Video_Benchmark_with_Distortion-Aware_Hybrid_Data_Association_for_Multi-Object_Tracking.jpg",
+    "2026-06_CVPRW_SoREL_LongTail.jpg": "CVPR2026_CAMERA_READY__Long_Tail_Noisy_Label_Learning__Two_Stage_Solution_via_Label_Refurbishment_with_Label_Rarity.jpg",
+    "2026-06_CVPR_FAVE.jpg": "cvpr26_FAVE.jpg",
+    "2026-07_AIME_PreClaim-GCT.jpg": "PreClaim_GCT_2026_AIME___shortpaper.jpg",
+    "2026-07_HiLD_Volterra_Mamba.jpg": "9_Causal_Volterra_Dynamics_of_.jpg",
+    "2026-07_ICML_FlashSinkhorn.jpg": "FlashSinkhorn_paper.jpg",
+    "2026-07_TrustNLP_UAPR_MediaBias.jpg": "2026-07_ACL_TrustNLP_Media_Bias.jpg",
+    "2026-08_ICPR_LLaVA-MR.jpg": "_ICPR__LLaVA_MR.jpg",
+    "2026-08_MIPR_IndustrialFM.jpg": "MIPR_26_IMF.jpg",
+    "2026-08_TMM_SMART_Retrieval.jpg": "SMART_Final.jpg",
+    "2026-09_AVSS_MoneyMule_LVLM.jpg": "AVSS2026-246.jpg",
+    "2026-09_ECCVW_TRACE-TAR.jpg": "TRACE_TAR_Challange3.jpg",
+    "2026-09_MICCAI_RatSeizure.jpg": "MICCAI26_RatSeizure_cameraready.jpg"
+  }
+}

@@ -120,7 +120,7 @@ def read_records(path):
 
 
 def cv_citations(path):
-    """Mirror the sections used by CV/publication_counts.ps1."""
+    """Mirror the sections used by _CV/publication_counts.ps1."""
     text = re.sub(r"(?<!\\)%[^\n]*", "", path.read_text(encoding="utf-8-sig"))
     sections = re.split(r"\\section\*?\{([^}]+)\}", text)
     seen = set()
@@ -206,12 +206,53 @@ def website_records(args):
         yield kind, key, result
 
 
+def validate_papers(publications):
+    """Validate the flat library separately from its reviewed public subset."""
+    folder = Path("_Papers")
+    manifest = json.loads(Path("data/paper_files.json").read_text(encoding="utf-8"))
+    approved = manifest["papers"]
+    exceptions = {line[1:] for line in (folder / ".gitignore").read_text(encoding="utf-8").splitlines()
+                  if line.startswith("!") and line.endswith(".pdf")}
+    if set(approved) != exceptions:
+        raise ValueError("Public PDF entries must agree in _Papers/.gitignore and data/paper_files.json")
+    names = {file.name for file in folder.iterdir() if file.suffix.lower() == ".pdf"}
+    for name in sorted(names | set(approved)):
+        if not re.fullmatch(r"(?:19|20)\d{2}-(?:0[1-9]|1[0-2])_[A-Za-z0-9-]+_[A-Za-z0-9-]+"
+                            r"(?:_[A-Za-z0-9-]+)?(?:_(?:Supp|Poster|Slides|Archive|Draft))?\.pdf", name):
+            raise ValueError(f"Expected YYYY-MM_Venue_Keyword[_Keyword].pdf, got {name}")
+        if name not in names:
+            raise ValueError(f"Missing public PDF: {name}")
+        if name.endswith("_Supp.pdf"):
+            main = name.removesuffix("_Supp.pdf") + ".pdf"
+            if main not in names or (name in approved and main not in approved):
+                raise ValueError(f"{name} needs a matching main paper {main}")
+    urls = set()
+    for name, old_names in approved.items():
+        with (folder / name).open("rb") as stream:
+            if b"%PDF-" not in stream.read(1024):
+                raise ValueError(f"Missing PDF header or unresolved LFS pointer: {name}")
+        if not isinstance(old_names, list):
+            raise ValueError(f"Expected an array of legacy names for {name}")
+        for old in old_names or [name]:
+            if not re.fullmatch(r"[A-Za-z0-9_.-]+\.pdf", old):
+                raise ValueError(f"Invalid PDF alias: {old}")
+            url = ("/assets/papers/" if old_names else "/_Papers/") + old
+            if url in urls:
+                raise ValueError(f"Duplicate PDF path: {url}")
+            urls.add(url)
+    for item in publications:
+        for field in ("paper_url", "preprint_pdf_url"):
+            url = item.get(field, "")
+            if url.startswith(("/assets/papers/", "/_Papers/")) and url not in urls:
+                raise ValueError(f"Unmapped PDF for {item['key']}: {url}")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--bib", type=Path, default=Path("data/chang.bib"))
-    parser.add_argument("--cv-bib", type=Path, default=Path("CV/chang.bib"))
-    parser.add_argument("--cv-list", type=Path, default=Path("CV/publications.tex"))
-    parser.add_argument("--output-dir", type=Path, default=Path("_data"))
+    parser.add_argument("--cv-bib", type=Path, default=Path("_CV/chang.bib"))
+    parser.add_argument("--cv-list", type=Path, default=Path("_CV/publications.tex"))
+    parser.add_argument("--output-dir", type=Path, default=Path("data"))
     parser.add_argument("--check", action="store_true", help="verify outputs without writing them")
     args = parser.parse_args()
 
@@ -276,7 +317,7 @@ def main():
             if kind == "patent" or not links.get("paper_url") or set(links) - allowed:
                 raise ValueError(f"{key}: invalid publication PDF metadata")
             for name, value in links.items():
-                if name.endswith("_url") and not value.startswith(("https://", "/assets/papers/")):
+                if name.endswith("_url") and not value.startswith(("https://", "/assets/papers/", "/_Papers/")):
                     raise ValueError(f"{key}: invalid {name}")
             publication.update(links)
         publications.append(publication)
@@ -284,6 +325,7 @@ def main():
     if pdf_links:
         raise ValueError(f"Unmatched PDF keys in {links_path}: {sorted(pdf_links)}")
 
+    validate_papers(publications)
     publications.sort(key=lambda item: (item.get("awaiting_year", False), item["sort_year"], item["sort_month"], item["sort_day"], item["title"].lower()), reverse=True)
     paper_records = [
         item for item in publications
@@ -293,7 +335,7 @@ def main():
     journal_records = [item for item in paper_records if item["entry_type"] == "article"]
     annual = Counter(item["sort_year"] for item in paper_records if item["sort_year"])
     journal_annual = Counter(item["sort_year"] for item in journal_records if item["sort_year"])
-    catalog = {"publications": publications, "source": "CV/chang.bib"}
+    catalog = {"publications": publications, "source": "_CV/chang.bib"}
     stats = {
         "paper_publications": len(paper_records),
         "journal_publications": len(journal_records),

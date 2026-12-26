@@ -1,0 +1,30 @@
+<div class="stats-row" aria-label="Research metrics">
+  <a class="stat-tile js-cit-tile" href="{{ author.googlescholar }}" target="_blank" rel="noopener" aria-label="View Google Scholar profile">
+    <span class="stat-tile__value js-count js-cit-count" data-count="{{ citations }}">{{ "{:,}".format(citations) }}</span>
+    <span class="stat-tile__label">Total citations</span>
+  </a>
+  <a class="stat-tile js-publications-tile" target="_self" href="#browse-by-year" aria-label="Browse complete paper publication records by year" data-publication-year-counts='{{ publication_year_counts|json_attr }}'>
+    <span class="stat-tile__value js-count" data-count="{{ stats.paper_publications }}">{{ stats.paper_publications }}</span>
+    <span class="stat-tile__label">Paper publications</span>
+  </a>
+  <a class="stat-tile js-journals-tile" target="_self" href="#journal-publications" aria-label="Browse journal publications" data-journal-year-counts='{{ journal_year_counts|json_attr }}'>
+    <span class="stat-tile__value js-count" data-count="{{ stats.journal_publications }}">{{ stats.journal_publications }}</span>
+    <span class="stat-tile__label">Journal papers</span>
+  </a>
+  <a class="stat-tile js-patents-tile" target="_self" href="#patents" aria-label="View all formal patent records" data-patent-year-counts='{{ patent_year_counts|json_attr }}'>
+    <span class="stat-tile__value js-count" data-count="{{ stats.patents }}">{{ stats.patents }}</span>
+    <span class="stat-tile__label">Patents</span>
+  </a>
+  <a class="stat-tile js-disclosures-tile" target="_self" href="#disclosures" aria-label="View all invention disclosures" data-disclosure-year-counts='{{ disclosure_year_counts|json_attr }}'>
+    <span class="stat-tile__value js-count" data-count="{{ disclosure_count }}">{{ disclosure_count }}</span>
+    <span class="stat-tile__label">Patent disclosures</span>
+  </a>
+  <a class="stat-tile js-scholar-index-tile" href="{{ author.googlescholar }}" target="_blank" rel="noopener" aria-label="View Google Scholar h-index">
+    <span class="stat-tile__value js-count js-hindex" data-count="{{ scholar.h_index }}">{{ scholar.h_index }}</span>
+    <span class="stat-tile__label">h-index</span>
+  </a>
+  <a class="stat-tile js-scholar-index-tile" href="{{ author.googlescholar }}" target="_blank" rel="noopener" aria-label="View Google Scholar i10-index">
+    <span class="stat-tile__value js-count js-i10index" data-count="{{ scholar.i10_index }}">{{ scholar.i10_index }}</span>
+    <span class="stat-tile__label">i10-index</span>
+  </a>
+</div>

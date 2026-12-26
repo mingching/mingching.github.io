@@ -1,0 +1,33 @@
+<p><span class="anchor" id="publications"></span></p>
+<h1 id="-selected-recent-publications">📝 Selected Recent Publications</h1>
+{% for category, items in selected.items() %}
+<details class="pub-topic">
+  <summary class="pub-topic__toggle">
+    <span>{{ category }}</span>
+    <span class="pub-topic__count">{{ items|length }} selected paper{% if items|length != 1 %}s{% endif %}</span>
+  </summary>
+  <div class="pub-topic__scroll pub-topic__scroll--cards">
+    {% include "cards.html" %}
+  </div>
+</details>
+{% endfor %}
+
+<p><span class="anchor" id="journal-publications"></span></p>
+<h1 id="-journal-papers">📖 Journal Papers</h1>
+{{ papers("Journal Papers", journals, "papers", "journal-publication-item", true) }}
+
+<p><span class="anchor" id="prestigious-conference-papers"></span></p>
+<h1 id="-prestigious-conference-papers">🏆 Prestigious Conference Papers</h1>
+{{ papers("Prestigious Conference Papers", prestigious, "papers", "prestigious-publication-item") }}
+
+<p><span class="anchor" id="short-papers-abstracts"></span></p>
+<h1 id="short-papers-and-abstracts">Short Papers and Abstracts</h1>
+{{ papers("Short Papers and Abstracts", abstracts, "records", "abstract-publication-item") }}
+
+<p><span class="anchor" id="papers-with-code"></span></p>
+<h1 id="-papers-with-code">💻 Papers with Code</h1>
+{{ resource_list("Papers with verified GitHub code", resources.code_papers, "fab fa-github", references) }}
+
+<p><span class="anchor" id="papers-with-datasets"></span></p>
+<h1 id="️-papers-with-datasets">🗂️ Papers with Datasets</h1>
+{{ resource_list("Papers with publicly available datasets", resources.dataset_papers, "fas fa-database", references) }}

@@ -1,0 +1,25 @@
+<h1 id="-all-publications">📚 All Publications</h1>
+<h2 id="browse-by-research-topic">Browse by research topic</h2>
+{% for category, entries in by_topic.items() %}
+  {{ papers(category, entries, "publications", "topic-publication-item", false, false) }}
+{% endfor %}
+
+<p><span class="anchor" id="browse-by-year"></span></p>
+<h2 id="all-publications-browse-by-year">All Publications: Browse by Year</h2>
+<p class="archive__item-excerpt">
+  {{ stats.paper_publications }} CV entries, including books, short papers, abstracts, theses and accepted work awaiting a publication year. Preprints and other records are listed separately below.
+</p>
+<div class="searchable-records">
+  {{ search("publication", "Search all publications and preprints", "Title, author, venue, or year") }}
+  {% if in_press %}
+    {{ papers("To Appear", in_press, "paper" if in_press|length == 1 else "papers", "all-publication-item", true, true, "scholar-in-press") }}
+  {% endif %}
+  {% for year, entries in by_year.items() %}
+    {{ papers(year, entries, "entry" if entries|length == 1 else "entries", "all-publication-item", true, true, "scholar-year-" ~ year) }}
+  {% endfor %}
+  {% for category, heading, anchor in [("Preprint", "Tech Reports and Preprints", "preprints"), ("Other", "Other Records Outside the CV", "additional-records")] %}
+    {% if additional.get(category) %}
+      {{ papers(heading, additional[category], "records", "all-publication-item", true, false, anchor) }}
+    {% endif %}
+  {% endfor %}
+</div>

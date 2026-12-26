@@ -1,0 +1,52 @@
+<p><span class="anchor" id="teaching"></span></p>
+<h1 id="-teaching">🎓 Teaching</h1>
+<details class="pub-topic" open>
+  <summary class="pub-topic__toggle">
+    <span>Courses Taught</span>
+    <span class="pub-topic__count">{{ course_total }} courses</span>
+  </summary>
+  <div class="pub-topic__scroll pub-topic__scroll--full">
+    {% for place in teaching %}
+      <h3 class="record-group">{{ place.place }}</h3>
+      <ul class="scholar-pub-list record-list">
+        {% for course in place.courses %}
+          <li><strong>{{ course.title }}</strong>{% if course.code %} ({{ course.code }}){% endif %}<span class="scholar-pub-meta">{{ course.terms }}</span></li>
+        {% endfor %}
+      </ul>
+    {% endfor %}
+  </div>
+</details>
+
+<p><span class="anchor" id="service"></span></p>
+<h1 id="-professional-service">🤝 Professional Service</h1>
+<details class="pub-topic" open>
+  <summary class="pub-topic__toggle">
+    <span>Leadership, Editorial Work, and Program Committees</span>
+    <span class="pub-topic__count"><a href="/CV_Ming-Ching_Chang.pdf" target="_blank" rel="noopener">Full list in the CV</a></span>
+  </summary>
+  <div class="pub-topic__scroll pub-topic__scroll--full">
+    {% for block in service %}
+      <h3 class="record-group">{{ block.group }}</h3>
+      <ul class="scholar-pub-list record-list">
+        {% for item in block["items"] %}
+          <li><strong>{{ item.role }}</strong><span class="scholar-pub-meta">{{ item.detail }}</span></li>
+        {% endfor %}
+      </ul>
+    {% endfor %}
+  </div>
+</details>
+
+<p><span class="anchor" id="global-reach"></span></p>
+
+<h1 id="-global-reach">🌍 Global Reach</h1>
+
+<div class="global-reach">
+  <div class="global-reach__intro">
+    <p class="global-reach__eyebrow">LIVE VISITOR COUNTER</p>
+    <h2>Where visitors come from</h2>
+    <p>Country-level visits to this website. Select the counter to view its public geographic summary.</p>
+  </div>
+  <p><a class="global-reach__counter" href="https://info.flagcounter.com/5V0F" target="_blank" rel="noopener" aria-label="View public geographic visitor summary from Flag Counter">
+    <img src="https://s05.flagcounter.com/count2/5V0F/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Visitor countries and total visits" loading="lazy" />
+  </a></p>
+</div>

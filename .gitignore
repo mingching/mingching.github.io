@@ -1,7 +1,15 @@
-_site/
+/build/
 push.sh
 .DS_Store
-.sass-cache/
+/.site-*/
+.venv/
+__pycache__/
+*.pyc
 
 
 .homepage_venv
+
+# Keep local-only papers out of commit-all even if the inner ignore file is absent.
+/_Papers/*
+!/_Papers/.gitignore
+!/_Papers/README.md

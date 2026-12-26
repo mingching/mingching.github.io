@@ -1,0 +1,53 @@
+<p><span class="anchor" id="patents"></span></p>
+<h1 id="️-patents-{{ stats.patents }}-formal-records">⚖️ Patents <span class="pub-topic__count">{{ stats.patents }} formal records</span></h1>
+<div class="searchable-records">
+{{ search("patent", "Search patent records", "Title, inventor, patent number, or year") }}
+<p class="scholar-pub-meta">A record may appear under several countries if the same invention has filings or grants in each. Search results count each record once.</p>
+{% for country, (total, groups) in patent_groups.items() %}
+<section class="pub-section patent-section">
+  <h2>{{ country }} Patent Records <span class="pub-topic__count">{{ total }} records</span></h2>
+  {% for year, entries in groups.items() %}
+  <details class="pub-topic pub-topic--year" open>
+    <summary class="pub-topic__toggle">
+      <span>{{ year }}</span>
+      <span class="pub-topic__count">{{ entries|length }} patent{% if entries|length != 1 %}s{% endif %}</span>
+    </summary>
+    <div class="pub-topic__scroll">
+      <ol class="scholar-pub-list scholar-pub-list--year">
+        {% for item in entries %}
+        <li data-record-key="{{ item.key }}">
+          {{ title(item) }}
+          <span class="scholar-pub-meta">{{ citation(item) }}</span>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </details>
+  {% endfor %}
+</section>
+{% endfor %}
+</div>
+
+<p><span class="anchor" id="disclosures"></span></p>
+<h1 id="-patent-disclosures-{{ disclosure_count }}-records">📄 Patent Disclosures <span class="pub-topic__count">{{ disclosure_count }} records</span></h1>
+<div class="searchable-records">
+{{ search("disclosure", "Search patent disclosures", "Title, inventor, docket number, or year") }}
+<section class="pub-section disclosure-section">
+  <p class="scholar-pub-meta">Invention disclosures are internal submissions for patent review. They are listed separately from formal patent records and may not result in a patent filing or grant.</p>
+  {% for year, entries in disclosures.items() %}
+  <details class="pub-topic pub-topic--year" open>
+    <summary class="pub-topic__toggle">
+      <span>{{ year }}</span>
+      <span class="pub-topic__count">{{ entries|length }} disclosure{% if entries|length != 1 %}s{% endif %}</span>
+    </summary>
+    <div class="pub-topic__scroll">
+      <ol class="scholar-pub-list scholar-pub-list--year">
+        {% for item in entries %}
+        <li><strong>{{ item.docket }}</strong>, {{ item.authors }}, “{{ item.title }},”{% if item.note %} {{ item.note }},{% endif %} {{ item.date }}.</li>
+        {% endfor %}
+      </ol>
+    </div>
+  </details>
+  {% endfor %}
+</section>
+</div>
