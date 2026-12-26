@@ -414,8 +414,10 @@
       "sort_month": 9,
       "sort_day": 0,
       "category": "Generative AI & Multimodal Learning",
-      "scholar_url": "",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/avss69871.2026.11814612",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2026-maestro-image-editing.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "ForensiText:SceneText:AVSS2026",
@@ -708,8 +710,8 @@
       "category": "Computer Vision & Machine Learning",
       "scholar_url": "https://ir.lib.nycu.edu.tw/handle/11536/264905",
       "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
-      "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/papers/Tsai_Optimization-Diverse_Transformer_Adaptation_with_Gated_Heterogeneous_Fusion_for_Robust_Thermal_CVPRW_2026_paper.pdf",
-      "pdf_label": "CVF PDF (limited access)"
+      "paper_url": "/assets/papers/2026-macvi-thermal-detection-poster.pdf",
+      "pdf_label": "Poster PDF"
     },
     {
       "key": "FAVE:Temporal:CVPR2026",
@@ -999,8 +1001,10 @@
       "sort_month": 8,
       "sort_day": 11,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:QD3KBmkZPeQC",
-      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/avss65446.2025.11149894",
+      "cv_section": "Prestigious Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2025-latent-orthogonal-perturbation.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "LLM:Enhancing:Paper2025",
@@ -1015,8 +1019,10 @@
       "sort_month": 8,
       "sort_day": 11,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:jL-93Qbq4QoC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/avss65446.2025.11149916",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2025-rag-vector-search.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "IntelliCardiac:Intelligent:Paper2025",
@@ -1067,8 +1073,10 @@
       "sort_month": 8,
       "sort_day": 3,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:gKiMpY-AVTkC",
-      "cv_section": "Refereed Journal Publications"
+      "scholar_url": "https://doi.org/10.1080/13658816.2025.2473568",
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "/assets/papers/2025-historical-land-use.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "Rlministyler:Light:arXiv2025",
@@ -1116,8 +1124,10 @@
       "sort_month": 7,
       "sort_day": 31,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:2tRrZ1ZAMYUC",
-      "cv_section": "Refereed Journal Publications"
+      "scholar_url": "https://doi.org/10.1145/3742786",
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/2025-spotting-the-fakes.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "BF-YOLOv7:Helmet:IEAAIE2025",
@@ -1165,8 +1175,10 @@
       "sort_month": 5,
       "sort_day": 25,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:sJsF-0ZLhtgC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/iscas56072.2025.11043492",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2025-encrypted-inference-evaluation.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "Scale:aware:TIP2025",
@@ -1217,8 +1229,10 @@
       "sort_month": 4,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:ZzlSgRqYykMC",
-      "cv_section": "Refereed Journal Publications"
+      "scholar_url": "https://doi.org/10.1016/j.yebeh.2025.110306",
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "/assets/papers/2025-rodent-seizure-classification.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "Generative:Kolmogorov:APS2025",
@@ -1285,8 +1299,10 @@
       "sort_month": 2,
       "sort_day": 26,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:artPoR2Yc-kC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/wacv61041.2025.00744",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2025-semantic-image-manipulation.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "Scattering:based:JCP2025",
@@ -1319,8 +1335,10 @@
       "sort_month": 2,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "",
-      "cv_section": "Refereed Journal Publications"
+      "scholar_url": "https://doi.org/10.1109/tci.2025.3544065",
+      "cv_section": "Refereed Journal Publications",
+      "paper_url": "/assets/papers/2025-underwater-image-enhancement.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "TrainingFree:AAAI2025",
@@ -1676,8 +1694,10 @@
       "sort_month": 10,
       "sort_day": 0,
       "category": "Computer Vision & Machine Learning",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=200&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:3htObqc8RwsC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/icip51287.2024.10647243",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2024-set-nas.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "Image:manipulation:Paper2024",
@@ -2444,8 +2464,10 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:FAceZFleit8C",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/cvprw59228.2023.00579",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2023-prb-fpn-helmet.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "Fedrated:learning:Paper2023",
@@ -2914,8 +2936,10 @@
       "sort_month": 0,
       "sort_day": 0,
       "category": "Trustworthy AI & Media Forensics",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a3-Gl8YAAAAJ&cstart=100&pagesize=100&citation_for_view=a3-Gl8YAAAAJ:rmuvC79q63oC",
-      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications"
+      "scholar_url": "https://doi.org/10.1109/apwimob56856.2022.10014223",
+      "cv_section": "Additional Peer-Reviewed Conference and Workshop Publications",
+      "paper_url": "/assets/papers/2022-pcb-surface-inspection.pdf",
+      "pdf_label": "Accepted manuscript PDF"
     },
     {
       "key": "FedTrust:MIPR2022",
@@ -4451,7 +4475,9 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "/assets/papers/2014-social-behavior-poster.pdf",
+      "pdf_label": "Related poster PDF"
     },
     {
       "key": "SocialInteraction:NSFFBIDARP2014",
@@ -4517,7 +4543,9 @@
       "sort_day": 0,
       "category": "Video Analytics, Tracking & Transportation",
       "scholar_url": "",
-      "cv_section": "Peer-Reviewed Short/Abstract Publications"
+      "cv_section": "Peer-Reviewed Short/Abstract Publications",
+      "paper_url": "/assets/papers/2014-3d-video-visualization-poster.pdf",
+      "pdf_label": "Poster PDF"
     },
     {
       "key": "Usage:measurent:Paper2013",
