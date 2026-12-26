@@ -18,8 +18,8 @@
           {% endif %}
           <span class="scholar-pub-meta">{% if citation %}{{ citation.authors | replace: " and ", ", " }}. {{ citation.venue }}{% if citation.date_display %}, {{ citation.date_display }}{% endif %}.{% elsif publication.venue %}{{ publication.venue }}.{% endif %}</span>
           <span class="resource-publication-links">
-            {% assign paper_url = publication.paper | default: citation.paper_url %}
-            {% if paper_url %}<a href="{{ paper_url | relative_url }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>{% endif %}
+            {% assign paper_url = citation.paper_url | default: publication.paper %}
+            {% if paper_url %}<a href="{{ paper_url | relative_url }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> {{ citation.pdf_label | default: 'PDF' }}</a>{% endif %}
             <a href="{{ publication.resource_url }}" target="_blank" rel="noopener"><i class="{% if include.icon == 'github' %}fab fa-github{% else %}fas fa-database{% endif %}" aria-hidden="true"></i> {{ publication.resource_label }}</a>
           </span>
         </li>

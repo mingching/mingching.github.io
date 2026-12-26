@@ -15,7 +15,7 @@
   authors: "Chia-Ming Lee, **Ming-Ching Chang**, Xin Li, Yu-Lun Liu, and Chih-Chung Hsu"
   keywords: [Image editing, Diffusion models]
   links:
-    paper: https://arxiv.org/pdf/2612.16323
+    paper: https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2612.16323v2.pdf
     arxiv: https://arxiv.org/abs/2612.16323
     code: https://github.com/ming053l/ForceEdit
 
@@ -36,7 +36,7 @@
   authors: "Yi-Kuan Hsieh, Jun-Wei Hsieh, Kuan-Chuan Peng, Xin Li, Chi-Chia Sun, Yu-Chee Tseng, and **Ming-Ching Chang**"
   keywords: [State space models, Ring scanning]
   links:
-    paper: https://openreview.net/pdf?id=v9TJRTPJEp
+    paper: https://www.merl.com/publications/docs/TR2026-185.pdf
 
 - title: "Counting Without Scale: Scale-Consistent Error Correction for Crowd Counting"
   badge: "NeurIPS 2026"
@@ -44,7 +44,7 @@
   authors: "Yi-Kuan Hsieh, Xin Li, Chi-Chia Sun, Yu-Chee Tseng, **Ming-Ching Chang**, Kuan-Chuan Peng, and Jun-Wei Hsieh"
   keywords: [Crowd counting, Scale consistency]
   links:
-    paper: https://openreview.net/pdf?id=i4EGsPX5qd
+    paper: https://merl.com/publications/docs/TR2026-182.pdf
 
 - title: "RatSeizure: A Benchmark and Saliency-Context Transformer for Rat Seizure Localization"
   badge: "MICCAI 2026"

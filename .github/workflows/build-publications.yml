@@ -7,6 +7,7 @@ on:
       - "CV/chang.bib"
       - "CV/publications.tex"
       - "data/chang.bib"
+      - "data/publication_pdf_links.json"
       - "scripts/build_publication_data.py"
   workflow_dispatch:
 

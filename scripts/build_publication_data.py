@@ -215,6 +215,9 @@ def main():
     parser.add_argument("--check", action="store_true", help="verify outputs without writing them")
     args = parser.parse_args()
 
+    # Apply reviewed links by CV key so editions sharing a title stay distinct.
+    links_path = args.bib.with_name("publication_pdf_links.json")
+    pdf_links = json.loads(links_path.read_text(encoding="utf-8")) if links_path.exists() else {}
     publications = []
     for kind, key, fields in website_records(args):
         title = fields["title"]
@@ -267,7 +270,19 @@ def main():
             publication["jurisdictions"] = fields.get("jurisdictions", ", ".join(jurisdictions))
         if fields.get("paper_url"):
             publication["paper_url"] = fields["paper_url"]
+        if key in pdf_links:
+            links = pdf_links.pop(key)
+            allowed = {"paper_url", "pdf_label", "preprint_pdf_url"}
+            if kind == "patent" or not links.get("paper_url") or set(links) - allowed:
+                raise ValueError(f"{key}: invalid publication PDF metadata")
+            for name, value in links.items():
+                if name.endswith("_url") and not value.startswith(("https://", "/assets/papers/")):
+                    raise ValueError(f"{key}: invalid {name}")
+            publication.update(links)
         publications.append(publication)
+
+    if pdf_links:
+        raise ValueError(f"Unmatched PDF keys in {links_path}: {sorted(pdf_links)}")
 
     publications.sort(key=lambda item: (item.get("awaiting_year", False), item["sort_year"], item["sort_month"], item["sort_day"], item["title"].lower()), reverse=True)
     paper_records = [

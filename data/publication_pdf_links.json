@@ -1,0 +1,249 @@
+{
+  "4th:Workshop:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2604.13244v1.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "5thAI:arXiv2021": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2104.12233v2.pdf"
+  },
+  "6thAI:CVPR2022": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2204.10380v4.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "6thAI:arXiv2022": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2204.10380v4.pdf"
+  },
+  "8th:city:CVPR2024": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2404.09432v1.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "8th:city:CVPR2024:Preprint": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2404.09432v1.pdf"
+  },
+  "AICity:CCU:CVPRW2021": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_06_CVPRW_AICity_CCU.pdf",
+    "pdf_label": "Earlier draft PDF"
+  },
+  "AICity:Challenge:ECCVW2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2608.17044v1.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "AICity:Org:CVPRW2023": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2304.07500v1.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "AICity:Org:CVPRW2023:Preprint": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2304.07500v1.pdf"
+  },
+  "Bridge:Seg:NSR2022": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/topographic-map-analysis.pdf"
+  },
+  "C4:Sampling:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2607.28166v3.pdf"
+  },
+  "Counting:ScaleConsistency:NeurIPS2026": {
+    "paper_url": "https://merl.com/publications/docs/TR2026-182.pdf",
+    "pdf_label": "Report PDF"
+  },
+  "Diffusion:Model:Paper": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2024-08_MIPR_VidAudio_Gen.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "E4:Energy:AAAI2025": {
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/download/32104/34259"
+  },
+  "EdgeCloud:NCWIA2021": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_07_NCWIA_Drone_5G_CoBif_Drone.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "EffectiveLightWeight:IPPR2021": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_07_CVGIP_PRB_SS.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "EfficientAlgorithms:Pattern2019": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_02_PR_CoPLSA_Xin.pdf",
+    "pdf_label": "Earlier draft PDF"
+  },
+  "FHEW:Optimizing:Paper2025": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/optimizing-encrypted-neural-networks.pdf"
+  },
+  "FedDig:Digests:TIST": {
+    "paper_url": "https://arxiv.org/pdf/2210.00737",
+    "pdf_label": "Preprint PDF"
+  },
+  "Fisheye8k:benchmark:CVPR2023": {
+    "paper_url": "https://arxiv.org/pdf/2305.17449",
+    "pdf_label": "Preprint PDF"
+  },
+  "FlashReFocusInteractive:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2610.23297v4.pdf"
+  },
+  "ForceEdit:Editing:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2612.16323v2.pdf"
+  },
+  "FovealMamba:RingScan:NeurIPS2026": {
+    "paper_url": "https://www.merl.com/publications/docs/TR2026-185.pdf",
+    "pdf_label": "Report PDF"
+  },
+  "GPUAcceleration:TCHES2024": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/gpu-acceleration.pdf"
+  },
+  "Gan:generated:Paper2023": {
+    "paper_url": "https://arxiv.org/pdf/2202.07145",
+    "pdf_label": "Preprint PDF"
+  },
+  "Gan:generated:Paper2023:Conference": {
+    "paper_url": "https://arxiv.org/pdf/2202.07145",
+    "pdf_label": "Preprint PDF"
+  },
+  "GroupLevel:GNYMVM2012": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2012_02_GNYMVM_GroupScenario_Poster.pdf",
+    "pdf_label": "Poster PDF"
+  },
+  "GroupLevel:WACV2012": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2012_01_WACV_BoW_Learning.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "IMD:Benchmark:AAAI2024": {
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28571/29110"
+  },
+  "Image:classification:Paper2024": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/chinese-local-gazetteers.pdf"
+  },
+  "Image:manipulation:Paper2024": {
+    "paper_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/12164.pdf"
+  },
+  "InferringStructure:Journal2024": {
+    "paper_url": "/assets/papers/Tung_2024_JAC_S1600576724004515.pdf",
+    "pdf_label": "Reprint PDF"
+  },
+  "IntelliCardiac:Intelligent:Paper2025": {
+    "paper_url": "https://arxiv.org/pdf/2505.03838",
+    "pdf_label": "Preprint PDF"
+  },
+  "IrisMixCompositional:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2611.35956v1.pdf"
+  },
+  "Learning:Instance:ICIP2024": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2407.07331v1.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "Learning:multi:Paper2024": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2409.12479v1.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "Lyu:Chang:Du:etal:AVSS2017": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2017_09_AVSS_IWT4S_Challenge.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "MS-DARTS:Mean:arXiv2021": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2108.09996v4.pdf"
+  },
+  "MS:NAS:TAI2022": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2108.09996v4.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "MachineLearning:Communicat2022": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/machine-learning-inversion.pdf",
+    "preprint_pdf_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2103.14883v1.pdf"
+  },
+  "Mamba3:Integration:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2611.39862v1.pdf"
+  },
+  "Mixnet:toward:arXiv2023": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2308.12817v2.pdf"
+  },
+  "OZML:Carbon:Trends:2023": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/colloidal-interaction.pdf"
+  },
+  "OccupancySensing:Workshop2019": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2019_11_SenSysW_Occu_Sens_Activity.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "Open-eye:open:Paper2022": {
+    "paper_url": "https://arxiv.org/pdf/2205.06680",
+    "pdf_label": "Preprint PDF"
+  },
+  "Open:set:Paper2025": {
+    "paper_url": "https://yangece.github.io/papers/journal/TMC-2025-OSO_mmWave.pdf"
+  },
+  "Optimization:Diverse:CVPR2026": {
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026W/MaCVi/papers/Tsai_Optimization-Diverse_Transformer_Adaptation_with_Gated_Heterogeneous_Fusion_for_Robust_Thermal_CVPRW_2026_paper.pdf",
+    "pdf_label": "CVF PDF (limited access)"
+  },
+  "Partial:Ring:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2602.04170v2.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "Pseudoprop:Robust:CVPR2022": {
+    "paper_url": "https://arxiv.org/pdf/2203.05983",
+    "pdf_label": "Preprint PDF"
+  },
+  "Pushing:limit:AAAI2024": {
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29024/29942"
+  },
+  "Robust:attentive:Paper2022": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/articles/robust-attentive.pdf"
+  },
+  "Scale:Aware:arXiv2022": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2211.06835v2.pdf"
+  },
+  "Scale:aware:TIP2025": {
+    "paper_url": "https://arxiv.org/pdf/2312.16771",
+    "pdf_label": "Earlier preprint PDF"
+  },
+  "Scale:aware:TIP2025:Conference": {
+    "paper_url": "https://arxiv.org/pdf/2312.16771",
+    "pdf_label": "Earlier preprint PDF"
+  },
+  "Scattering:based:JCP2025": {
+    "paper_url": "https://arxiv.org/pdf/2412.15474",
+    "pdf_label": "Preprint PDF"
+  },
+  "Smiletrack:Similarity:AAAI2024": {
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28386/28755"
+  },
+  "SpectralWorld:arXiv2026": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2610.19520v3.pdf"
+  },
+  "Student:Concentration:TCE2021": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_11_TCE_Student_Learning.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "TextSleuthNew:MIPR2024": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2024-08_MIPR_TextSleuth_Scene_Text_Forgery.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "TowardMultimodal:MIPR2022": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2022-08_MIPR_Article_Consistency.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "TrainingFree:AAAI2025": {
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/download/33126/35281"
+  },
+  "Unveiling:mesoscopic:Paper2024": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2024-01_JCIS_Lamellar_VAE.pdf",
+    "pdf_label": "Manuscript PDF"
+  },
+  "Vocbench:neural:Paper2022:Preprint": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2112.03099v1.pdf"
+  },
+  "Weight:Group:arXiv2026": {
+    "paper_url": "https://arxiv.org/pdf/2604.07674",
+    "pdf_label": "Preprint PDF"
+  },
+  "Who:brings:WACV2025": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2412.02946v1.pdf",
+    "pdf_label": "Preprint PDF"
+  },
+  "Who:brings:WACV2025:Preprint": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2412.02946v1.pdf"
+  },
+  "comprehensive:review:arXiv2024": {
+    "paper_url": "https://raw.githubusercontent.com/mingching/papers/main/preprints/arxiv-2402.12627v1.pdf"
+  },
+  "video:analytic:Paper2021": {
+    "paper_url": "https://www.albany.edu/faculty/mchang2/files/2021_11_AVSS_RailCrossing.pdf",
+    "pdf_label": "Manuscript PDF"
+  }
+}
