@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b31bf7634b8a5e53bde3252",
+    "id": "6b3330ffaec320ff11e2ac7a",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/kfd_f0STjaZRjuj3TfUD27d8KHvhrXM5aXj9SWCTFwI/6b31bf7634b8a5e53bde3252.json",
-    "markdown_endpoint": "https://serpapi.com/searches/kfd_f0STjaZRjuj3TfUD27d8KHvhrXM5aXj9SWCTFwI/6b31bf7634b8a5e53bde3252.md",
-    "created_at": "2026-12-28 01:46:30 UTC",
-    "processed_at": "2026-12-28 01:46:30 UTC",
+    "json_endpoint": "https://serpapi.com/searches/BmD3X3b-juGIQ-vayOLiz0JYv-K_-hiOWz0E_SRUrG4/6b3330ffaec320ff11e2ac7a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/BmD3X3b-juGIQ-vayOLiz0JYv-K_-hiOWz0E_SRUrG4/6b3330ffaec320ff11e2ac7a.md",
+    "created_at": "2026-12-29 04:03:11 UTC",
+    "processed_at": "2026-12-29 04:03:11 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/kfd_f0STjaZRjuj3TfUD27d8KHvhrXM5aXj9SWCTFwI/6b31bf7634b8a5e53bde3252.html",
-    "total_time_taken": 0.85
+    "raw_html_file": "https://serpapi.com/searches/BmD3X3b-juGIQ-vayOLiz0JYv-K_-hiOWz0E_SRUrG4/6b3330ffaec320ff11e2ac7a.html",
+    "total_time_taken": 1.26
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1959,
+        "value": 1960,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1101,
+        "value": 1103,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -160,7 +160,7 @@
       "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
       "publication": "IEEE transactions on Image Processing 30, 9099-9111, 2021",
       "cited_by": {
-        "value": 173,
+        "value": 174,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6300912631097634278",
         "serpapi_link": "https://serpapi.com/search.json?cites=6300912631097634278&engine=google_scholar&hl=en",
         "cites_id": "6300912631097634278"
@@ -188,7 +188,7 @@
       "authors": "X Wang, H Guo, S Hu, MC Chang, S Lyu",
       "publication": "ECAI 2023: 26th European Conference on Artificial Intelligence, September 30 …, 2023",
       "cited_by": {
-        "value": 168,
+        "value": 169,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=361822992601821542",
         "serpapi_link": "https://serpapi.com/search.json?cites=361822992601821542&engine=google_scholar&hl=en",
         "cites_id": "361822992601821542"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10493,
-          "since_2021": 7421
+          "all": 10499,
+          "since_2021": 7426
         }
       },
       {
@@ -338,8 +338,8 @@
       },
       {
         "i10_index": {
-          "all": 102,
-          "since_2021": 86
+          "all": 103,
+          "since_2021": 87
         }
       }
     ],
@@ -398,7 +398,7 @@
       },
       {
         "year": 2024,
-        "citations": 1310
+        "citations": 1312
       },
       {
         "year": 2025,
@@ -406,7 +406,7 @@
       },
       {
         "year": 2026,
-        "citations": 1523
+        "citations": 1526
       }
     ]
   },
