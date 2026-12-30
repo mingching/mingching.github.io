@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b3330ffaec320ff11e2ac7a",
+    "id": "6b3469f1e5ed3972f229f71f",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/BmD3X3b-juGIQ-vayOLiz0JYv-K_-hiOWz0E_SRUrG4/6b3330ffaec320ff11e2ac7a.json",
-    "markdown_endpoint": "https://serpapi.com/searches/BmD3X3b-juGIQ-vayOLiz0JYv-K_-hiOWz0E_SRUrG4/6b3330ffaec320ff11e2ac7a.md",
-    "created_at": "2026-12-29 04:03:11 UTC",
-    "processed_at": "2026-12-29 04:03:11 UTC",
+    "json_endpoint": "https://serpapi.com/searches/P0tIp8BW35c9o5O0HT0hKL3ZaRqRbQHrHW14tXMg_Fw/6b3469f1e5ed3972f229f71f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/P0tIp8BW35c9o5O0HT0hKL3ZaRqRbQHrHW14tXMg_Fw/6b3469f1e5ed3972f229f71f.md",
+    "created_at": "2026-12-30 02:18:25 UTC",
+    "processed_at": "2026-12-30 02:18:25 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/BmD3X3b-juGIQ-vayOLiz0JYv-K_-hiOWz0E_SRUrG4/6b3330ffaec320ff11e2ac7a.html",
-    "total_time_taken": 1.26
+    "raw_html_file": "https://serpapi.com/searches/P0tIp8BW35c9o5O0HT0hKL3ZaRqRbQHrHW14tXMg_Fw/6b3469f1e5ed3972f229f71f.html",
+    "total_time_taken": 0.42
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -62,7 +62,7 @@
       "authors": "M Kristan, J Matas, A Leonardis, M Felsberg, L Cehovin, G Fernandez, ...",
       "publication": "Proceedings of the IEEE international conference on computer vision …, 2015",
       "cited_by": {
-        "value": 1764,
+        "value": 1760,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5030672482439802527",
         "serpapi_link": "https://serpapi.com/search.json?cites=5030672482439802527&engine=google_scholar&hl=en",
         "cites_id": "5030672482439802527"
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1103,
+        "value": 1104,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10499,
-          "since_2021": 7426
+          "all": 10497,
+          "since_2021": 7425
         }
       },
       {
@@ -406,7 +406,7 @@
       },
       {
         "year": 2026,
-        "citations": 1526
+        "citations": 1524
       }
     ]
   },
