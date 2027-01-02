@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b370ca5de5efc42cc0c0461",
+    "id": "6b385e692d916a1e7d0f8c39",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/AO7U1c2D_m0R7KZKu6W9vSaECVFNwQthyBn31-bm604/6b370ca5de5efc42cc0c0461.json",
-    "markdown_endpoint": "https://serpapi.com/searches/AO7U1c2D_m0R7KZKu6W9vSaECVFNwQthyBn31-bm604/6b370ca5de5efc42cc0c0461.md",
-    "created_at": "2027-01-01 02:17:09 UTC",
-    "processed_at": "2027-01-01 02:17:09 UTC",
+    "json_endpoint": "https://serpapi.com/searches/OuViwaAE0ZtlImLaKpTtnnOQ9bNpBtHeE5WlnCDKCzc/6b385e692d916a1e7d0f8c39.json",
+    "markdown_endpoint": "https://serpapi.com/searches/OuViwaAE0ZtlImLaKpTtnnOQ9bNpBtHeE5WlnCDKCzc/6b385e692d916a1e7d0f8c39.md",
+    "created_at": "2027-01-02 02:18:17 UTC",
+    "processed_at": "2027-01-02 02:18:17 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=a3-Gl8YAAAAJ&hl=en&view_op=list_works",
-    "raw_html_file": "https://serpapi.com/searches/AO7U1c2D_m0R7KZKu6W9vSaECVFNwQthyBn31-bm604/6b370ca5de5efc42cc0c0461.html",
-    "total_time_taken": 0.74
+    "raw_html_file": "https://serpapi.com/searches/OuViwaAE0ZtlImLaKpTtnnOQ9bNpBtHeE5WlnCDKCzc/6b385e692d916a1e7d0f8c39.html",
+    "total_time_taken": 0.45
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -48,7 +48,7 @@
       "authors": "Y Li, MC Chang, S Lyu",
       "publication": "2018 IEEE International workshop on information forensics and security (WIFS …, 2018",
       "cited_by": {
-        "value": 1960,
+        "value": 1961,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5901795261562998355",
         "serpapi_link": "https://serpapi.com/search.json?cites=5901795261562998355&engine=google_scholar&hl=en",
         "cites_id": "5901795261562998355"
@@ -76,7 +76,7 @@
       "authors": "L Wen, D Du, Z Cai, Z Lei, MC Chang, H Qi, J Lim, MH Yang, S Lyu",
       "publication": "Computer Vision and Image Understanding 193, 102907, 2020",
       "cited_by": {
-        "value": 1105,
+        "value": 1107,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17969166342545636460",
         "serpapi_link": "https://serpapi.com/search.json?cites=17969166342545636460&engine=google_scholar&hl=en",
         "cites_id": "17969166342545636460"
@@ -90,7 +90,7 @@
       "authors": "L Ke, MC Chang, H Qi, S Lyu",
       "publication": "European Conference on Computer Vision, 731-746, 2018",
       "cited_by": {
-        "value": 428,
+        "value": 429,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1806551976928360372",
         "serpapi_link": "https://serpapi.com/search.json?cites=1806551976928360372&engine=google_scholar&hl=en",
         "cites_id": "1806551976928360372"
@@ -104,7 +104,7 @@
       "authors": "M Naphade, S Wang, DC Anastasiu, Z Tang, MC Chang, Y Yao, L Zheng, ...",
       "publication": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2023",
       "cited_by": {
-        "value": 373,
+        "value": 374,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8514837401369599104,13362556837794583216",
         "serpapi_link": "https://serpapi.com/search.json?cites=8514837401369599104%2C13362556837794583216&engine=google_scholar&hl=en",
         "cites_id": "8514837401369599104,13362556837794583216"
@@ -216,7 +216,7 @@
       "authors": "Y Li, D Tian, MC Chang, X Bian, S Lyu",
       "publication": "arXiv preprint arXiv:1809.05962, 2018",
       "cited_by": {
-        "value": 161,
+        "value": 162,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12556617050203552423",
         "serpapi_link": "https://serpapi.com/search.json?cites=12556617050203552423&engine=google_scholar&hl=en",
         "cites_id": "12556617050203552423"
@@ -314,7 +314,7 @@
       "authors": "M Gochoo, ME Otgonbold, E Ganbold, JW Hsieh, MC Chang, PY Chen, ...",
       "publication": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2023",
       "cited_by": {
-        "value": 95,
+        "value": 96,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1355219847762051733",
         "serpapi_link": "https://serpapi.com/search.json?cites=1355219847762051733&engine=google_scholar&hl=en",
         "cites_id": "1355219847762051733"
@@ -326,8 +326,8 @@
     "table": [
       {
         "citations": {
-          "all": 10503,
-          "since_2022": 7429
+          "all": 10512,
+          "since_2022": 7438
         }
       },
       {
@@ -390,7 +390,7 @@
       },
       {
         "year": 2022,
-        "citations": 991
+        "citations": 990
       },
       {
         "year": 2023,
@@ -398,15 +398,15 @@
       },
       {
         "year": 2024,
-        "citations": 1316
+        "citations": 1317
       },
       {
         "year": 2025,
-        "citations": 1473
+        "citations": 1475
       },
       {
         "year": 2026,
-        "citations": 1524
+        "citations": 1530
       }
     ]
   },
